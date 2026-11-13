@@ -1,0 +1,87 @@
+{
+  "validatedOn": "2026-11-12T22:33:56.210021+00:00",
+  "tests": {
+    "jobs": {
+      "passed": 2376,
+      "failed": 0
+    },
+    "packetSubset": {
+      "passed": 121,
+      "failed": 0
+    },
+    "mac": {
+      "passed": 126,
+      "failed": 0
+    },
+    "iphone": {
+      "passed": 33,
+      "failed": 0
+    },
+    "relay": {
+      "passed": 15,
+      "failed": 0
+    }
+  },
+  "realRuns": [
+    {
+      "id": "b266b10e-7465-4a72-b459-350ab278d944",
+      "mode": "full search with recovered selected jobs",
+      "verified": 15,
+      "prepared": 2,
+      "documentFailures": 1,
+      "sourceWarnings": 5,
+      "reportedModelCostUSD": 1.6093912
+    },
+    {
+      "id": "7a726f63-7b96-419b-aa8a-738f36ada211",
+      "mode": "targeted repair using saved scan; posting freshly verified",
+      "verified": 1,
+      "prepared": 1,
+      "documentFailures": 0,
+      "sourceWarnings": 0,
+      "status": "completed",
+      "reportedModelCostUSD": 0.6686946
+    }
+  ],
+  "finalState": {
+    "reviewedPackets": 10,
+    "pdfValidationManifestsVerified": 20,
+    "exportedPdfHashesVerified": 20,
+    "pendingSelectedRepairs": 0,
+    "publicWebTabCounts": [
+      10,
+      0,
+      0,
+      0,
+      0
+    ],
+    "publicWebNewCoverLetterPages": 1,
+    "singleClosingAndSignOffVerified": true,
+    "failedHistoricalRunsRewritten": false,
+    "employerApplicationsSubmitted": 0
+  },
+  "coverStyle": {
+    "font": "Arial",
+    "bodyPoints": 11,
+    "pageMarginsInches": 1,
+    "format": "Letter",
+    "resumeDesignChanged": false
+  },
+  "webWorkerVersion": "af03267b-6011-4ee5-8d2c-36e6b4779318",
+  "sourceSha256": {
+    "jobs/lib/packets/runner-core.mjs": "73f7d6b262ce9378956a7c3b43562cae33320aa36990e9bbc28651103f58440f",
+    "jobs/lib/packets/mobile-store.mjs": "258d7f519dda50a2bf6e0e2447b840813e87c10101974cbcb1cef716d56528a2",
+    "jobs/lib/packets/document-draft.mjs": "7b97394d30e786a82f310edc2e39100885cfb0ff9cf065ee8b7389736ac65113",
+    "jobs/lib/packets/export.mjs": "7db84fd5a6d5f62a5c6740e7486e1cf08c0f18e675fbb3ce431a6cb99b07ccf5",
+    "jobs/templates/cover-letter-template.html": "01718bb70488237d23fee69e5f1022431e18839e91fd70312e9648bccb9067f7",
+    "web/app.mjs": "a504be93f96944696244c44e25231ecd74a92dfb4439822ec14f610bda01ecba",
+    "web/style.css": "33a2ddebb9afb3f06d03b2e435191d7baede138c0053d34fde84ec7de770b71f",
+    "docs/pipeline/mobile-protocol-v1.json": "71de1a05d3c0e3b3cfe2abd1c741e8b36e459dcd8fc5b8669c08ff49d5e4b28e"
+  },
+  "remainingLimits": [
+    "Public sources can be blocked or unavailable; these remain explicit warnings.",
+    "Qualification gaps remain holds and are not fabricated away.",
+    "Future model generations still require factual, PDF and independent review before publication.",
+    "Mac must remain on and logged in for remote work; cold FileVault unlock is still required."
+  ]
+}

@@ -1,0 +1,184 @@
+%-------------------------
+% Career-Ops LaTeX CV Template
+% Layout: https://github.com/jakegut/resume (Jake Gutierrez), itself based on
+% sb2nov/resume. MIT licensed. The preamble, custom commands and heading block
+% below are kept verbatim from that template.
+%
+% DIVERGENCE FROM UPSTREAM CAREER-OPS: this file is not the shipped upstream
+% template. The jakegut layout was adopted 2026-09-04 as the single canonical
+% CV template here, replacing the previous sb2nov-derived body: section order is
+% Experience -> Projects -> Education -> Awards -> Technical Skills, and job
+% headers are role-first (\resumeSubheading{Title}{Dates}{Company}{Location}).
+% Upstream updates to this file must be re-applied by hand.
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable.
+% generate-latex.mjs strips this line (and \input{glyphtounicode}) when it
+% compiles with tectonic, which does not implement the pdfTeX primitive.
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+
+% Every underline sits at one depth. \underline draws its rule below the deepest
+% glyph, so a link with no descenders (example.dev) was underlined higher than its
+% neighbours (gmail.com, anything with a /). The phantom lends every underlined
+% text the depth of g, y and / without printing anything, and it lives here rather
+% than in each link so the .tex text checkers never see it.
+\let\ulinecore\underline
+\renewcommand{\underline}[1]{\ulinecore{#1\vphantom{gy/}}}
+
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+% Italic links row under a project heading (live site | repo). Same height and
+% spacing as the italic second row of \resumeSubheading.
+\newcommand{\resumeLinks}[1]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l}
+      \textit{\small #1} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+% RESUME STARTS HERE
+
+\begin{document}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%  Heading  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\begin{center}
+    \textbf{\Huge \scshape {{NAME}}} \\ \vspace{1pt}
+    % EMAIL_URL already carries its scheme: sanitizeUrl() prefixes bare
+    % addresses with mailto:, so the template must not add a second one.
+    %
+    % Separators are the THIN-SPACE form `\,$|$\,`, not the interword ` $|$ `
+    % this block used to carry. With six items on the line (city, phone, email,
+    % portfolio, LinkedIn, GitHub) the interword form overruns \textwidth and
+    % the header wraps onto a second line, which costs a line of body text on a
+    % one-page CV (measured 2026-09-06).
+    %
+    % Every line therefore ends with `%`. Without it TeX turns the newline into
+    % an ordinary interword space and pastes it onto the thin space, making each
+    % separator WIDER than the one it replaced: the change would look applied
+    % and do the opposite. build-cv-latex.mjs emits the same `\,$|$\,` inside
+    % CONTACT_LINE, so the bars the payload supplies match the ones here.
+    %
+    % PORTFOLIO_LINK is a whole rendered item PLUS its trailing separator, or
+    % the empty string: one placeholder rather than a URL/display pair, because
+    % a plain substitution cannot remove the dangling `$|$` an absent link would
+    % otherwise leave behind. The builder owns that decision.
+    \small {{CONTACT_LINE}}\,$|$\,%
+    \href{{{EMAIL_URL}}}{\underline{{{EMAIL_DISPLAY}}}}\,$|$\,%
+    {{PORTFOLIO_LINK}}%
+    \href{{{LINKEDIN_URL}}}{\underline{{{LINKEDIN_DISPLAY}}}}\,$|$\,%
+    \href{{{GITHUB_URL}}}{\underline{{{GITHUB_DISPLAY}}}}
+\end{center}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%  Experience  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section{Experience}
+  \resumeSubHeadingListStart
+{{EXPERIENCE}}
+  \resumeSubHeadingListEnd
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%  PROJECTS  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section{Projects}
+  \resumeSubHeadingListStart
+{{PROJECTS}}
+  \resumeSubHeadingListEnd
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%  Education  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section{Education}
+  \resumeSubHeadingListStart
+{{EDUCATION}}
+  \resumeSubHeadingListEnd
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%  AWARDS  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section{Awards \& Honors}
+  \resumeSubHeadingListStart
+{{AWARDS}}
+  \resumeSubHeadingListEnd
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%  Technical Skills  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+{{SKILLS}}
+    }}
+ \end{itemize}
+
+%%%%  END  %%%%
+
+\end{document}

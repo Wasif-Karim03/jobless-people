@@ -1,0 +1,38 @@
+{
+  "validatedAt": "2026-11-13T01:31:18.729100+00:00",
+  "extensionTests": {
+    "passed": 14,
+    "failed": 0
+  },
+  "packetsOnlyPolicyRegression": {
+    "passed": 7,
+    "failed": 0
+  },
+  "actualUnpackedChromiumUi": true,
+  "fictionalFormCasesOnly": true,
+  "realEmployerFormsFilled": 0,
+  "installedInOwnersChrome": false,
+  "personalSeedFields": 16,
+  "privateSeedExcludedFromCodeZip": true,
+  "seedPermissions": "0600",
+  "sourceSha256": {
+    "chrome-extension/profile.html": "6de664eebcae162adb2b337528eaa69d7df996e5d7238c070e66c6b79b289f3b",
+    "chrome-extension/popup.mjs": "23fdfae668e0878bce91f7fe6b7d91b23e927b6787443a2d76291df0b83466b4",
+    "chrome-extension/profile.mjs": "450584b508b43f8bed4673493490d82deb79bbdedf6e70082e434ab7b736e7b0",
+    "chrome-extension/background.js": "10c1ae45296d8f19b06c473b79bc33072053a26fd5d648941c139b86a2757e03",
+    "chrome-extension/popup.html": "c6ba1c1a32223e4dca39136ae1aefabd291be4f21ce5000b2fca2b063ff33279",
+    "chrome-extension/README.md": "24f040b8dcd51b314d4dda44f11d3cbcba397081b7e9d50f53d3e85fcc5d5407",
+    "chrome-extension/package.mjs": "58d013b6a2ead5c0e1403a320a01edbf8ba54744d792da3bfae119963bf4ae3a",
+    "chrome-extension/style.css": "7eaf1752d603843a952e28df96741a4fe7505c7f8ac73684df76c64e96c5d4f6",
+    "chrome-extension/manifest.json": "ad1286632e0427b95841d56d4af5a76b5d044e42acd174479d21b1cd34fc42e2",
+    "chrome-extension/content.js": "3e4c515c83f567d7bf46e1fed9388d4c53fbcfcc0b7afbda8939e435850bdba5",
+    "chrome-extension/editor.mjs": "ff66a4983ed87c37c0c3e87d70fb33c96e837430d62a1c60ce222e60c57f78a6",
+    "chrome-extension/tests/extension-ui.test.mjs": "77725b0779b255b95eb533247ced8302b0873365a314017ac1a4eda8aa62d635",
+    "chrome-extension/tests/autofill.test.mjs": "3c89aa00481b043ca43bc0fb6ed963a8e5e88a98688988d32a7b35b348bb136e"
+  },
+  "limits": [
+    "Native controls and main frame/open shadow DOM; custom comboboxes/radio/date/cross-origin fields remain manual.",
+    "Not installed in owner Chrome; Developer mode Load unpacked is required.",
+    "No Chrome Web Store publication or automatic profile sync with phone/website."
+  ]
+}

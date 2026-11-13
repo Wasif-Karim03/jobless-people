@@ -1,0 +1,171 @@
+[
+  {
+    "repo": "speedyapply/JobSpy",
+    "sampled_on": "2026-11-09",
+    "reports": [
+      {
+        "title": "Optional: publicly verifiable certificate for jobspy (one workflow file)",
+        "url": "https://github.com/speedyapply/JobSpy/issues/442",
+        "created_at": "2026-10-26T19:27:36Z",
+        "labels": []
+      },
+      {
+        "title": "Cache of downloaded content",
+        "url": "https://github.com/speedyapply/JobSpy/issues/441",
+        "created_at": "2026-10-25T18:50:39Z",
+        "labels": []
+      },
+      {
+        "title": "Feature Request: Add Dubizzle Job Search",
+        "url": "https://github.com/speedyapply/JobSpy/issues/440",
+        "created_at": "2026-10-25T12:18:46Z",
+        "labels": []
+      }
+    ]
+  },
+  {
+    "repo": "DaKheera47/job-ops",
+    "sampled_on": "2026-11-09",
+    "reports": []
+  },
+  {
+    "repo": "srbhr/Resume-Matcher",
+    "sampled_on": "2026-11-09",
+    "reports": [
+      {
+        "title": "[Feature]: Add \"Other\" section to personal information",
+        "url": "https://github.com/srbhr/Resume-Matcher/issues/1080",
+        "created_at": "2026-11-03T22:04:16Z",
+        "labels": [
+          "enhancement"
+        ]
+      },
+      {
+        "title": "Backend: a hung PDF fallback render holds its render slot until restart",
+        "url": "https://github.com/srbhr/Resume-Matcher/issues/1077",
+        "created_at": "2026-11-02T11:10:33Z",
+        "labels": [
+          "enhancement",
+          "backend"
+        ]
+      },
+      {
+        "title": "[cross-post from nautilus-prime-001] Honest dogfood-bug-report + free dogfood-CI offer for Resume-Matcher",
+        "url": "https://github.com/srbhr/Resume-Matcher/issues/1039",
+        "created_at": "2026-10-10T16:42:57Z",
+        "labels": []
+      }
+    ]
+  },
+  {
+    "repo": "reactive-resume/reactive-resume",
+    "sampled_on": "2026-11-09",
+    "reports": [
+      {
+        "title": "[Bug] Date fields show a localized month-year they cannot read back, so editing them fails",
+        "url": "https://github.com/reactive-resume/reactive-resume/issues/3965",
+        "created_at": "2026-11-07T04:27:32Z",
+        "labels": [
+          "bug",
+          "deployment: self-hosted",
+          "status: needs triage",
+          "area: localization",
+          "area: builder",
+          "deployment: cloud"
+        ]
+      },
+      {
+        "title": "Hidden agent-directed text injected into every page (sr-only + aria-hidden), pointing self-hosted instances to rxresu.me",
+        "url": "https://github.com/reactive-resume/reactive-resume/issues/3964",
+        "created_at": "2026-11-06T21:45:40Z",
+        "labels": [
+          "bug",
+          "deployment: self-hosted",
+          "status: needs triage",
+          "area: ai"
+        ]
+      },
+      {
+        "title": "feat: Improved publications section",
+        "url": "https://github.com/reactive-resume/reactive-resume/issues/3785",
+        "created_at": "2026-11-01T17:56:54Z",
+        "labels": [
+          "enhancement",
+          "deployment: self-hosted",
+          "status: needs triage",
+          "area: builder"
+        ]
+      },
+      {
+        "title": "Connecting to LM Studio agents",
+        "url": "https://github.com/reactive-resume/reactive-resume/issues/3740",
+        "created_at": "2026-10-31T00:30:59Z",
+        "labels": [
+          "bug",
+          "deployment: self-hosted",
+          "status: needs triage",
+          "v5",
+          "area: ai"
+        ]
+      }
+    ]
+  },
+  {
+    "repo": "AienTech/dossier",
+    "sampled_on": "2026-11-09",
+    "reports": [
+      {
+        "title": "Copy UI under cover letter",
+        "url": "https://github.com/AienTech/dossier/issues/101",
+        "created_at": "2026-11-09T18:41:41Z",
+        "labels": [
+          "enhancement"
+        ]
+      },
+      {
+        "title": "Connector: let search_jobs filter by experience level",
+        "url": "https://github.com/AienTech/dossier/issues/100",
+        "created_at": "2026-11-09T17:26:54Z",
+        "labels": [
+          "enhancement"
+        ]
+      },
+      {
+        "title": "A base cover letter: a letter of mine the AI adapts for each job",
+        "url": "https://github.com/AienTech/dossier/issues/99",
+        "created_at": "2026-11-09T15:29:07Z",
+        "labels": [
+          "enhancement"
+        ]
+      },
+      {
+        "title": "Add OpenAI Sign in with ChatGPT (SIWC) provider",
+        "url": "https://github.com/AienTech/dossier/issues/98",
+        "created_at": "2026-11-09T12:40:25Z",
+        "labels": [
+          "enhancement"
+        ]
+      },
+      {
+        "title": "Decide which parts of the resume are the most relevant to the role",
+        "url": "https://github.com/AienTech/dossier/issues/97",
+        "created_at": "2026-11-09T11:28:22Z",
+        "labels": [
+          "enhancement"
+        ]
+      }
+    ]
+  },
+  {
+    "repo": "browser-use/browser-use",
+    "sampled_on": "2026-11-09",
+    "reports": [
+      {
+        "title": "Feature Request: add descriptions to four built-in actions",
+        "url": "https://github.com/browser-use/browser-use/issues/6352",
+        "created_at": "2026-11-09T13:43:05Z",
+        "labels": []
+      }
+    ]
+  }
+]

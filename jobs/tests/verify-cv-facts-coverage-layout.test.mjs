@@ -1,0 +1,5 @@
+import{test}from'node:test';import assert from'node:assert/strict';import{diagnoseCoverage,metricClaims,auditClaims}from'../scripts/cv/verify-cv-facts.mjs';
+test('LaTeX layout metadata cannot manufacture a missing-count-coverage warning',()=>{const source=String.raw`\documentclass{article}
+\newcommand{\ResumeNavy}{1 ResumeNavy 1em same 4 tabularx 2 tabularx}
+\begin{document}\section{Experience}Built APIs and a 4D showcase site.\section{Education}GPA 3.82/4.0 \textbar{} Honors\end{document}`;assert.equal(diagnoseCoverage(source),null)});
+test('visible unrecognized counts still warn and fabricated recognized counts still block',()=>{const source=String.raw`\documentclass{article}\newcommand{\layout}{1em same}\begin{document}Leitete 45 Mitarbeiter an 3 Standorten.\end{document}`;assert.ok(diagnoseCoverage(source));assert.deepEqual([...metricClaims(String.raw`\documentclass{article}\begin{document}Managed 45 users.\end{document}`)],['45 users']);assert.deepEqual(auditClaims('Managed 45 users.','Managed 20 users.').invented,['45 users'])});

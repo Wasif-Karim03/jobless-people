@@ -1,0 +1,9 @@
+# Follow-up pipeline and résumé quality audit
+
+The owner requested a full review of the first real batch and every tailored résumé. Three independent agents audited pipeline state/export behavior, résumé facts/fit/layout, and letters/export files. The personal audit report (owner-only, not in this copy) records exact findings, derived wording changes, per-role judgments, current proofs and remaining evidence gaps.
+
+Reproduced two subset-export defects: temporarily omitted jobs lost browser history on subsequent saves, and export ownership metadata forgot omitted files. Both now preserve history/untouched ownership while retaining stale-review checks, strict import validation, withdrawal archiving and owner-edit protection. Meaningful browser/filesystem regressions cover omission/edit/re-add, portable history, invalid-import atomicity and owner-modified PDFs. The shortlist planner also requires an independent reviewer identity before showing reviewed readiness, matching the exporter boundary.
+
+Eight tailored résumé derivatives and three letter derivatives were revised using existing approved evidence. Masters, fact allowlist and design were unchanged. Seven complete packets require newly bound substantive reviews after these changes; stale prior reviews are not reused as current approval. The eighth sample remains held for qualifications. Historical notes and contradictory/duplicated logistics were clarified.
+
+No new private facts are in generic runtime source. Public availability checks, raw employer sources, runtime manifests, browser progress and Desktop exports remain local/ignored. Candidate-authored documents, derivative reviews and saved research remain in the authorized private personal workspace. No employer login, form, upload or submission occurred. No physical iPhone/relay verification or interview guarantee is implied.

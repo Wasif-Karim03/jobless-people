@@ -1,0 +1,12 @@
+{
+  "validated_on": "2026-11-13",
+  "files_indexed": 402,
+  "source_lines_indexed": 55407,
+  "declaration_candidates": 2859,
+  "broken_local_links": [],
+  "stale_source_fingerprints": [],
+  "inventory_tool_parses": true,
+  "runtime_changes_during_implementation": true,
+  "test_results": "See staged-validation.json for current runtime suites; historical original review is in the preserved archive.",
+  "ok": true
+}

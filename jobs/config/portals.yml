@@ -1,0 +1,2063 @@
+# Portal Scanner Configuration
+# Used by /career-ops scan to discover new offers automatically.
+#
+# Strategy (4 levels):
+#   0. Local parser → per-company `parser:` script for SSR/static career pages (zero-token)
+#   1. Playwright → careers_url of each company (real-time, reliable)
+#   2. HTTP JSON (WebFetch) → per-company `api:` on tracked_companies (see board_api_catalog below)
+#   3. WebSearch with site: filters (broad discovery, may be stale)
+#
+# IMPORTANT: Each company in tracked_companies MUST have careers_url.
+#   Prefer the BRANDED company careers URL whenever available; use ATS-hosted URL only as fallback.
+#   ✅ https://careers.mastercard.com   ⚠️ https://mastercard.wd1.myworkdayjobs.com (fallback only)
+#   ✅ https://openai.com/careers       ⚠️ https://jobs.ashbyhq.com/openai (fallback only)
+#   (OpenAI is on Ashby, not Greenhouse — the old greenhouse.io/openai board 404s as of 2026-07-22)
+#   Exception: ATS-hosted careers_url is acceptable when no branded careers page exists.
+#   Using raw ATS URLs when a branded page exists can cause false 410 errors (job ID mismatch).
+#
+# HOW TO CUSTOMIZE:
+#   1. Copy this file to portals.yml in the project root
+#   2. Edit title_filter.positive with YOUR target role keywords
+#   3. Add/remove companies in tracked_companies
+#   4. Adjust search_queries for your preferred job boards
+#   5. Set enabled: false on companies you don't care about
+
+# -- Scan history recheck policy (optional) --
+# By default, URLs recorded in data/scan-history.tsv are deduped forever.
+# Set recheck_after_days to let previously added URLs become eligible again
+# after N days, useful for roles that reopen or are republished at the same URL.
+# Permanent invalid statuses such as blocked host or malformed URL still remain
+# deduped forever.
+#
+# scan_history:
+#   recheck_after_days: 30
+
+# Enabled 2026-07-06: reopened roles at the same URL (e.g. the SpruceID case)
+# become eligible to re-enter the pipeline after 30 days.
+scan_history:
+  recheck_after_days: 30
+
+# -- Location filter (optional) --
+# Filter scanned jobs by location. Applied AFTER title filter, BEFORE dedup.
+# If this entire block is absent, all locations pass (current default behavior).
+#
+# Semantics (case-insensitive substring, in this order):
+#   - Empty location string on a job → pass (don't penalize missing data)
+#   - Any `always_allow` keyword present → pass (takes precedence over `block`)
+#   - Any `block` keyword present → reject
+#   - `allow` empty → pass (already cleared block)
+#   - `allow` non-empty → must match at least one keyword
+#
+# `always_allow` is optional. It rescues multi-location postings that name your
+# home region: with always_allow ["New York"] and block ["India"], a job listed
+# "Remote, New York or India" passes (New York wins), while "Remote, India" is
+# still rejected. Omit always_allow entirely and the filter behaves as before.
+#
+# Example below targets US-based remote + a couple of US metros, blocking
+# common foreign hubs. Customize to your geography.
+
+# location_filter:
+#   # always_allow is checked BEFORE block — keep this list to your home region only
+#   always_allow:
+#     - "United States"   # (replace with your home region)
+#     - "New York"
+#   allow:
+#     - "Remote"
+#     - "United States"
+#     - "USA"
+#     - "Atlanta"
+#     - "New York"
+#   block:
+#     - "India"
+#     - "Bengaluru"
+#     - "United Kingdom"
+#     - "London"
+#     - "Germany"
+#     - "France"
+#     - "Singapore"
+#     - "Japan"
+#     - "Brazil"
+#     - "Australia"
+
+# -- Salary filter (optional) --
+# Filter scanned jobs by annual compensation range. Applied AFTER location
+# filter, BEFORE dedup. Only applies when structured salary data exists.
+#
+# Semantics:
+#   - min/max are annual compensation filters (use annualized values)
+#   - max: 0 means "no upper limit"
+#   - If no salary data exists on a job, it passes (conservative behavior)
+#   - If both currencies are known and differ, the job is rejected by the salary filter
+#   - Partial ranges (min only or max only) work correctly
+#   - If this entire block is absent, salary is not filtered (default behavior)
+#
+# Example: target roles paying at least $100k, no upper limit
+# salary_filter:
+#   min: 100000
+#   max: 0
+#   currency: "USD"
+
+# -- Trust filter (optional) --
+# Enriches each scanned job with a trust score (0-100) and flags.
+# Jobs are NEVER dropped — only annotated. The trust score helps you
+# prioritize which postings to evaluate first.
+#
+# Heuristics (V1):
+#   1. URL structure validation (malformed or non-http URLs)
+#   2. Missing application URL
+#   3. Suspicious domain detection (link shorteners, form builders)
+#   4. Company ↔ domain mismatch (with ATS allowlist)
+#
+# If this block is absent or enabled: false, all jobs get score 100.
+#
+# trust_filter:
+#   enabled: true
+#   suspicious_domains:
+#     - "bit.ly"
+#     - "tinyurl.com"
+#     - "t.co"
+#     - "forms.gle"
+#     - "goo.gl"
+#     - "shorturl.at"
+#   # Override the built-in ATS allowlist (greenhouse, lever, workday, etc.).
+#   # URLs hosted on these domains skip the company↔domain mismatch check.
+#   # ats_allowlist:
+#   #   - "greenhouse.io"
+#   #   - "ashbyhq.com"
+#   #   - "lever.co"
+#   #   - "custom-ats.example.com"
+
+# -- Content filter (optional) --
+# Filters on the job DESCRIPTION text, not just the title — useful when
+# companies post generic titles ("Software Engineer") with very different
+# stacks. Case-insensitive substring match.
+# Semantics:
+#   - A job with no description always passes (see provider support below)
+#   - Any `negative` keyword present → reject
+#   - `positive` empty → pass (after clearing negatives)
+#   - `positive` non-empty → at least one keyword must be present
+#   - If this entire block is absent, descriptions are not filtered (default)
+#
+# Provider support: the scanner is zero-token and only reads descriptions that
+# a provider already returns in its list payload — it never fetches each job
+# page. Currently Lever (`descriptionPlain`) supplies descriptions; jobs from
+# providers that don't always pass this filter (they're never silently dropped).
+#
+# Example: keep roles that mention Rust/Go, drop legacy PHP/WordPress shops
+# content_filter:
+#   positive:
+#     - "rust"
+#     - "golang"
+#   negative:
+#     - "php"
+#     - "wordpress"
+
+
+# -- Seniority tier skip (top-level key; classifier in classify-tier.mjs) --
+# The tier classifier uses word-boundary regexes: 'senior' catches Senior /
+# Staff / Principal / Lead / Director / VP / Chief / Head of / III+. Plain
+# titles ("Software Engineer") fall back to 'mid' and PASS.
+# 2026-09-01 pilot (RELX Workday board): the 'intern' tier also swallowed
+# "Tech Accelerate Graduate Program - Software Engineer" x3 — the exact
+# new-grad postings this search wants — so internships are now excluded by
+# whole-word negatives in title_filter (word:Intern etc.) instead.
+skip_tiers: [senior]   # honoured by scan.mjs AND scan-ats-full.mjs (reverse scan) since 2026-09-01
+
+# -- Posting-age filter --
+# Only ingest postings ≤15 days old (user directive 2026-09-01: the scan runs
+# weekly, so a 15-day window loses nothing and older postings are not wanted;
+# was 20 from 2026-07-21). Postings with no detectable date are never skipped
+# ("don't penalize missing data"); Workday survivors get their real date from
+# the detail re-check (scan.mjs `enrich`) and this cap is applied once more.
+# User 2026-10-07: widened to 30 days for the job-search push ("go beyond the rules").
+max_posting_age_days: 30
+
+# -- Location filter --
+# US-only (updated 2026-09-01): six target states, US-remote anywhere, hybrid
+# anywhere in the US. A location string cannot tell on-site from hybrid, so the
+# scanner does NOT enforce the states: `allow` stays EMPTY (any US location
+# passes), foreign locations are rejected by `block`, and the on-site-vs-hybrid
+# call is made at evaluation (Block A geo check; policy in config/profile.yml
+# `location_flexibility`). A person's own states go in config/portals.local.yml
+# (lists there replace these). always_allow lists the target
+# states' markers so a city that collides with a blocked foreign name
+# ("Dublin, OH", "Berlin, PA", "Paris, IL") is rescued; it can never drop a
+# posting. Matching is word-boundary aware (scan.mjs compileLocationKeyword),
+# so ", MI" does not match "Remote, Milan".
+location_filter:
+  always_allow: &target_states
+    - "Ohio"
+    - ", OH"
+    - "OH-"          # Cardinal Health style: "OH-Dublin-Cardinal Place" (rescues from the Dublin block)
+    - "Dublin, OH"
+    - "Ithaca"
+    - "New York"
+    - ", NY"
+    - "NY-"
+    - "NYC"
+    - "Long Island"
+    # Added 2026-09-01: four more states.
+    - "Illinois"
+    - ", IL"
+    - "IL-"
+    - "Chicago"
+    - "Michigan"
+    - ", MI"
+    - "MI-"
+    - "Detroit"
+    - "Ann Arbor"
+    - "Pennsylvania"
+    - ", PA"
+    - "PA-"
+    - "Pittsburgh"
+    - "Philadelphia"
+    - "West Virginia"
+    - ", WV"
+    - "WV-"
+    # US-remote spellings that would otherwise die on a co-listed blocked
+    # country ("Remote - US or Canada", "United States; India").
+    - "Remote - US"
+    - "Remote, US"
+    - "Remote (US)"
+    - "US Remote"
+    - "US-Remote"
+    - "Remote - United States"
+    - "Remote, United States"
+  # Empty = "allow anything the block list doesn't reject" (scan.mjs:143).
+  #
+  # Emptied 2026-07-14. This used to be a remote-only whitelist, which silently
+  # dropped EVERY on-site/hybrid role outside Ohio and Ithaca before it ever
+  # reached the pipeline. That encoded the superseded 2026-07-08 Ohio/Ithaca-only
+  # policy; config/profile.yml + modes/_custom.md (2026-07-09) say location is not
+  # a constraint anywhere in the US. Non-US locations are still rejected by `block`,
+  # and `always_allow` (Ohio, Ithaca) still short-circuits ahead of it.
+  allow: []
+  block: &foreign_block
+    # (patched 2026-07-06 after first-scan leakage: Manila/Cardiff/UK-/Beijing/
+    #  Canada/Reykjavík/Belgrade/Remote-Mexico all passed the original list)
+    - "India"
+    - "Bengaluru"
+    - "Bangalore"
+    - "Hyderabad"
+    - "Pune"
+    - "Chennai"
+    - "Mumbai"
+    - "United Kingdom"
+    - "UK -"
+    - "UK-"
+    - "London"
+    - "Cardiff"
+    - "Edinburgh"
+    # "Manchester" removed 2026-07-14: collides with Manchester, NH now that `allow`
+    # is empty. "United Kingdom" already blocks the original.
+    - "Germany"
+    - "Berlin"
+    - "Munich"
+    # Added 2026-07-14: emptying `allow` made this block list load-bearing for the
+    # first time, and a German posting (flaschenpost, "Junior Analyst (m/w/d)",
+    # Office Münster) reached evaluation and scored 4.9 before being caught by hand.
+    - "Munster"
+    - "Münster"
+    - "Cologne"
+    - "Köln"
+    - "Hamburg"
+    - "Frankfurt"
+    - "Dusseldorf"
+    - "Düsseldorf"
+    - "Stuttgart"
+    - "Leipzig"
+    - "Dresden"
+    - "Nuremberg"
+    - "Hannover"
+    - "France"
+    - "Paris"
+    - "Spain"
+    - "Madrid"
+    - "Barcelona"
+    - "Poland"
+    - "Warsaw"
+    - "Krakow"
+    - "Netherlands"
+    - "Amsterdam"
+    - "Ireland"
+    - "Dublin"       # Ireland offices; Dublin OH is rescued by always_allow above
+    - "Singapore"
+    - "Japan"
+    - "Tokyo"
+    - "China"
+    - "Beijing"
+    - "Shanghai"
+    - "Hong Kong"
+    - "Taiwan"
+    - "Taipei"
+    - "Korea"
+    - "Seoul"
+    - "Philippines"
+    - "Manila"
+    - "Cebu"
+    - "Taguig"
+    - "Vietnam"
+    - "Indonesia"
+    - "Jakarta"
+    - "Thailand"
+    - "Bangkok"
+    - "Australia"
+    - "Sydney"
+    - "Melbourne"
+    - "New Zealand"
+    - "Auckland"
+    - "Canada"
+    - "Toronto"
+    - "Vancouver"
+    - "Montreal"
+    - "Brazil"
+    - "Remote - Mexico"
+    - "Mexico City"
+    - ", Mexico"
+    - "Argentina"
+    - "Buenos Aires"
+    - "Colombia"
+    - "Israel"
+    - "Tel Aviv"
+    - "Romania"
+    - "Portugal"
+    - "Lisbon"
+    - "Serbia"
+    - "Belgrade"
+    - "Iceland"
+    - "Reykjavík"
+    - "Reykjavik"
+    - "Switzerland"
+    - "Zurich"
+    - "Sweden"
+    - "Stockholm"
+    - "Denmark"
+    - "Copenhagen"
+    - "Norway"
+    - "Oslo"
+    - "Finland"
+    - "Helsinki"
+    - "Austria"
+    # "Vienna" removed 2026-07-14: collides with Vienna, VA (a real US tech metro)
+    # now that `allow` is empty. "Austria" already blocks the original.
+    - "Belgium"
+    - "Brussels"
+    - "Italy"
+    - "Milan"
+    - "Czech"
+    - "Prague"
+    - "Estonia"
+    - "Tallinn"
+    - "Dubai"
+    - "UAE"
+    - "Nigeria"
+    - "Lagos"
+    - "Egypt"
+    - "Cairo"
+    - "Kenya"
+    - "Nairobi"
+    # Added 2026-09-15 after the post-reorg pilot scan let these through (MongoDB
+    # Gurugram, remoteok Kuala Lumpur and "Remoto", jobicy LATAM, themuse Hungary).
+    # Replayed over data/scan-history.tsv (3,003 rows) and the 2,470 pending
+    # pipeline rows first: 14 distinct postings newly blocked, all foreign, no US
+    # posting lost. Deliberately left out because they are also US place names:
+    # Turkey, Peru (", Peru" instead), Lima, Athens, Moscow, Lebanon, Jordan.
+    - "Gurugram"
+    - "Gurgaon"
+    - "Noida"
+    - "Delhi"        # Delhi, NY is rescued by always_allow ", NY"
+    - "Malaysia"
+    - "Kuala Lumpur"
+    - "Hungary"
+    - "Budapest"
+    - "LATAM"
+    - "Latin America"
+    - "Remoto"
+    - "Oman"
+    - "Muscat"
+    - "Saudi Arabia"
+    - "Riyadh"
+    - "Qatar"
+    - "Doha"
+    - "Monterrey"
+    - "Lithuania"
+    - "Vilnius"
+    - "Bulgaria"
+    - "Ukraine"
+    - "Kyiv"
+    - "Pakistan"
+    - "Lahore"
+    - "Karachi"
+    - "Bangladesh"
+    - "Dhaka"
+    - "Sri Lanka"
+    - "Costa Rica"
+    - "Chile"
+    - ", Peru"
+    - "Uruguay"
+    - "Ecuador"
+    - "Guatemala"
+    - "Istanbul"
+    - "Turkiye"
+    - "South Africa"
+    - "Cape Town"
+    - "Johannesburg"
+    - "Morocco"
+    - "Latvia"
+    - "Croatia"
+    - "Slovakia"
+    - "Greece"
+  # A location with letters but none in Latin script (remoteok's Arabic place
+  # names, once repaired from its double-encoded feed) cannot be spelled by the
+  # list above. Every US posting is written in Latin script.
+  block_non_latin: true
+
+# -- Title filter --
+# The scanner uses these keywords to decide if a title is relevant.
+# At least 1 positive must match AND 0 negatives must match (case-insensitive).
+# Tracks (confirmed 2026-07-06): data analytics PRIMARY; SWE/full-stack and
+# frontend/design engineer secondary; all new-grad level.
+
+title_filter:
+  positive:
+    # -- Data / analytics (PRIMARY track) --
+    - "Data Analyst"
+    - "Data Analytics"
+    - "Analytics"
+    - "Business Intelligence"
+    - "Business Intel"    # 2026-09-01 pilot miss: "Data Science/Business Intel Analyst I"
+    - "Data Engineer"
+    # -- Analyst family (loosened 2026-07-08 for Ohio bank/insurer/health-system
+    #    backbone — they post entry roles under these titles, not "Data Analyst".
+    #    Negatives above still block Sales/Manager/Consultant/Advisor variants.) --
+    - "Business Analyst"
+    - "Financial Analyst"
+    - "Finance Analyst"   # 2026-09-01 pilot miss: "Commercial Finance Analyst"
+    # -- Adjacent analyst families (added 2026-07-14, "Local10" campaign).
+    #    Regional corporates post entry analytics seats under these
+    #    titles far more often than under "Data Analyst". The `negative` list
+    #    still blocks the Manager/Consultant/Advisor/Sales variants of each. --
+    - "Operations Analyst"
+    - "Product Analyst"
+    - "Marketing Analyst"
+    - "Insights Analyst"
+    - "Revenue Analyst"
+    - "Revenue Operations"
+    - "RevOps"
+    - "Supply Chain Analyst"
+    - "Pricing Analyst"
+    - "Decision Support"
+    - "Data Operations"
+    - "Systems Analyst"
+    - "Applications Analyst"
+    - "Risk Analyst"
+    - "Reporting Analyst"
+    - "Actuarial Analyst"
+    - "Quantitative Analyst"
+    # 2026-09-01 corpus check: entry analyst seats in the target states that had
+    # no matching word (A&F "Assistant/Associate Analyst, Forecasting", KeyBank
+    # "Consumer Analyst Development Program", Fifth Third "Fraud Analyst I").
+    - "Associate Analyst"
+    - "Analyst Development Program"
+    - "Development Program Analyst"
+    - "Fraud Analyst"
+    - "Credit Analyst"
+    - "Research Analyst"
+    - "Logistics Analyst"
+    - "Data Governance"
+    # -- Applied AI (adjacent track; added 2026-07-08) --
+    - "Data Scientist"
+    - "Data Science"      # 2026-09-01 pilot miss: "Data Science/Business Intel Analyst I"
+    - "Machine Learning"
+    - "ML Engineer"
+    - "AI Engineer"
+    - "Applied Scientist"
+    # -- Software engineering --
+    - "Software Engineer"
+    - "Software Developer"
+    # 2026-09-01 corpus check (29,644 live postings across the tracked boards):
+    # titles that were slipping past the two lines above.
+    - "Software Development"   # "Software Development Engineer" (Amazon SDE) matched neither
+    - "Application Developer"
+    - "Applications Developer"
+    - "Programmer"
+    - "Java Developer"
+    - "Python Developer"
+    - ".NET Developer"
+    - "Solutions Engineer"
+    - "Site Reliability"
+    - "Platform Engineer"
+    - "Full Stack"
+    - "Full-Stack"
+    - "Fullstack"
+    - "Backend"
+    - "Back End"
+    - "Web Developer"
+    - "Web Engineer"
+    # -- Frontend / design engineering --
+    - "Frontend"
+    - "Front End Developer"   # 2026-09-01: bare "Front End" matched grocery "Front End Coordinator" (a grocer, 3 times in one pilot)
+    - "Front End Engineer"
+    - "Front-End"
+    # 2026-09-01: bare "Design Engineer" matched HVAC and chip roles on public
+    # boards (Carrier, Micron). " + " is an AND-group: every term must appear.
+    - "Design Engineer + UI"
+    - "Design Engineer + Front"
+    - "Design Engineer + Web"
+    - "Design Engineer + Product"
+    - "UI Engineer"
+    - "UX Engineer"
+    # -- New-grad programs (added 2026-09-01 after the RELX pilot). A non-tech
+    #    graduate program can slip through on this word alone; the evaluation,
+    #    not the scanner, sorts those out. --
+    - "Graduate Program"
+    # (2026-07-06: removed bare new-grad markers from positive — they let
+    #  non-tech roles through, e.g. "Entry Level Border Patrol Agent" and
+    #  "New Graduate RN" from The Muse. A role keyword above must match;
+    #  new-grad markers still boost via seniority_boost below.)
+  negative:
+    # Senior+ is handled by skip_tiers (word-boundary-safe); only patterns the
+    # tier classifier does NOT catch belong here.
+    # (patched 2026-07-06: first scan let corporate-ladder rungs through —
+    #  Mgr / Supervisor / Consultant / Advisor / Expert sit above new-grad)
+    - "Manager"
+    - "Mgr"
+    - "Supervisor"
+    - "Consultant"
+    - "Consulting"        # 2026-09-01: RELX's "Consulting Data Engineer" band asks 10+ yrs
+    - "Advisor"
+    - "Expert"
+    - "Architect"
+    # Internships (moved here from skip_tiers 2026-09-01 so "Graduate Program"
+    # titles survive). `word:` = whole-word match, so "Internal" / "International"
+    # are untouched.
+    - "word:Intern"
+    - "word:Internship"
+    - "word:Trainee"
+    - "word:Co-op"
+    # Non-engineering roles that the new-grad markers otherwise pull in.
+    # 2026-09-01: bare "Sales" also killed "Sales Operations Analyst" (a RevOps
+    # seat on the positive list), so the sales family is now spelled out.
+    - "Sales Executive"
+    - "Sales Representative"
+    - "Sales Development"
+    - "Sales Engineer"
+    - "Sales Support"
+    - "Sales Account"
+    - "Solution Sales"
+    - "Inside Sales"
+    - "Telesales"
+    - "Pre-Sales"
+    - "Presales"
+    - "Account Executive"
+    - "Head of Sales"
+    - "Recruiter"
+    # Clearance-required roles are a hard SKIP (a clearance needs citizenship)
+    - "Clearance"
+    - "Cleared"
+    - "TS/SCI"
+    - "Top Secret"
+    # Stacks / domains out of scope
+    - "iOS"
+    - "Android"
+    - "Embedded"
+    - "Firmware"
+    - "FPGA"
+    - "ASIC"
+    - "Blockchain"
+    - "Web3"
+    - "PHP"
+    - "Ruby"
+    - "Mainframe"
+    - "COBOL"
+    - "Salesforce Admin"
+    - "Oracle EBS"
+    - "SAP "
+  seniority_boost:
+    # Relevance boosters for the new-grad search (not required to match)
+    - "New Grad"
+    - "New Graduate"
+    - "Entry Level"
+    - "Early Career"
+    - "Graduate"
+    - "Junior"
+    - "Associate"
+    - "Engineer I"
+    - "Analyst I"
+    - "Developer I"
+
+# -- Search queries --
+# Each query triggers a WebSearch. Use site: to filter by portal.
+# The scanner extracts title, URL, and company from results.
+
+search_queries:
+  # -- Ashby --
+  - name: Ashby — New Grad SWE
+    query: 'site:jobs.ashbyhq.com "Software Engineer" "New Grad" OR "Entry Level" OR "Early Career" United States OR Remote'
+    enabled: true
+
+  - name: Ashby — Data Analyst / Analytics
+    query: 'site:jobs.ashbyhq.com "Data Analyst" OR "Analytics Engineer" OR "Business Intelligence" United States OR Remote'
+    enabled: true
+
+  - name: Ashby — Frontend / Design Engineer
+    query: 'site:jobs.ashbyhq.com "Design Engineer" OR "Frontend Engineer" OR "UI Engineer" United States OR Remote'
+    enabled: true
+
+  # -- Greenhouse --
+  - name: Greenhouse — New Grad SWE
+    query: 'site:boards.greenhouse.io OR site:job-boards.greenhouse.io "Software Engineer" "New Grad" OR "Entry Level" OR "Early Career"'
+    enabled: true
+
+  - name: Greenhouse — Data Analyst / Analytics
+    query: 'site:boards.greenhouse.io OR site:job-boards.greenhouse.io "Data Analyst" OR "Analytics Engineer" OR "Data Engineer I"'
+    enabled: true
+
+  - name: Greenhouse — Frontend / Design Engineer
+    query: 'site:boards.greenhouse.io OR site:job-boards.greenhouse.io "Design Engineer" OR "Frontend Engineer" OR "Web Engineer"'
+    enabled: true
+
+  # -- Lever --
+  - name: Lever — New Grad / Entry
+    query: 'site:jobs.lever.co "New Grad" OR "Entry Level" OR "Associate" "Software Engineer" OR "Data Analyst"'
+    enabled: true
+
+  # -- Workday tenants (broad sweep; tracked_companies cover the big ones directly) --
+  - name: Workday — SWE I / Data Analyst
+    query: 'site:myworkdayjobs.com "Software Engineer I" OR "Associate Software Engineer" OR "Data Analyst" United States'
+    enabled: true
+
+  # -- New-grad boards & aggregators --
+  - name: Built In — Entry level
+    query: 'site:builtin.com "entry level" "software engineer" OR "data analyst" OR "frontend"'
+    enabled: true
+
+  - name: YC Work at a Startup — New Grad
+    query: 'site:workatastartup.com "New Grad" OR "Entry Level" OR "Junior" Engineer OR Analyst'
+    enabled: true
+
+  - name: HN Who's Hiring — New Grad
+    query: 'site:news.ycombinator.com "who is hiring" "new grad" OR "junior" OR "entry level"'
+    enabled: true
+
+  - name: LinkedIn — New Grad SWE/Data (may be stale)
+    query: 'site:linkedin.com/jobs "new grad" OR "entry level" "software engineer" OR "data analyst" United States'
+    enabled: true
+
+# -- Tracked companies --
+# Companies whose career pages are checked directly.
+# scan_method: playwright (default), websearch, local_parser
+# For Greenhouse companies, add api: field for faster structured JSON access.
+#
+# Provider routing (scan.mjs):
+#   By default each entry is auto-detected from `careers_url` against the
+#   loaded providers in providers/*.mjs (local-parser, ashby, greenhouse, lever).
+#   local-parser runs first when parser.command + parser.script are set.
+#
+#   Optional fields on a tracked_companies entry:
+#     provider: <id>     — force a specific provider, skipping detect().
+#     transport: http    — reserved for future transports. Defaults to http.
+#
+# For SSR/static career pages, add parser.command + parser.script. The command
+# can be python3, node, or another local executable. The script must print JSON
+# jobs to stdout: [{ "title": "...", "url": "...", "location": "..." }]
+#
+# Generic local parser examples. Most parser scripts are company-specific and
+# already know their target careers URL. `args` are optional and can help the
+# parser author (reuse across companies, debug flags, JSON snapshots, etc.).
+#
+# JavaScript parser:
+# - name: Example JS Company
+#   careers_url: https://example.com/careers
+#   scan_method: local_parser
+#   parser:
+#     command: node
+#     script: scripts/parsers/example-js-company-jobs.js
+#     format: jobs-json-v1
+#   enabled: true
+#
+# Python parser:
+# - name: Example Python Company
+#   careers_url: https://example.org/jobs
+#   scan_method: local_parser
+#   parser:
+#     command: python3
+#     script: scripts/parsers/example_python_company_jobs.py
+#     format: jobs-json-v1
+#   enabled: true
+
+# ── Provider auto-detection ───────────────────────────────────────
+# scan.mjs auto-loads everything in providers/*.mjs and tries each
+# provider's detect() in order. URL patterns recognized:
+#
+#   greenhouse      job-boards(.eu)?.greenhouse.io/<slug>  (or api: field)
+#   ashby           jobs.ashbyhq.com/<slug>
+#   lever           jobs.(eu.)?lever.co/<slug>
+#   workable        apply.workable.com/<slug>
+#   smartrecruiters (careers|jobs).smartrecruiters.com/<slug>
+#   recruitee       <slug>.recruitee.com
+#   bamboohr        <tenant>.bamboohr.com               (or api: field)
+#   breezy          <tenant>.breezy.hr                  (or api: field)
+#   solidjobs       solid.jobs/public-api/offers/<division>
+#   comeet          api: https://www.comeet.co/careers-api/2.0/company/<uid>/positions?token=<token>
+#   personio        <slug>.jobs.personio.(de|com)
+#   pinpoint        <slug>.pinpointhq.com
+#   rippling        ats.rippling.com/<slug>/jobs
+#   jibeapply       <slug>.jibeapply.com/jobs  (or provider: jibeapply + api: for a branded host's own /jobs path)
+#   workday         <tenant>.wd<N>.myworkdayjobs.com[/<locale>]/<board>
+#   avature         <tenant>.avature.net  (branded host → provider: avature + api: the /careers/SearchJobs URL)
+#   amazon          amazon.jobs           (global board; provider: amazon + an amazon: filter block, see below)
+#   successfactors  *.successfactors.(eu|com) / *.jobs2web.com  (SAP SF Recruiting Marketing / RMK boards;
+#                   branded hosts like jobs.<company>.com need provider: successfactors + api: <board origin>)
+#
+# When the public careers URL is a branded custom domain (e.g.
+# careers.adyen.com), set `provider: smartrecruiters` explicitly to
+# bypass detect(). The `provider:` field wins over auto-detection.
+#
+# Some providers are job boards / aggregators with no per-company careers
+# URL to detect, so they must be selected with an explicit `provider:`
+# field: 4dayweek, arbeitnow, arbeitsagentur, getonbrd, glints, himalayas, ibm, jobicy,
+# jobstreet, justjoin, landingjobs, nofluffjobs, remoteok, remotive, thehub,
+# weworkremotely, workingnomads. Examples for every built-in provider are below.
+
+# ── Built-in provider examples ────────────────────────────────────
+# Commented config for each provider in providers/. Copy a stanza into
+# tracked_companies, uncomment, and adjust. Auto-detected providers only
+# need careers_url; the rest need provider: plus any fields shown.
+#
+# -- Auto-detected company ATS (careers_url is enough) --
+#
+# - name: Example BambooHR Co
+#   careers_url: https://exampleco.bamboohr.com/careers   # any *.bamboohr.com host
+#   enabled: true
+#
+# - name: Example Breezy Co
+#   careers_url: https://exampleco.breezy.hr              # any *.breezy.hr host
+#   enabled: true
+#
+# - name: Example Pinpoint Co
+#   careers_url: https://exampleco.pinpointhq.com         # any *.pinpointhq.com host
+#   enabled: true
+#
+# - name: Example Rippling Co
+#   careers_url: https://ats.rippling.com/exampleco/jobs  # any ats.rippling.com/<slug>
+#   enabled: true
+#
+# - name: Example JibeApply Co
+#   careers_url: https://exampleco.jibeapply.com/jobs     # any *.jibeapply.com/jobs host
+#   max_pages: 50          # optional page cap (10 jobs/page, default 50, max 500) —
+#                          # raise it for a tenant with 500+ open postings (a warning
+#                          # is logged if the cap truncates real results)
+#   enabled: true
+#
+# - name: Example Workday Co
+#   careers_url: https://exampleco.wd5.myworkdayjobs.com/en-US/exampleco-careers  # any <tenant>.wd<N>.myworkdayjobs.com
+#   max_pages: 100         # optional page cap (20 jobs/page, default 100, max 1500) —
+#                          # raise it for a tenant with 2000+ open postings (a warning
+#                          # is logged if the cap truncates real results)
+#   enabled: true
+#
+# - name: Example Avature Co
+#   # Avature career site. Auto-detects any *.avature.net host; for a branded
+#   # host that proxies Avature, set provider: avature + api: the SearchJobs URL.
+#   careers_url: https://exampleco.avature.net/careers/SearchJobs
+#   max_pages: 50          # optional page cap (only 6 jobs/page — Avature's hard
+#                          # limit — so ~300 postings by default, max 200 pages)
+#   enabled: true
+#
+# - name: Example SuccessFactors Co
+#   # SAP SuccessFactors Recruiting Marketing (RMK, ex-jobs2web) branded board —
+#   # what many large industrials run at their own domain (jobs.<company>.com).
+#   # Branded hosts carry no "successfactors" string, so set provider: explicitly
+#   # and point api: at the board origin (host only, no path). The provider pulls
+#   # the public /tile-search-results fragment (zero-token, no auth).
+#   careers_url: https://www.exampleco.com/careers   # public/branded careers page
+#   provider: successfactors
+#   api: https://jobs.exampleco.com                  # RMK board origin
+#   enabled: true
+#
+# - name: SolidJobs — Engineering
+#   # division path is required; one of:
+#   # it, engineering, marketing, sales, hr, logistics, finances, other
+#   careers_url: https://solid.jobs/public-api/offers/engineering
+#   enabled: true
+#
+# -- Job boards / aggregators (no careers_url; set provider: explicitly) --
+#
+# - name: Amazon / AWS                    # global amazon.jobs board
+#   provider: amazon
+#   amazon:                # keys pass straight through to the search.json API
+#     normalized_country_code: [DEU]   # array → facet filter (…[]=DEU); REQUIRED-ish,
+#                                       # the board is 100k+ postings otherwise
+#     base_query: machine learning      # optional keyword filter
+#     # loc_query: Berlin               # optional free-text location (fuzzy, not a hard filter)
+#   enabled: true
+#
+# - name: 4 Day Week                      # 4-day-week / reduced-hours roles
+#   provider: 4dayweek
+#   max_pages: 3          # optional page cap (25 jobs/page, default 3, max 50)
+#   enabled: true
+#
+# - name: The Hub                         # Nordic/EU startup board
+#   provider: thehub
+#   max_pages: 3          # optional page cap (15 jobs/page, default 3, max 67)
+#   enabled: true
+#
+# - name: Arbeitnow                       # EU/DACH-heavy board, newest-first
+#   provider: arbeitnow
+#   max_pages: 3          # optional page cap (100 jobs/page, default 3, max 50)
+#   enabled: true
+#
+# - name: Arbeitsagentur — AI Roles      # German federal jobs API
+#   provider: arbeitsagentur
+#   arbeitsagentur:
+#     keywords: ["AI Engineer", "Machine Learning"]  # required (>=1)
+#     wo: Berlin          # optional anchor city ('' / omit = all of Germany)
+#     umkreis: 50         # optional km radius around wo (0-1000)
+#     days: 30            # optional recency window (1-1000)
+#     size: 100           # optional results per keyword (1-100)
+#   enabled: true
+#
+# - name: Glints — Indonesia             # SE-Asia aggregator (SG/ID/MY/VN)
+#   provider: glints
+#   searchKeywords: "AI Engineer"
+#   countryCode: ID       # optional 2-letter code (default ID)
+#   enabled: true
+#
+# - name: Jobstreet — Indonesia          # SEEK aggregator
+#   provider: jobstreet
+#   searchKeywords: "Software Engineer"
+#   siteKey: ID-Main      # SEEK site key (ID-Main, SG-Main, MY-Main)
+#   searchLocation: ""    # optional location filter
+#   enabled: true
+#
+# - name: IBM — Germany SWE              # IBM global careers
+#   provider: ibm
+#   ibm:
+#     country: Germany                      # optional facet filter
+#     categories: ["Software Engineering"]  # optional facet filter
+#   enabled: true
+#
+# - name: Dassault Systèmes              # single-company; Exalead card_search_api
+#   careers_url: https://www.3ds.com/careers/jobs   # auto-detects on *.3ds.com
+#   provider: dassault                    # optional — 3ds.com host also auto-detects
+#   enabled: true                         # ~445 English postings (zero-token XML)
+#
+# -- Remote-job feeds (no careers_url, no extra fields) --
+# title_filter / location_filter defined above still apply.
+#
+# - name: Himalayas
+#   provider: himalayas
+# - name: Landing.jobs                    # tech board, Europe-focused
+#   provider: landingjobs
+#   enabled: true
+#
+# - name: RemoteOK
+#   provider: remoteok
+#   enabled: true
+#
+# - name: Remotive
+#   provider: remotive
+#   enabled: true
+#
+# - name: Get on Board
+#   provider: getonbrd
+#   enabled: true
+#
+# - name: NoDesk
+#   provider: nodesk
+#   enabled: true
+#
+# - name: We Work Remotely
+#   provider: weworkremotely
+#   enabled: true
+#
+# - name: Working Nomads
+#   provider: workingnomads
+#   enabled: true
+#
+# - name: Jobicy
+#   provider: jobicy
+#   enabled: true
+#
+# - name: Hacker News "Who is hiring?"    # monthly "Ask HN: Who is hiring?" thread
+#   provider: hackernews
+#   enabled: true
+#
+# - name: Jobspresso                      # curated remote roles (public WordPress feed)
+#   provider: jobspresso
+#   enabled: true
+#
+# - name: The Muse                        # board-wide public jobs API
+#   provider: themuse
+#   enabled: true
+#
+# Comeet needs the full careers-api URL (it carries a per-tenant token that a
+# branded careers page does not expose), so set it via the api: field — e.g.:
+#
+#   - name: Spark Hire
+#     careers_url: https://www.comeet.com/jobs/spark-hire/30.005
+#     api: https://www.comeet.co/careers-api/2.0/company/30.005/positions?token=YOUR_TOKEN
+#     enabled: true
+#
+# Find <uid> and <token> in Comeet under Settings → Sourcing → Careers Website →
+# Integrated website → Careers API.
+#
+# Personio (common across DACH/EU) auto-detects from its careers host and
+# pulls the public no-auth XML feed at <slug>.jobs.personio.de/xml — e.g.:
+#
+#   - name: Example GmbH
+#     careers_url: https://example-gmbh.jobs.personio.de
+#     enabled: true
+#
+# Teamtailor auto-detects from a <slug>.teamtailor.com careers host and reads
+# the public no-auth /jobs.rss feed — e.g.:
+#
+#   - name: Example Co
+#     careers_url: https://example.teamtailor.com
+#     enabled: true
+#
+#   # If the tenant fronts a branded careers domain, set provider: teamtailor
+#   # explicitly and point careers_url at that host (it serves the same feed):
+#   - name: Example Co (branded)
+#     careers_url: https://careers.example.com
+#     provider: teamtailor
+#     enabled: true
+#
+# Some JibeApply sites run on a branded custom domain rather than
+# *.jibeapply.com (iCIMS acquired Jibe in 2019, and tenants can front the
+# same API on their own domain). Set provider: jibeapply and point api: at
+# the branded host's /api/jobs endpoint — e.g.:
+#
+#   - name: Booking.com
+#     careers_url: https://jobs.booking.com/booking/jobs
+#     api: https://jobs.booking.com/api/jobs
+#     provider: jibeapply
+#     enabled: true
+
+
+tracked_companies:
+
+  # Rebuilt 2026-07-06 for a new-grad search (data analytics primary;
+  # SWE + frontend/design secondary). Every entry's board/API was verified by a
+  # parallel agent sweep plus manual curl re-checks on 2026-07-06.
+
+  # -- Ohio / Midwest --
+
+  - name: LexisNexis Risk Solutions
+    careers_url: https://relx.wd3.myworkdayjobs.com/relx
+    notes: "Workday CXS verified 2026-07-06 (261 postings). Branded page: https://risk.lexisnexis.com/careers. New-grad/entry titles seen on board"
+    enabled: true
+
+  - name: Reynolds and Reynolds
+    careers_url: https://www.reyrey.com/company/careers
+    scan_method: websearch
+    scan_query: "site:reyrey.com/company/careers 'Software Developer' OR 'Trainee' OR 'Entry Level'"
+    notes: ""
+    enabled: true
+
+  - name: "84.51°"
+    careers_url: https://www.8451.com/careers
+    api: https://boards-api.greenhouse.io/v1/boards/8451/jobs
+    notes: "Verified 2026-07-06 (16 postings)"
+    enabled: true
+
+  - name: "Kroger Technology & Digital"
+    careers_url: https://jobs.kroger.com/
+    scan_method: websearch
+    scan_query: "site:jobs.kroger.com 'Software Engineer' OR 'Data Analyst' OR 'Entry Level'"
+    notes: "Has JSON API with no scanner provider yet: https://eluq.fa.us2.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisition"
+    enabled: true
+
+  - name: CoverMyMeds
+    careers_url: https://mckesson.wd3.myworkdayjobs.com/External_Careers
+    notes: "Workday CXS verified 2026-07-06 (426 postings). Branded page: https://careers.covermymeds.com/. New-grad/entry titles seen on board"
+    enabled: true
+
+  - name: Root Insurance
+    careers_url: https://ats.rippling.com/joinroot/jobs
+    notes: "Rippling ATS verified 2026-07-06 (12 postings). Branded page: https://www.joinroot.com/careers/"
+    enabled: true
+
+  - name: Progressive Insurance
+    careers_url: https://careers.progressive.com/
+    scan_method: websearch
+    scan_query: "site:careers.progressive.com 'Software Engineer' OR 'Data Analyst' OR 'IT'"
+    notes: ""
+    enabled: true
+
+  - name: Nationwide
+    careers_url: https://nationwide.wd1.myworkdayjobs.com/Nationwide_Career
+    notes: "Workday CXS verified 2026-07-06 (147 postings). Branded page: https://careers.nationwide.com/. New-grad/entry titles seen on board"
+    enabled: true
+
+  - name: Cardinal Health
+    careers_url: https://cardinalhealth.wd1.myworkdayjobs.com/EXT
+    notes: "Workday CXS verified 2026-07-06 (785 postings). Branded page: https://jobs.cardinalhealth.com. New-grad/entry titles seen on board"
+    enabled: true
+
+  - name: Fifth Third Bank
+    careers_url: https://fifththird.wd5.myworkdayjobs.com/53careers
+    notes: "Workday CXS verified 2026-07-06 (947 postings). Branded page: https://www.53.com/content/fifth-third/en/careers.html. New-grad/entry titles seen on board"
+    enabled: true
+
+  - name: Huntington National Bank
+    careers_url: https://huntington.wd12.myworkdayjobs.com/HNBcareers
+    notes: "Workday CXS verified 2026-07-06 (620 postings). Branded page: https://careers.huntington.com. New-grad/entry titles seen on board"
+    enabled: true
+
+  - name: JPMorgan Chase
+    careers_url: https://careers.jpmorgan.com
+    scan_method: websearch
+    scan_query: "site:careers.jpmorgan.com 'Software Engineer' OR 'Data Analyst' OR 'Entry Level'"
+    notes: "Has JSON API with no scanner provider yet: https://jpmc.fa.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?on. New-grad/entry titles seen on board"
+    enabled: true
+
+  - name: Battelle
+    careers_url: https://jobs.battelle.org/us/en/home
+    scan_method: websearch
+    scan_query: "site:jobs.battelle.org 'Software Engineer' OR 'Data Analyst' OR 'Research Scientist'"
+    notes: ". CAUTION: clearance-heavy employer — clearance roles are a SKIP"
+    enabled: true
+
+  - name: OCLC
+    careers_url: https://oclc.wd1.myworkdayjobs.com/OCLC_Careers
+    notes: "Workday CXS verified 2026-07-06 (30 postings). Branded page: https://www.oclc.org/en/careers.html"
+    enabled: true
+
+  - name: Vertiv
+    careers_url: https://www.vertiv.com/en-us/about/career-center/
+    scan_method: websearch
+    scan_query: "site:www.vertiv.com 'Software Engineer' OR 'Data Analyst' OR 'Entry Level'"
+    notes: "Has JSON API with no scanner provider yet: https://egup.fa.us2.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisition. New-grad/entry titles seen on board"
+    enabled: true
+
+  - name: Rocket Companies
+    careers_url: https://careers.rocket.com/
+    scan_method: websearch
+    scan_query: "site:careers.rocket.com 'Software Engineer' OR 'Data Engineer' OR 'Data Analyst'"
+    notes: ""
+    enabled: true
+
+  - name: Duolingo
+    careers_url: https://careers.duolingo.com
+    api: https://boards-api.greenhouse.io/v1/boards/duolingo/jobs
+    notes: "Verified 2026-07-06 (65 postings). New-grad/entry titles seen on board"
+    enabled: true
+
+  - name: PNC Bank
+    careers_url: https://pnc.wd5.myworkdayjobs.com/External
+    notes: "Workday External board verified via POST (2000 postings). Workday CXS verified 2026-07-06 (? postings). Branded page: https://careers.pnc.com/global/en"
+    enabled: true
+
+  - name: Epic Systems
+    careers_url: https://careers.epic.com
+    scan_method: websearch
+    scan_query: "site:careers.epic.com 'Software Developer' OR 'Technical Solutions' OR 'Project Manager'"
+    notes: ""
+    enabled: true
+
+  - name: Sherwin-Williams
+    careers_url: https://careers.sherwin-williams.com/us/en/home.html
+    scan_method: websearch
+    scan_query: "site:careers.sherwin-williams.com 'Data Analyst' OR 'Software Engineer' OR 'IT'"
+    notes: ""
+    enabled: true
+
+  # -- Ohio metro employers (added 2026-07-14) --
+  # Large regional employers missing from the roster. Every board below was
+  # probed directly on 2026-07-14 (Workday CXS POST / SuccessFactors / UKG /
+  # Oracle ORC REST); job counts are what the board returned that day.
+
+  - name: Bread Financial
+    careers_url: https://careers.breadfinancial.com/us/en
+    scan_method: websearch
+    scan_query: "site:careers.breadfinancial.com 'Data Analyst' OR 'Software Engineer' OR 'Analytics' OR 'Entry Level'"
+    notes: "Verified 2026-07-14: branded careers site runs on Phenom People (no scanner provider) — search-results page reachable (200), no public JSON feed found. Ohio HQ (formerly Alliance Data); card/loyalty analytics shop."
+    enabled: true
+
+  - name: Safelite
+    careers_url: https://belron.wd3.myworkdayjobs.com/Safelite_Careers
+    notes: "Workday CXS verified 2026-07-14 (703 postings). Tenant is parent 'belron' (wd3), board Safelite_Careers. Branded page: https://careers.safelite.com. Board is technician-heavy — filter titles hard for tech/analytics roles."
+    enabled: true
+
+  - name: Designer Brands (DSW)
+    careers_url: https://designerbrands.com/careers/
+    scan_method: websearch
+    scan_query: "site:myjobs.adp.com/designerbrands OR site:designerbrands.com/careers 'Data Analyst' OR 'Analytics' OR 'Software Engineer'"
+    notes: "Verified 2026-07-14: careers page links to ADP Recruiting board https://myjobs.adp.com/designerbrands/cx (200). ADP has no scanner provider, hence websearch. Ohio HQ (DSW)."
+    enabled: true
+
+  - name: Bath & Body Works
+    careers_url: https://careers.bathandbodyworks.com/en/job-search-results/
+    scan_method: websearch
+    scan_query: "site:careers.bathandbodyworks.com 'Data Analyst' OR 'Analytics' OR 'Software Engineer' OR 'Associate'"
+    notes: "Verified 2026-07-14: branded careers site (200) backed by Oracle Taleo (lbrands.taleo.net careersection) + Avature talent community; no public JSON feed. Ohio HQ."
+    enabled: true
+
+  - name: Abercrombie & Fitch
+    careers_url: https://abercrombie.wd108.myworkdayjobs.com/anf
+    notes: "Workday CXS verified 2026-07-14 (2459 postings). Unusual wd108 tenant, board 'anf'. Branded page: https://corporate.abercrombie.com/careers. Board is mostly store/retail — filter titles for New Albany OH Home Office tech/analytics roles."
+    enabled: true
+
+  - name: Scotts Miracle-Gro
+    careers_url: https://scottsmiraclegro.wd5.myworkdayjobs.com/SMGExternal
+    notes: "Workday CXS verified 2026-07-14 (217 postings). Branded page: https://careers.scotts.com. Marysville OH HQ."
+    enabled: true
+
+  - name: American Electric Power
+    careers_url: https://aep.wd1.myworkdayjobs.com/AEPCareerSite
+    notes: "Workday CXS verified 2026-07-14 (128 postings). Branded page: https://careers.aep.com. Ohio HQ utility; IT/data roles on board."
+    enabled: true
+
+  - name: Worthington Enterprises
+    careers_url: https://www.worthingtonenterprises.com/careers
+    scan_method: websearch
+    scan_query: "site:worthingtonenterprises.com/careers OR site:fa-eygo-saasfaprod1.fa.ocs.oraclecloud.com 'Data Analyst' OR 'Software Engineer' OR 'IT'"
+    notes: "Verified 2026-07-14: Oracle Recruiting Cloud (tenant fa-eygo-saasfaprod1, site CX_2001). Public JSON API works but has no scanner provider yet: https://fa-eygo-saasfaprod1.fa.ocs.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&finder=findReqs;siteNumber=CX_2001 (TotalJobsCount 78). Ohio HQ; board is manufacturing-heavy."
+    enabled: true
+
+  - name: Installed Building Products
+    careers_url: https://installedbuildingproducts.com/careers/
+    scan_method: websearch
+    scan_query: "site:recruiting.ultipro.com/IBP1000IBP 'Analyst' OR 'Software' OR 'Data' OR 'IT'"
+    notes: "Verified 2026-07-14: UKG Pro (UltiPro) board https://recruiting.ultipro.com/IBP1000IBP/JobBoard/bfc73ebf-09a2-4831-a2a8-5d7cb5926e1a/ (200). No scanner provider for UKG, hence websearch. Ohio HQ; board is installer/field-heavy — corporate tech roles are a minority."
+    enabled: true
+
+  - name: Nationwide Children's Hospital
+    careers_url: https://nationwidechildrens.wd5.myworkdayjobs.com/NCHCareers
+    notes: "Workday CXS verified 2026-07-14 (616 postings). Branded page: https://www.nationwidechildrens.org/careers. Ohio; clinical-heavy board but hires health-IT / data / Epic analysts."
+    enabled: true
+
+  - name: OhioHealth
+    careers_url: https://ohiohealth.wd5.myworkdayjobs.com/OhioHealthJobs
+    notes: "Workday CXS verified 2026-07-14 (965 postings). Branded page: https://careers.ohiohealth.com. Ohio health system; filter titles for analyst / IT / data roles."
+    enabled: true
+
+  - name: The Ohio State University
+    careers_url: https://osu.wd1.myworkdayjobs.com/OSUCareers
+    notes: "Workday CXS verified 2026-07-14 (1006 postings). Board covers the university AND Wexner Medical Center. Branded page: https://hr.osu.edu/careers. Large board — filter titles for Data Analyst / Business Analyst / Application Developer."
+    enabled: true
+
+  - name: Grange Insurance
+    careers_url: https://www.grangeinsurance.com/careers
+    scan_method: websearch
+    scan_query: "site:recruiting.ultipro.com/GRA1009GMC 'Analyst' OR 'Data' OR 'Software' OR 'IT'"
+    notes: "Verified 2026-07-14: UKG Pro (UltiPro) board https://recruiting.ultipro.com/GRA1009GMC/JobBoard/59c4f4ab-af79-401b-8093-07af99fb34ac (200). No UKG scanner provider, hence websearch. Ohio HQ insurer."
+    enabled: true
+
+  - name: Big Lots
+    careers_url: https://biglots.com/jobs/
+    scan_method: websearch
+    scan_query: "site:myhrcenter.rec.pro.ukg.net/VAR1003VARW OR site:biglots.com/jobs 'Analyst' OR 'Data' OR 'Store Support Center'"
+    notes: "Verified 2026-07-14: careers portal is UKG at https://myhrcenter.rec.pro.ukg.net/VAR1003VARW/JobBoard/130290fb-239c-4d7f-a808-643cd4aaf114/ (200). CAUTION: bought out of bankruptcy by Variety Wholesalers (2025) — the UKG tenant is VAR* (Variety), corporate roles now split Ohio / Henderson NC and the Ohio corporate footprint is much smaller than pre-2025. Treat corporate-analytics openings as rare."
+    enabled: true
+
+  - name: Procter & Gamble
+    careers_url: https://www.pgcareers.com/global/en
+    scan_method: websearch
+    scan_query: "site:pgcareers.com 'Data Scientist' OR 'Data Analyst' OR 'Software Engineer' OR 'Entry Level' Cincinnati"
+    notes: "Verified 2026-07-14: pgcareers.com runs on Phenom People (no scanner provider); search-results page reachable (200), no public JSON feed found. Cincinnati HQ; strong campus/early-career pipeline (IT & Analytics)."
+    enabled: true
+
+  - name: GE Aerospace
+    careers_url: https://careers.geaerospace.com/global/en
+    scan_method: websearch
+    scan_query: "site:careers.geaerospace.com 'Digital Technology' OR 'Data Analyst' OR 'Software Engineer' OR 'Edison' Cincinnati OR Evendale"
+    notes: "Verified 2026-07-14: Phenom People career site (200), no public JSON feed. Evendale/Cincinnati HQ; Digital Technology Leadership Program is the new-grad path. CAUTION: many roles are ITAR/export-controlled or require a US security clearance — those are a SKIP for this candidate; check each posting's eligibility line."
+    enabled: true
+
+  - name: Western & Southern Financial Group
+    careers_url: https://www.westernsouthern.com/careers
+    scan_method: websearch
+    scan_query: "site:careers-westernsouthern.icims.com 'Analyst' OR 'Data' OR 'Software' OR 'Developer'"
+    notes: "Verified 2026-07-14: iCIMS tenant careers-westernsouthern.icims.com/jobs/search (200, JS-rendered, no public JSON API). Downtown Cincinnati HQ insurer."
+    enabled: true
+
+  - name: Cincinnati Children's Hospital
+    careers_url: https://jobs.cincinnatichildrens.org/us/en
+    scan_method: websearch
+    scan_query: "site:jobs.cincinnatichildrens.org 'Data Analyst' OR 'Business Intelligence' OR 'Software Engineer' OR 'Epic'"
+    notes: "Verified 2026-07-14: Phenom People career site (200), no public JSON feed. Cincinnati; research + health-IT/BI analyst roles alongside clinical."
+    enabled: true
+
+  - name: TriHealth
+    careers_url: https://careers.trihealth.com/
+    scan_method: websearch
+    scan_query: "site:careers.trihealth.com OR site:fa-evly-saasfaprod1.fa.ocs.oraclecloud.com 'Analyst' OR 'Data' OR 'Epic' OR 'IT'"
+    notes: "Verified 2026-07-14: Oracle Recruiting Cloud (tenant fa-evly-saasfaprod1, site CX_1). Public JSON API works but has no scanner provider yet: https://fa-evly-saasfaprod1.fa.ocs.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&finder=findReqs;siteNumber=CX_1 (TotalJobsCount 532). Cincinnati health system; clinical-heavy board."
+    enabled: true
+
+  - name: altafiber
+    careers_url: https://www.altafiber.com/about-us/careers
+    scan_method: websearch
+    scan_query: "site:myjobs.adp.com/altafibercareers OR site:altafiber.com/about-us/careers 'Analyst' OR 'Data' OR 'Software' OR 'Engineer'"
+    notes: "Verified 2026-07-14: careers page links to ADP Recruiting board https://myjobs.adp.com/altafibercareers/cx (200). ADP has no scanner provider, hence websearch. Cincinnati (formerly Cincinnati Bell)."
+    enabled: true
+
+  - name: Cintas
+    careers_url: https://careers.cintas.com/
+    provider: successfactors
+    api: https://careers.cintas.com
+    notes: "SAP SuccessFactors RMK verified 2026-07-14 — branded host serves /tile-search-results/ (50 job tiles on page 1). Cincinnati HQ; board is route-driver/sales heavy, so filter titles hard for IT/analytics."
+    enabled: true
+
+  - name: E.W. Scripps
+    careers_url: https://scripps.wd115.myworkdayjobs.com/Scripps_Careers
+    notes: "Workday CXS verified 2026-07-14 (91 postings). Unusual wd115 tenant. Branded page: https://scripps.com/careers/. Cincinnati HQ broadcaster; data/product roles appear alongside newsroom postings."
+    enabled: true
+
+  - name: University of Cincinnati
+    careers_url: https://jobs.uc.edu
+    provider: successfactors
+    api: https://jobs.uc.edu
+    sfVariant: csb
+    notes: "SAP SuccessFactors CSB verified 2026-07-14 via POST /services/recruiting/v1/jobs (totalJobs 333). RMK /tile-search-results/ returns the empty-shell signature, so the CSB variant is pinned explicitly. Cincinnati; university + UC Health staff roles incl. research/data analysts."
+    enabled: true
+
+  # -- Ithaca, NY / Cornell area (added 2026-07-08 for the Ithaca target) --
+  # Location filter is Ithaca-only within NY, so these surface Ithaca (+ remote)
+  # roles and drop each employer's non-Ithaca NY postings automatically.
+
+  - name: Cornell University
+    careers_url: https://cornell.wd1.myworkdayjobs.com/CornellCareerPage
+    notes: "Workday CXS verified 2026-07-08 (152 postings, mostly Ithaca Main Campus / Tompkins County). Branded page: https://hr.cornell.edu/jobs. IT, data-analyst, research-analyst and software-developer roles on board."
+    enabled: true
+
+  - name: Tompkins Financial
+    careers_url: https://careers.tompkinsfinancial.com/jobs
+    provider: jibeapply
+    api: https://careers.tompkinsfinancial.com/api/jobs
+    notes: "JibeApply (branded iCIMS) verified 2026-07-08 (41 postings). Ithaca-HQ community bank ($7.8B) — AML Specialist, Internal Auditor, Infrastructure Engineer, Digital Banking roles in Ithaca."
+    enabled: true
+
+  - name: Ursa Space Systems
+    careers_url: https://ursaspacesystems.applytojob.com/apply
+    scan_method: websearch
+    scan_query: "site:ursaspacesystems.applytojob.com OR site:ursaspace.com 'Data Scientist' OR 'Data Analyst' OR 'Software Engineer' OR 'AI Engineer'"
+    notes: "Ithaca satellite/geospatial data-analytics startup (Cornell spinout). JazzHR/applytojob board — no direct scanner provider, so websearch method. ~5 US openings as of 2026-06."
+    enabled: true
+
+  # -- National new-grad-friendly tech --
+
+  - name: Anthropic
+    careers_url: https://www.anthropic.com/careers
+    api: https://boards-api.greenhouse.io/v1/boards/anthropic/jobs
+    notes: "Added 2026-07-21 (411 postings, 330 US). Board is overwhelmingly Staff+/Senior — 231 of 330 US roles have a comp floor above $300k, and the title/comp band is the level proxy (the Logistics years field is boilerplate on all of them). Expect the title filter to surface mostly out-of-reach seats; the accessible entry point is the Fellows Program, which is a separate Airtable form and will NOT appear in this API"
+    enabled: true
+
+  - name: OpenAI
+    careers_url: https://jobs.ashbyhq.com/openai
+    notes: "Added 2026-07-22 (724 postings, 567 US). Ashby API verified: https://api.ashbyhq.com/posting-api/job-board/openai?includeCompensation=true. Branded page https://openai.com/careers returns 403 to fetchers, so the ATS URL is used per the fallback exception above. US band floors: p10 $177k, p25 $216k, median $234k — lower than Anthropic's, and 224 of 567 US roles state no years bar (a real signal here). Zero residency/new-grad/entry-level titles across all 724, so there is no early-career door"
+    enabled: true
+
+  - name: Datadog
+    careers_url: https://careers.datadoghq.com/
+    api: https://boards-api.greenhouse.io/v1/boards/datadog/jobs
+    notes: "Verified 2026-07-06 (413 postings). New-grad/entry titles seen on board"
+    enabled: true
+
+  - name: HubSpot
+    careers_url: https://www.hubspot.com/careers
+    api: https://boards-api.greenhouse.io/v1/boards/hubspotjobs/jobs
+    notes: "Verified 2026-07-06 (169 postings). New-grad/entry titles seen on board"
+    enabled: true
+
+  - name: Cloudflare
+    careers_url: https://www.cloudflare.com/careers/
+    api: https://boards-api.greenhouse.io/v1/boards/cloudflare/jobs
+    notes: "Verified 2026-07-06 (240 postings). New-grad/entry titles seen on board"
+    enabled: true
+
+  - name: Stripe
+    careers_url: https://stripe.com/jobs
+    api: https://boards-api.greenhouse.io/v1/boards/stripe/jobs
+    notes: "Verified 2026-07-06 (490 postings). New-grad/entry titles seen on board"
+    enabled: true
+
+  - name: Figma
+    careers_url: https://www.figma.com/careers/
+    api: https://boards-api.greenhouse.io/v1/boards/figma/jobs
+    notes: "Verified 2026-07-06 (169 postings). New-grad/entry titles seen on board"
+    enabled: true
+
+  - name: Vercel
+    careers_url: https://vercel.com/careers
+    api: https://boards-api.greenhouse.io/v1/boards/vercel/jobs
+    notes: "Verified 2026-07-06 (64 postings). New-grad/entry titles seen on board"
+    enabled: true
+
+  - name: Ramp
+    careers_url: https://jobs.ashbyhq.com/ramp
+    notes: "Ashby API verified 2026-07-06 (123 postings). Branded page: https://ramp.com/careers. New-grad/entry titles seen on board"
+    enabled: true
+
+  - name: Plaid
+    careers_url: https://jobs.ashbyhq.com/plaid
+    notes: "Ashby API verified 2026-07-06 (109 postings). Branded page: https://plaid.com/careers/. New-grad/entry titles seen on board"
+    enabled: true
+
+  - name: Affirm
+    careers_url: https://www.affirm.com/careers
+    api: https://boards-api.greenhouse.io/v1/boards/affirm/jobs
+    notes: "Verified 2026-07-06 (175 postings). New-grad/entry titles seen on board"
+    enabled: true
+
+  - name: Twilio
+    careers_url: https://www.twilio.com/en-us/company/jobs
+    api: https://boards-api.greenhouse.io/v1/boards/twilio/jobs
+    notes: "Verified 2026-07-06 (152 postings). New-grad/entry titles seen on board"
+    enabled: true
+
+  - name: Squarespace
+    careers_url: https://www.squarespace.com/about/careers
+    api: https://boards-api.greenhouse.io/v1/boards/squarespace/jobs
+    notes: "Verified 2026-07-06 (16 postings). New-grad/entry titles seen on board"
+    enabled: true
+
+  - name: DoorDash
+    careers_url: https://careersatdoordash.com
+    api: https://boards-api.greenhouse.io/v1/boards/doordashusa/jobs
+    notes: "Verified 2026-07-06 (446 postings). New-grad/entry titles seen on board"
+    enabled: true
+
+  - name: Instacart
+    careers_url: https://instacart.careers/careers/
+    api: https://boards-api.greenhouse.io/v1/boards/instacart/jobs
+    notes: "Verified 2026-07-06 (156 postings). New-grad/entry titles seen on board"
+    enabled: true
+
+  - name: Reddit
+    careers_url: https://redditinc.com/careers
+    api: https://boards-api.greenhouse.io/v1/boards/reddit/jobs
+    notes: "Verified 2026-07-06 (185 postings)"
+    enabled: true
+
+  - name: Discord
+    careers_url: https://discord.com/careers
+    api: https://boards-api.greenhouse.io/v1/boards/discord/jobs
+    notes: "Verified 2026-07-06 (59 postings). New-grad/entry titles seen on board"
+    enabled: true
+
+  - name: Notion
+    careers_url: https://jobs.ashbyhq.com/notion
+    notes: "Ashby API verified 2026-07-06 (146 postings). Branded page: https://www.notion.com/careers. New-grad/entry titles seen on board"
+    enabled: true
+
+  - name: Linear
+    careers_url: https://jobs.ashbyhq.com/linear
+    notes: "Ashby API verified 2026-07-06 (24 postings). Branded page: https://linear.app/careers. CAUTION: clearance-heavy employer — clearance roles are a SKIP"
+    enabled: true
+
+  - name: Retool
+    careers_url: https://retool.com/careers
+    scan_method: websearch
+    scan_query: "site:job-boards.greenhouse.io/retool 'Software Engineer' OR 'Engineer'"
+    notes: "Greenhouse/Ashby tokens 404; websearch fallback."
+    enabled: true
+
+  - name: Airtable
+    careers_url: https://airtable.com/careers
+    api: https://boards-api.greenhouse.io/v1/boards/airtable/jobs
+    notes: "Verified 2026-07-06 (37 postings). New-grad/entry titles seen on board"
+    enabled: true
+
+  - name: Webflow
+    careers_url: https://webflow.com/careers
+    api: https://boards-api.greenhouse.io/v1/boards/webflow/jobs
+    notes: "Verified 2026-07-06 (22 postings)"
+    enabled: true
+
+  - name: Atlassian
+    careers_url: https://www.atlassian.com/company/careers/all-jobs
+    scan_method: websearch
+    scan_query: "site:atlassian.com/company/careers 'Software Engineer' OR 'Graduate'"
+    notes: ""
+    enabled: true
+
+  - name: Asana
+    careers_url: https://asana.com/jobs
+    api: https://boards-api.greenhouse.io/v1/boards/asana/jobs
+    notes: "Verified 2026-07-06 (151 postings). New-grad/entry titles seen on board"
+    enabled: true
+
+  - name: Dropbox
+    careers_url: https://jobs.dropbox.com
+    api: https://boards-api.greenhouse.io/v1/boards/dropbox/jobs
+    notes: "Verified 2026-07-06 (49 postings)"
+    enabled: true
+
+  - name: Robinhood
+    careers_url: https://careers.robinhood.com
+    api: https://boards-api.greenhouse.io/v1/boards/robinhood/jobs
+    notes: "Verified 2026-07-06 (132 postings). New-grad/entry titles seen on board"
+    enabled: true
+
+  - name: Coinbase
+    careers_url: https://www.coinbase.com/careers
+    api: https://boards-api.greenhouse.io/v1/boards/coinbase/jobs
+    notes: "Verified 2026-07-06 (128 postings). New-grad/entry titles seen on board"
+    enabled: true
+
+  - name: Gusto
+    careers_url: https://gusto.com/about/careers
+    api: https://boards-api.greenhouse.io/v1/boards/gusto/jobs
+    notes: "Verified 2026-07-06 (79 postings). New-grad/entry titles seen on board"
+    enabled: true
+
+  - name: Rippling
+    careers_url: https://ats.rippling.com/rippling/jobs
+    notes: "Rippling ATS verified 2026-07-06 (752 postings). Branded page: https://www.rippling.com/careers. New-grad/entry titles seen on board"
+    enabled: true
+
+  - name: Brex
+    careers_url: https://www.brex.com/careers
+    api: https://boards-api.greenhouse.io/v1/boards/brex/jobs
+    notes: "Verified 2026-07-06 (260 postings). New-grad/entry titles seen on board"
+    enabled: true
+
+  - name: Mercury
+    careers_url: https://mercury.com/careers
+    api: https://boards-api.greenhouse.io/v1/boards/mercury/jobs
+    notes: "Verified 2026-07-06 (54 postings). CAUTION: clearance-heavy employer — clearance roles are a SKIP"
+    enabled: true
+
+  - name: Whatnot
+    careers_url: https://careers.whatnot.com
+    scan_method: websearch
+    scan_query: "site:jobs.ashbyhq.com/whatnot 'Software Engineer' OR 'New Grad'"
+    notes: "Ashby token 404; websearch fallback. . New-grad/entry titles seen on board"
+    enabled: true
+
+  - name: Zapier
+    careers_url: https://jobs.ashbyhq.com/zapier
+    notes: "Ashby API verified 2026-07-06 (16 postings). Branded page: https://zapier.com/jobs. CAUTION: clearance-heavy employer — clearance roles are a SKIP"
+    enabled: true
+
+  - name: GitLab
+    careers_url: https://about.gitlab.com/jobs/
+    api: https://boards-api.greenhouse.io/v1/boards/gitlab/jobs
+    notes: "Verified 2026-07-06 (146 postings). CAUTION: clearance-heavy employer — clearance roles are a SKIP"
+    enabled: true
+
+  - name: Toast
+    careers_url: https://careers.toasttab.com
+    api: https://boards-api.greenhouse.io/v1/boards/toast/jobs
+    notes: "Verified 2026-07-06 (263 postings). New-grad/entry titles seen on board"
+    enabled: true
+
+  - name: Klaviyo
+    careers_url: https://www.klaviyo.com/careers
+    api: https://boards-api.greenhouse.io/v1/boards/klaviyo/jobs
+    notes: "Verified 2026-07-06 (170 postings). New-grad/entry titles seen on board"
+    enabled: true
+
+  - name: Wayfair
+    careers_url: https://www.aboutwayfair.com/careers
+    scan_method: websearch
+    scan_query: "site:wayfair.com/careers/jobs 'Software Engineer' OR 'Data Analyst' OR 'Data Scientist'"
+    notes: ""
+    enabled: true
+
+  - name: MongoDB
+    careers_url: https://www.mongodb.com/careers
+    api: https://boards-api.greenhouse.io/v1/boards/mongodb/jobs
+    notes: "Verified 2026-07-06 (398 postings). New-grad/entry titles seen on board"
+    enabled: true
+
+  - name: Elastic
+    careers_url: https://www.elastic.co/careers
+    api: https://boards-api.greenhouse.io/v1/boards/elastic/jobs
+    notes: "Verified 2026-07-06 (191 postings). New-grad/entry titles seen on board"
+    enabled: true
+
+  - name: Grammarly
+    careers_url: https://www.grammarly.com/jobs
+    scan_method: websearch
+    scan_query: "site:grammarly.com/jobs 'Software Engineer' OR 'Machine Learning'"
+    notes: "Greenhouse/Ashby tokens 404; websearch fallback."
+    enabled: true
+
+  - name: 1Password
+    careers_url: https://jobs.ashbyhq.com/1password
+    notes: "Ashby API verified 2026-07-06 (62 postings). Branded page: https://1password.com/careers. New-grad/entry titles seen on board"
+    enabled: true
+
+  - name: Shopify
+    careers_url: https://www.shopify.com/careers
+    scan_method: websearch
+    scan_query: "site:shopify.com/careers 'Software Engineer' OR 'Developer'"
+    notes: ""
+    enabled: true
+
+  # -- Data / analytics-heavy --
+
+  - name: Snowflake
+    careers_url: https://careers.snowflake.com/us/en
+    scan_method: websearch
+    scan_query: "site:careers.snowflake.com 'Software Engineer' OR 'Data Analyst' OR 'New Grad'"
+    notes: ""
+    enabled: true
+
+  - name: Databricks
+    careers_url: https://www.databricks.com/company/careers
+    api: https://boards-api.greenhouse.io/v1/boards/databricks/jobs
+    notes: "Verified 2026-07-06 (787 postings). New-grad/entry titles seen on board"
+    enabled: true
+
+  # dbt Labs removed 2026-09-15: it merged into Fivetran (tracked below), the
+  # dbtlabsinc Greenhouse board returns 404, and getdbt.com careers now lists
+  # Fivetran jobs. No Greenhouse, Ashby or Lever slug variant resolves.
+
+  - name: Hex
+    careers_url: https://hex.tech/careers/
+    api: https://boards-api.greenhouse.io/v1/boards/hextechnologies/jobs
+    notes: "Verified 2026-07-06 (26 postings)"
+    enabled: true
+
+  - name: Sigma Computing
+    careers_url: https://sigmacomputing.com/careers
+    api: https://boards-api.greenhouse.io/v1/boards/sigmacomputing/jobs
+    notes: "Verified 2026-07-06 (70 postings). New-grad/entry titles seen on board"
+    enabled: true
+
+  - name: ThoughtSpot
+    careers_url: https://thoughtspot.wd5.myworkdayjobs.com/careers
+    notes: "Workday board live but returned 0 postings on bare query — watch first scans. Workday CXS verified 2026-07-06 (? postings). Branded page: https://www.thoughtspot.com/careers"
+    enabled: true
+
+  - name: Fivetran
+    careers_url: https://www.fivetran.com/careers
+    api: https://boards-api.greenhouse.io/v1/boards/fivetran/jobs
+    notes: "Verified 2026-07-06 (131 postings). New-grad/entry titles seen on board"
+    enabled: true
+
+  - name: Posit
+    careers_url: https://posit.co/about/careers/
+    api: https://boards-api.greenhouse.io/v1/boards/rstudio/jobs
+    notes: "Verified 2026-07-06 (8 postings)"
+    enabled: true
+
+  - name: Domo
+    careers_url: https://www.domo.com/careers
+    scan_method: websearch
+    scan_query: "site:domo.wd12.myworkdayjobs.com 'Software Engineer' OR 'Data Analyst'"
+    notes: "Workday tenant found but board name unresolved; websearch fallback."
+    enabled: true
+
+  - name: Starburst Data
+    careers_url: https://www.starburst.io/careers/
+    api: https://boards-api.greenhouse.io/v1/boards/starburst/jobs
+    notes: "Verified 2026-07-06 (14 postings)"
+    enabled: true
+
+  - name: Hightouch
+    careers_url: https://jobs.ashbyhq.com/hightouch
+    notes: "Ashby API verified 2026-07-06 (1 postings). Branded page: https://hightouch.com/careers"
+    enabled: true
+
+  - name: Omni Analytics
+    careers_url: https://jobs.ashbyhq.com/omni
+    notes: "Ashby API verified 2026-07-06 (25 postings). Branded page: https://omni.co/careers"
+    enabled: true
+
+
+  # -- Mid-size / Midwest / analytics additions (2026-07-06, odds-lens rebalance) --
+  # Lower-competition tier: regional employers, insurers, health systems,
+  # Midwest SaaS/analytics. Verified by agent sweep 2026-07-06.
+
+  - name: CareSource
+    careers_url: https://caresource.wd1.myworkdayjobs.com/CareSource
+    notes: "Workday CXS verified 2026-07-06 (103 postings). Workday CXS POST verified (103 jobs). Board is clinical/ops-heavy but has IT/analytics titles; entry-level 'I' roles present (Actuarial Analyst I, Care Coordina"
+    enabled: true
+
+  - name: Winsupply
+    careers_url: https://careers.smartrecruiters.com/Winsupply1
+    notes: "SmartRecruiters verified 2026-07-06 (26 postings). SmartRecruiters (public JSON API verified, 26 jobs, company id Winsupply1). Two open Software Developer roles; Associate titles and internship/rotational-appren"
+    enabled: true
+
+  - name: Crown Equipment
+    careers_url: https://us-careers.crown.com/
+    scan_method: websearch
+    scan_query: "site:us-careers.crown.com (software OR developer OR engineer OR 'information technology')"
+    notes: "US jobs on own Radancy-style site us-careers.crown.com (200, no public JSON found). apply.workable.com/crown-equipment exists but is Australia-only (77 jobs) —"
+    enabled: true
+
+  - name: Kettering Health
+    careers_url: https://careers-ketteringhealth.icims.com/jobs/search
+    scan_method: websearch
+    scan_query: "site:careers-ketteringhealth.icims.com (analyst OR 'information technology' OR Epic OR data)"
+    notes: "iCIMS tenant careers-ketteringhealth.icims.com (search page returns 200); no clean public JSON API. Board is clinical/nursing-heavy; health IT/data roles are a"
+    enabled: true
+
+  - name: Premier Health
+    careers_url: https://careers.premierhealth.com/careers
+    scan_method: websearch
+    scan_query: "site:careers.premierhealth.com/careers (software OR data OR analyst OR engineer)"
+    notes: "Eightfold PCSX career site (verified 200); JSON API /api/apply/v2/jobs returns 'Not authorized for PCSX' so no machine-readable feed. Hospital board — overwhelm"
+    enabled: true
+
+  - name: Synchrony Financial
+    careers_url: https://synchronyfinancial.wd5.myworkdayjobs.com/careers
+    notes: "Workday CXS verified 2026-07-06 (45 postings). Verified via POST (total 45). Tenant is 'synchronyfinancial', not 'synchrony'. Tech-heavy (Solution Architect, Technical Product Owner, Analyst); BLP intern and"
+    enabled: true
+
+  - name: Midmark
+    careers_url: https://hcor.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1
+    scan_method: websearch
+    scan_query: "site:hcor.fa.us2.oraclecloud.com 'Software Engineer' OR 'Data Analyst'"
+    notes: "Has JSON API with no scanner provider yet: https://hcor.fa.us2.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisition. Oracle Recruiting Cloud (tenant hcor, site CX_1) with working public JSON API (TotalJobsCount 36). Real software roles (Software Engineer, Software Architect, D"
+    enabled: true
+
+  - name: Paycor
+    careers_url: https://careers.paychex.com/careers/jobs?tags1=Paycor
+    scan_method: websearch
+    scan_query: "site:careers.paychex.com 'Software Engineer' OR 'Data Analyst'"
+    notes: "Has JSON API with no scanner provider yet: https://careers.paychex.com/api/jobs?page=1&tags1=Paycor. Paycor merged into Paychex; hiring now runs on Paychex's iCIMS career site with a working JSON API (548 total jobs, 81 tagged Paycor; supports searchText param)"
+    enabled: true
+
+  - name: Great American Insurance
+    careers_url: https://gaig.wd1.myworkdayjobs.com/GAIG_External
+    notes: "Workday CXS verified 2026-07-06 (146 postings). Workday CXS POST verified (146 jobs). Insurance-heavy board (underwriting/claims) but has Business Analyst, Tax Analyst, Trainee Development Program titles; sep"
+    enabled: true
+
+  - name: Medpace
+    careers_url: https://careers.medpace.com/jobs
+    scan_method: websearch
+    scan_query: "site:careers.medpace.com/jobs (data analyst OR programmer OR biostatistics OR 'entry level')"
+    notes: "Uses iCIMS (uscareers-medpace.icims.com) behind careers.medpace.com; no public JSON API found. Greenhouse/Lever/Workday probes all 404/422. New-grad signal unas"
+    enabled: true
+
+  - name: Total Quality Logistics
+    careers_url: https://careers.tql.com/en_US/TQLexternalcareers
+    scan_method: websearch
+    scan_query: "site:careers.tql.com ('software' OR 'data' OR 'IT' OR 'engineer' OR 'analyst')"
+    notes: "tql.com/careers 301s to careers.tql.com (Avature-style proprietary portal, page reachable 200); Greenhouse/Lever 404, Workday tenant 401. Board dominated by sal"
+    enabled: true
+
+  - name: Cincinnati Insurance
+    careers_url: https://www.cinfin.com/cincinnati-insurance-careers/openings
+    scan_method: websearch
+    scan_query: "site:cinfin.taleo.net (analyst OR developer OR 'information technology' OR actuarial)"
+    notes: "Oracle Taleo (cinfin.taleo.net/careersection/ex, reachable 200); no public JSON API. Insurance-heavy board but hires IT/actuarial; new-grad signal unassessed."
+    enabled: true
+
+  - name: CAS
+    careers_url: https://recruiting.ultipro.com/AME1095ACHM/JobBoard/c06ddd6c-8fd2-42b0-96f5-4d70bdc7655a/
+    scan_method: websearch
+    scan_query: "site:recruiting.ultipro.com 'Software Engineer' OR 'Data Analyst'"
+    notes: "Has JSON API with no scanner provider yet: https://recruiting.ultipro.com/AME1095ACHM/JobBoard/c06ddd6c-8fd2-42b0-96f5-4d70bdc7655a/J. UKG Pro (UltiPro) board, verified via JSON POST API (POST body: {'opportunitySearch':{'Top':200,'Skip':0,'QueryString':'','OrderBy':[],'Filters':[]},'matchCrite"
+    enabled: true
+
+  - name: Quantum Health
+    careers_url: https://jobs.jobvite.com/quantum-health/jobs
+    scan_method: websearch
+    scan_query: "site:jobs.jobvite.com/quantum-health (engineer OR analyst OR data OR software)"
+    notes: "Jobvite board (no public JSON API); board fetched (200) with ~21 roles — heavy clinical/sales (RN, Medical Director, VP Sales), only a few tech roles (Network E"
+    enabled: true
+
+  - name: Branch
+    careers_url: https://jobs.ashbyhq.com/branchinsurance
+    notes: "Ashby verified 2026-07-06 (7 postings). Ashby org 'branchinsurance' verified (7 jobs, all at 'Branch HQ'). NOTE: greenhouse token 'branch' is a DIFFERENT company (Branch fintech, payments) — do"
+    enabled: true
+
+  - name: Bold Penguin
+    careers_url: https://secure7.saashr.com/ta/6207022.careers?CareersSearch=&ein_id=118952899&lang=en-US
+    scan_method: websearch
+    scan_query: "site:secure7.saashr.com 6207022.careers Bold Penguin OR site:boldpenguin.com careers"
+    notes: "Greenhouse/Ashby/Lever all 404; careers page links to UKG Ready (saashr) board which is JS-rendered — reachable (200) but job list not machine-readable via curl"
+    enabled: true
+
+  - name: Lower
+    careers_url: https://lower.wd1.myworkdayjobs.com/lower_external_careers
+    notes: "Workday CXS verified 2026-07-06 (14 postings). Workday CXS POST verified (total 14). Board is loan-officer/mortgage-ops heavy; only a handful of tech roles (Senior Data Engineer, SDET, Staff SWE). lower.com/"
+    enabled: true
+
+  - name: Upstart
+    careers_url: https://careers.upstart.com/jobs
+    api: https://boards-api.greenhouse.io/v1/boards/upstart/jobs
+    notes: "Verified 2026-07-06 (94 postings). Greenhouse token 'upstart' verified, 94 jobs. Mix of engineering, ML, credit/lending ops; several Analyst/Associate titles but no explicit New Grad program post"
+    enabled: true
+
+  - name: Beam Benefits
+    careers_url: https://jobs.lever.co/beam
+    scan_method: websearch
+    scan_query: "site:jobs.lever.co 'Software Engineer' OR 'Data Analyst'"
+    notes: "Has JSON API with no scanner provider yet: https://api.lever.co/v0/postings/beam?mode=json. Lever org 'beam' verified (board title 'Beam Benefits') but API currently returns 0 published postings — search-engine caches show recent roles (Sr SWE, Sr Data"
+    enabled: true
+
+  - name: Path Robotics
+    careers_url: https://boards.greenhouse.io/pathrobotics
+    api: https://boards-api.greenhouse.io/v1/boards/pathrobotics/jobs
+    notes: "Verified 2026-07-06 (36 postings). Greenhouse token 'pathrobotics' verified, 36 jobs. Heavy on field service technicians/hardware/machine builders; ML/robotics software roles present but a minori"
+    enabled: true
+
+  - name: Encova Insurance
+    careers_url: https://encova.wd1.myworkdayjobs.com/Search
+    notes: "Workday CXS verified 2026-07-06 (16 postings). Small board, insurance-heavy (underwriting/claims); only a few tech roles (Sr SWE AWS, Data Steward); no entry-level titles seen."
+    enabled: true
+
+  - name: Hyland Software
+    careers_url: https://careers-hyland.icims.com/jobs/search?ss=1
+    scan_method: websearch
+    scan_query: "site:careers-hyland.icims.com software engineer OR developer OR 'early career'"
+    notes: "iCIMS-hosted (careers-hyland.icims.com, HTTP 200); no public JSON API — Greenhouse/Lever/Ashby/Workday probes all 404/401. New-grad presence unconfirmed from ma"
+    enabled: true
+
+  - name: MRI Software
+    careers_url: https://mrisoftware.wd501.myworkdayjobs.com/External_CareerSite
+    notes: "Workday CXS verified 2026-07-06 (200 postings). Unusual wd501 tenant. 200 openings, global (many Cape Town); 'graduate' search hits and Support Analyst / Software Engineer (Full Stack) titles — entry-level fr"
+    enabled: true
+
+  - name: KeyBank
+    careers_url: https://keybank.wd5.myworkdayjobs.com/External_Career_Site
+    notes: "Workday CXS verified 2026-07-06 (603 postings). 603 openings but non-tech-heavy (tellers, bankers, branch roles); 79 'analyst' hits incl. Commercial Analyst / Risk Analyst — filter titles aggressively."
+    enabled: true
+
+  - name: Rockwell Automation
+    careers_url: https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation
+    notes: "Workday CXS verified 2026-07-06 (470 postings). Verified via CXS POST (total=470); early-career/Leadership Development Program roles present; large global board, filter searchText for Milwaukee/an organization."
+    enabled: true
+
+  - name: Park Place Technologies
+    careers_url: https://recruiting.ultipro.com/PAR1035PPTL/JobBoard/e104637a-c3c6-4682-96d2-d7cc2662dc13
+    scan_method: websearch
+    scan_query: "site:recruiting.ultipro.com 'Software Engineer' OR 'Data Analyst'"
+    notes: "Has JSON API with no scanner provider yet: https://recruiting.ultipro.com/PAR1035PPTL/JobBoard/e104637a-c3c6-4682-96d2-d7cc2662dc13/J. UKG Pro (UltiPro) board; verified JSON via POST LoadSearchResults (opportunitySearch payload, totalCount=53); strong entry-level signal (Associate Technician, S"
+    enabled: true
+
+  - name: StockX
+    careers_url: https://job-boards.greenhouse.io/stockx
+    api: https://boards-api.greenhouse.io/v1/boards/stockx/jobs
+    notes: "Verified 2026-07-06 (39 postings). Greenhouse token stockx verified (39 jobs); several Analyst roles, few pure new-grad SWE titles."
+    enabled: true
+
+  - name: Whisker
+    careers_url: https://recruiting.paylocity.com/recruiting/jobs/All/8fc5e59d-6c0d-4b55-bef0-6bf038e99380/Whisker
+    scan_method: websearch
+    scan_query: "site:recruiting.paylocity.com Whisker (engineer OR developer OR software)"
+    notes: "Paylocity board (greenhouse/lever/ashby all 404); jobs embedded in page HTML (window.pageData), JSON feed endpoint returns empty; ~22 openings, manufacturing-he"
+    enabled: true
+
+  - name: Domino's
+    careers_url: https://jobs.dominos.com/dominos-careers/
+    scan_method: websearch
+    scan_query: "site:jobs.dominos.com (software OR data OR engineer OR technology)"
+    notes: "Own/Phenom-style careers site behind bot protection (curl 403 even with browser UA); no Greenhouse/Lever/Ashby/Workday API found. Board is mostly store/delivery"
+    enabled: true
+
+  - name: Morningstar
+    careers_url: https://morningstar.wd5.myworkdayjobs.com/Americas
+    notes: "Workday CXS verified 2026-07-06 (204 postings). Verified via CXS POST (total=204). Americas board; also has other boards (MorningstarDBRS, Design, ClientService). Strong data/analyst fit; Morningstar Developm"
+    enabled: true
+
+  - name: Civis Analytics
+    careers_url: https://job-boards.greenhouse.io/civisanalytics
+    api: https://boards-api.greenhouse.io/v1/boards/civisanalytics/jobs
+    notes: "Verified 2026-07-06 (3 postings). Verified Greenhouse API; only 3 openings (AE, CTO, contract SWE) — very thin board, no entry-level roles currently."
+    enabled: true
+
+  - name: Sprout Social
+    careers_url: https://sproutsocial.com/careers/open-positions/
+    api: https://boards-api.greenhouse.io/v1/boards/sproutsocial/jobs
+    notes: "Verified 2026-07-06 (6 postings). Verified Greenhouse API; 6 openings, all senior/leadership (Directors, Sr. AI/ML Scientist) — no new-grad titles currently."
+    enabled: true
+
+  - name: ActiveCampaign
+    careers_url: https://www.activecampaign.com/about/careers
+    scan_method: websearch
+    scan_query: "site:www.activecampaign.com 'Software Engineer' OR 'Data Analyst'"
+    notes: "Has JSON API with no scanner provider yet: https://api.lever.co/v0/postings/activecampaign?mode=json. Lever board verified (17 postings, mostly senior/staff eng + sales); no new-grad/entry titles."
+    enabled: true
+
+  - name: Relativity
+    careers_url: https://kcura.wd1.myworkdayjobs.com/External_Career_Site
+    notes: "Workday CXS verified 2026-07-06 (71 postings). Workday tenant is kcura (legacy company name). CAUTION: greenhouse token 'relativity' is Relativity Space (rockets), NOT this company. 71 jobs, engineering-heav"
+    enabled: true
+
+  - name: Tempus AI
+    careers_url: https://tempus.wd5.myworkdayjobs.com/Tempus_Careers
+    notes: "Workday CXS verified 2026-07-06 (152 postings). Workday tenant tempus/wd5 board Tempus_Careers verified (152 jobs). Board is heavy on clinical/lab/sales roles (Molecular Technologist I-III, Clinical Lab Assoc"
+    enabled: true
+
+  - name: Target
+    careers_url: https://target.wd5.myworkdayjobs.com/targetcareers
+    notes: "Workday CXS verified 2026-07-06 (2000 postings). Tenant target/wd5 board targetcareers verified (total 2000, likely capped). Board mixes retail/DC ops with tech; filter searchText (e.g. 'engineer' →171). Analy"
+    enabled: true
+
+  - name: Best Buy
+    careers_url: https://jobs.bestbuy.com/bby
+    scan_method: websearch
+    scan_query: "site:jobs.bestbuy.com data engineer OR analyst OR software"
+    notes: "US board is a custom/ServiceNow-style portal at jobs.bestbuy.com; Workday tenant bestbuy exists on wd1 but all board guesses return 401 (only Canada's bestbuyca"
+    enabled: true
+
+  - name: Optum
+    careers_url: https://careers.unitedhealthgroup.com/
+    scan_method: websearch
+    scan_query: "site:careers.unitedhealthgroup.com Optum data OR analytics OR engineer"
+    notes: "UHG runs a Phenom-style own careers site; no public Workday tenant found (uhg/unitedhealthgroup/optum on wd1/wd5 all 422). Huge board dominated by clinical/ops"
+    enabled: true
+
+  - name: SPS Commerce
+    careers_url: https://spscommerce.wd108.myworkdayjobs.com/SPS
+    notes: "Workday CXS verified 2026-07-06 (42 postings). Workday CXS POST confirmed (total 42); titles include 'Associate Consultant I' — entry-level signal. Minneapolis-heavy, mixed tech/customer-success board."
+    enabled: true
+
+  - name: Jamf
+    careers_url: https://www.jamf.com/about/careers/jobs/
+    api: https://boards-api.greenhouse.io/v1/boards/jamf/jobs
+    notes: "Verified 2026-07-06 (33 postings). Greenhouse token 'jamf' confirmed (33 jobs); 'Software Engineer I' present — entry-level signal. Tech-heavy SaaS board."
+    enabled: true
+
+  - name: Northwestern Mutual
+    careers_url: https://northwesternmutual.wd5.myworkdayjobs.com/CORPORATE-CAREERS
+    notes: "Workday CXS verified 2026-07-06 (76 postings). Workday wd5 CXS verified (76 postings); mixed board — heavy underwriting/finance/ops alongside software roles; Analyst and Intern titles present (e.g. Data Anal"
+    enabled: true
+
+  - name: Direct Supply
+    careers_url: https://directsupply.wd501.myworkdayjobs.com/direct-supply-careers
+    notes: "Workday CXS verified 2026-07-06 (29 postings). Workday on unusual wd501 instance (wd5 tenant 422s — use wd501); tech-heavy board (AI Engineer x3, Staff/Senior SWE); Product Analyst and Project Management Int"
+    enabled: true
+
+job_boards:
+
+  # US-relevant public feeds (zero-token providers). title_filter /
+  # location_filter / skip_tiers above still gate everything they return.
+
+  - name: The Muse
+    provider: themuse
+    enabled: true
+    notes: "US-heavy general board, public API"
+
+  - name: Hacker News — Who is hiring
+    provider: hackernews
+    enabled: true
+    notes: "Monthly Ask HN thread"
+
+  - name: We Work Remotely
+    provider: weworkremotely
+    enabled: true
+    notes: "Remote-global; enabled 2026-07-08 for the US-remote target bucket"
+
+  - name: Himalayas
+    provider: himalayas
+    enabled: true
+    notes: "Remote-global; enabled 2026-07-08 for the US-remote target bucket"
+
+  - name: RemoteOK
+    provider: remoteok
+    enabled: true
+    notes: "Remote-global; noisy — enabled 2026-07-08 for the US-remote target bucket"
+
+  - name: Remotive
+    provider: remotive
+    enabled: true
+    notes: "Remote-global public feed; enabled 2026-08-26 for the remote fallback phase"
+
+  - name: Working Nomads
+    provider: workingnomads
+    enabled: true
+    notes: "Remote-global public feed; enabled 2026-08-26 for the remote fallback phase"
+
+  - name: Jobicy
+    provider: jobicy
+    enabled: true
+    notes: "Remote-global public feed; enabled 2026-08-26 for the remote fallback phase"
+
+  - name: NoDesk
+    provider: nodesk
+    enabled: true
+    notes: "Remote-global public feed; enabled 2026-08-26 for the remote fallback phase"
+
+  - name: Jobspresso
+    provider: jobspresso
+    enabled: false
+    notes: "Remote-global public feed; enabled 2026-08-26 for the remote fallback phase. Disabled 2026-09-15: the whole site now answers 403 with a Cloudflare challenge (cf-mitigated: challenge), so the feed is unreachable to a scanner. Re-enable if the feed opens again"
+
+  - name: 4 Day Week
+    provider: 4dayweek
+    enabled: true
+    notes: "Remote/reduced-hours public feed; enabled 2026-08-26 for the remote fallback phase"
+
+  # EchoJobs removed 2026-09-15: its API is behind bot protection and robots.txt
+  # disallows /api, so the provider is retired upstream (#2976).
+
+# -- Reverse-scan location rule (scan-ats-full.mjs ONLY; added 2026-09-01) --
+# The curated scan above keeps `allow` empty because its boards are US
+# companies. The reverse scan walks ~38,000 public boards worldwide, and a
+# block list leaks every country it never named (a 1,250-board pilot let
+# Gurgaon, Monterrey, Vilnius, Bulgaria, Malaysia and "Remote - LATAM" through).
+# So this rule is an ALLOW list: a posting must name a US state, a US marker,
+# or a US-remote spelling — or carry a remote marker in its TITLE — to pass.
+# A bare "Remote" with no country is dropped on purpose (on public boards it
+# usually means worldwide). Target states and the foreign block are shared
+# with the rule above via YAML anchors, so they never drift.
+location_filter_full:
+  always_allow: *target_states
+  allow:
+    - "United States"
+    - "United States of America"
+    - "USA"
+    - "U.S."
+    - "US-"
+    - ", US"
+    - "US Remote"
+    - "US-Remote"
+    - "Remote - US"
+    - "Remote, US"
+    - "Remote (US"
+    - "US-Based"
+    - "US Based"
+    - "Nationwide"
+    - "Work from Home, United States"
+    # all 50 states + DC by name
+    - "Alabama"
+    - "Alaska"
+    - "Arizona"
+    - "Arkansas"
+    - "California"
+    - "Colorado"
+    - "Connecticut"
+    - "Delaware"
+    - "Florida"
+    - "Georgia"
+    - "Hawaii"
+    - "Idaho"
+    - "Illinois"
+    - "Indiana"
+    - "Iowa"
+    - "Kansas"
+    - "Kentucky"
+    - "Louisiana"
+    - "Maine"
+    - "Maryland"
+    - "Massachusetts"
+    - "Michigan"
+    - "Minnesota"
+    - "Mississippi"
+    - "Missouri"
+    - "Montana"
+    - "Nebraska"
+    - "Nevada"
+    - "New Hampshire"
+    - "New Jersey"
+    - "New Mexico"
+    - "New York"
+    - "North Carolina"
+    - "North Dakota"
+    - "Ohio"
+    - "Oklahoma"
+    - "Oregon"
+    - "Pennsylvania"
+    - "Rhode Island"
+    - "South Carolina"
+    - "South Dakota"
+    - "Tennessee"
+    - "Texas"
+    - "Utah"
+    - "Vermont"
+    - "Virginia"
+    - "Washington"
+    - "West Virginia"
+    - "Wisconsin"
+    - "Wyoming"
+    - "Washington, DC"
+    - "Washington, D.C."
+    - "District of Columbia"
+    # ", XX" postal codes (word-boundary matched, so ", IN" never matches ", India")
+    - ", AL"
+    - ", AK"
+    - ", AZ"
+    - ", AR"
+    - ", CA"
+    - ", CO"
+    - ", CT"
+    - ", DE"
+    - ", FL"
+    - ", GA"
+    - ", HI"
+    - ", ID"
+    - ", IL"
+    - ", IN"
+    - ", IA"
+    - ", KS"
+    - ", KY"
+    - ", LA"
+    - ", ME"
+    - ", MD"
+    - ", MA"
+    - ", MI"
+    - ", MN"
+    - ", MS"
+    - ", MO"
+    - ", MT"
+    - ", NE"
+    - ", NV"
+    - ", NH"
+    - ", NJ"
+    - ", NM"
+    - ", NY"
+    - ", NC"
+    - ", ND"
+    - ", OH"
+    - ", OK"
+    - ", OR"
+    - ", PA"
+    - ", RI"
+    - ", SC"
+    - ", SD"
+    - ", TN"
+    - ", TX"
+    - ", UT"
+    - ", VT"
+    - ", VA"
+    - ", WA"
+    - ", WV"
+    - ", WI"
+    - ", WY"
+    - ", DC"
+    # Bare postal codes for Workday's URL-derived hint ("charlotte nc" — no
+    # comma). Whole-word matched. Codes that are English or Romance-language
+    # words (IN, OR, ME, HI, ID, DE, LA, MA, MS, CO, OK, AL, VA) are left out
+    # on purpose: "Remote in EMEA" must not pass on "in".
+    - "AK"
+    - "AZ"
+    - "AR"
+    - "CA"
+    - "CT"
+    - "FL"
+    - "GA"
+    - "IA"
+    - "IL"
+    - "KS"
+    - "KY"
+    - "MD"
+    - "MI"
+    - "MN"
+    - "MO"
+    - "MT"
+    - "NE"
+    - "NV"
+    - "NH"
+    - "NJ"
+    - "NM"
+    - "NY"
+    - "NC"
+    - "ND"
+    - "OH"
+    - "PA"
+    - "RI"
+    - "SC"
+    - "SD"
+    - "TN"
+    - "TX"
+    - "UT"
+    - "VT"
+    - "WA"
+    - "WV"
+    - "WI"
+    - "WY"
+    - "DC"
+  block: *foreign_block
+  block_non_latin: true

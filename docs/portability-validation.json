@@ -1,0 +1,26 @@
+{
+  "validated_on": "2026-11-09",
+  "purpose": "Initial private GitHub publication and continuation on another Mac",
+  "export": "Clean export of staged files only; no local dependency/build/runtime directories",
+  "research_restore": {
+    "downloaded": 91,
+    "verified_blob_ids": 91,
+    "execution_of_downloaded_code": false
+  },
+  "research_validation": {
+    "repositories": 54,
+    "implementation_dossiers": 26,
+    "pinned_files": 91,
+    "errors": []
+  },
+  "pipeline_validation": {
+    "source_files": 347,
+    "stale_fingerprints": [],
+    "broken_local_links": []
+  },
+  "preserved_notebook_sha256": "54159e4618c308d86308403b422ecdb4b12fdcc7270a1c9701537e99a374bc37",
+  "publication_review": "Staged filename review and credential-pattern scan; only credential-URL match was an intentionally rejected synthetic URL in a test fixture.",
+  "excluded": "Personal applicant facts, runtime application stores, credentials, environment files, browser sessions, dependencies, build products and raw research cache",
+  "runtime_tests": "See docs/pipeline/staged-validation.json for the completed local suites. No additional live applications or service deployments were performed for publication.",
+  "remaining_setup": "Another laptop requires its own toolchain/dependencies, personal files, signing and pairing. See docs/NEW-LAPTOP.md."
+}

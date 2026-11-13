@@ -1,0 +1,72 @@
+% Personal navy layout: approved section order, readable text, wrapping headings.
+\documentclass[letterpaper,10pt]{article}
+\usepackage[letterpaper,left=.60in,right=.60in,top=.46in,bottom=.46in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{helvet}
+\renewcommand{\familydefault}{\sfdefault}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage[hidelinks]{hyperref}
+\usepackage{tabularx}
+\input{glyphtounicode}
+\pdfgentounicode=1
+\definecolor{ResumeNavy}{HTML}{213D68}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\raggedright
+\raggedbottom
+\hyphenpenalty=10000
+\emergencystretch=1em
+\urlstyle{same}
+\titleformat{\section}{\color{ResumeNavy}\bfseries\fontsize{11}{12}\selectfont}{}{0pt}{\MakeUppercase}[\color{ResumeNavy}\titlerule]
+\titlespacing*{\section}{0pt}{6pt}{3pt}
+\newcommand{\resumeItem}[1]{\item #1}
+\newcommand{\resumeSubheading}[4]{\item
+\begin{tabularx}{\linewidth}{@{}X r@{}}\textbf{#1} & #2\\\textit{#3} & \textit{#4}\end{tabularx}}
+\newcommand{\resumeSubSubheading}[2]{\item\textit{#1}\hfill #2}
+\newcommand{\resumeProjectHeading}[2]{\item\begin{tabularx}{\linewidth}{@{}X r@{}}#1 & #2\end{tabularx}}
+\newcommand{\resumeLinks}[1]{\item\textit{#1}}
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0pt,label={},itemsep=4pt,topsep=0pt,parsep=0pt]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=16pt,label=\textbullet,itemsep=1pt,topsep=1pt,parsep=0pt]}
+\newcommand{\resumeItemListEnd}{\end{itemize}}
+\begin{document}
+\begin{center}
+{\color{ResumeNavy}\fontsize{18}{20}\selectfont\bfseries \MakeUppercase{ {{NAME}} }}\\[3pt]
+{\fontsize{9}{10.5}\selectfont {{CONTACT_LINE}}\,$|$\,\href{{{EMAIL_URL}}}{{{EMAIL_DISPLAY}}}}\\[1pt]
+{\fontsize{9}{10.5}\selectfont {{PORTFOLIO_LINK}}\href{{{GITHUB_URL}}}{{{GITHUB_DISPLAY}}}\,$|$\,\href{{{LINKEDIN_URL}}}{{{LINKEDIN_DISPLAY}}}}
+\end{center}
+%%%%  Summary  %%%%
+\section{Summary}
+{{SUMMARY}}
+%%%%  Technical Skills  %%%%
+\section{Skills}
+{{SKILLS}}
+%%%%  Experience  %%%%
+\section{Experience}
+\resumeSubHeadingListStart
+{{EXPERIENCE}}
+\resumeSubHeadingListEnd
+%%%%  PROJECTS  %%%%
+\section{Projects}
+\resumeSubHeadingListStart
+{{PROJECTS}}
+\resumeSubHeadingListEnd
+%%%%  Education  %%%%
+\section{Education}
+\resumeSubHeadingListStart
+{{EDUCATION}}
+\resumeSubHeadingListEnd
+%%%%  AWARDS  %%%%
+\section{Leadership \& Awards}
+\begingroup
+\renewcommand{\textbf}[1]{#1}
+\renewcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=16pt,label=\textbullet,itemsep=1pt,topsep=0pt,parsep=0pt]}
+\resumeSubHeadingListStart
+{{AWARDS}}
+\resumeSubHeadingListEnd
+\endgroup
+%%%%  END  %%%%
+\end{document}

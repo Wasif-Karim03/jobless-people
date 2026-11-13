@@ -1,0 +1,719 @@
+{
+  "validated_on": "2026-11-09",
+  "scope": "Offline documentation/evidence checks only; no live integrations or full upstream test suites.",
+  "repositories": 54,
+  "documentation_retrieved": 54,
+  "source_reviewed_repositories": 26,
+  "pinned_source_files": 91,
+  "empty_source_files": 1,
+  "dossiers": 26,
+  "local_markdown_links_checked": 110,
+  "snapshot_checksum_matches": true,
+  "preserved_notebook_files": [
+    {
+      "file": "pipeline/01-system.md",
+      "unchanged": true
+    },
+    {
+      "file": "pipeline/02-discovery.md",
+      "unchanged": true
+    },
+    {
+      "file": "pipeline/03-evaluation-documents.md",
+      "unchanged": true
+    },
+    {
+      "file": "pipeline/04-store-state.md",
+      "unchanged": true
+    },
+    {
+      "file": "pipeline/05-application-engine.md",
+      "unchanged": true
+    },
+    {
+      "file": "pipeline/06-mac.md",
+      "unchanged": true
+    },
+    {
+      "file": "pipeline/07-phone-relay.md",
+      "unchanged": true
+    },
+    {
+      "file": "pipeline/08-module-map.md",
+      "unchanged": true
+    },
+    {
+      "file": "pipeline/09-gaps.md",
+      "unchanged": false
+    },
+    {
+      "file": "pipeline/10-runbook.md",
+      "unchanged": true
+    },
+    {
+      "file": "pipeline/README.md",
+      "unchanged": false
+    },
+    {
+      "file": "pipeline/module-index.md",
+      "unchanged": false
+    },
+    {
+      "file": "pipeline/readiness-snapshot.json",
+      "unchanged": true
+    },
+    {
+      "file": "pipeline/source-inventory.json",
+      "unchanged": false
+    },
+    {
+      "file": "pipeline/symbols.md",
+      "unchanged": false
+    },
+    {
+      "file": "pipeline/validation.json",
+      "unchanged": false
+    }
+  ],
+  "source_hashes": [
+    {
+      "repo": "speedyapply/JobSpy",
+      "path": "jobspy/__init__.py",
+      "blob_matches": true,
+      "sha256": "85038be03d6a2bcd798f9d2af9c0bb688eebdc982e9e4edb768b4d148945b376",
+      "bytes": 4675
+    },
+    {
+      "repo": "speedyapply/JobSpy",
+      "path": "jobspy/model.py",
+      "blob_matches": true,
+      "sha256": "873ed6f6f115f19ae8de40074f090edeb2e35d855271c7b8707024dc8b8b223c",
+      "bytes": 8524
+    },
+    {
+      "repo": "speedyapply/JobSpy",
+      "path": "jobspy/indeed/__init__.py",
+      "blob_matches": true,
+      "sha256": "fe90eddefcb58f28597351ceb2e1259fe2dbac5e7ee4de037e72962d0dc36c42",
+      "bytes": 7559
+    },
+    {
+      "repo": "speedyapply/JobSpy",
+      "path": "jobspy/linkedin/__init__.py",
+      "blob_matches": true,
+      "sha256": "039f70eba26cdce757081aead9540b54890823cf56ae669f7fb346e99a6e0f38",
+      "bytes": 9559
+    },
+    {
+      "repo": "speedyapply/JobSpy",
+      "path": "jobspy/records.py",
+      "blob_matches": true,
+      "sha256": "280410f80f96d9a1419f22f7f23b70fa3b0211c8c4aff67f12dea3ddbdb6aee2",
+      "bytes": 1654
+    },
+    {
+      "repo": "DaKheera47/job-ops",
+      "path": "LICENSE",
+      "blob_matches": true,
+      "sha256": "6973934bf3a41172ab39d7ec94aa4d41417dd36bc92ad6e321567a2bfd47ef82",
+      "bytes": 35479
+    },
+    {
+      "repo": "DaKheera47/job-ops",
+      "path": "orchestrator/src/server/pipeline/orchestrator.ts",
+      "blob_matches": true,
+      "sha256": "b55e05dbaee43b05ffae4b308f62d130c85ab2bb352d71bbedac86fc70e6e0fc",
+      "bytes": 38921
+    },
+    {
+      "repo": "DaKheera47/job-ops",
+      "path": "orchestrator/src/server/pipeline/steps/score-jobs.ts",
+      "blob_matches": true,
+      "sha256": "de2e3ca78581402e34b21bda4d5d72e63d61ae6bd7d385ec4760bff8d2c80ab7",
+      "bytes": 6719
+    },
+    {
+      "repo": "DaKheera47/job-ops",
+      "path": "orchestrator/src/server/services/scorer.ts",
+      "blob_matches": true,
+      "sha256": "78d78c19a67d8a6505aa70ae4742cfa868f142dc1631f801e98a91b20c213da3",
+      "bytes": 21790
+    },
+    {
+      "repo": "DaKheera47/job-ops",
+      "path": "orchestrator/src/server/services/ghostwriter.ts",
+      "blob_matches": true,
+      "sha256": "43e610dde6a740f5f4ec8ad8152ece3336424a50de12cd866488f544a8e4b427",
+      "bytes": 42855
+    },
+    {
+      "repo": "DaKheera47/job-ops",
+      "path": "docs-site/docs/features/ghostwriter.md",
+      "blob_matches": true,
+      "sha256": "6e5f79e073b77e875d26a9203ae64e3e97a90989cde8a4428abd400d8c2d9168",
+      "bytes": 5605
+    },
+    {
+      "repo": "feder-cr/Jobs_Applier_AI_Agent",
+      "path": "src/aihawk/apply.py",
+      "blob_matches": true,
+      "sha256": "7b4f3ba4c991f7e1aca5f927e1e4f73b8db52ddd7d66f4eb000f41f6f4fc3818",
+      "bytes": 35845
+    },
+    {
+      "repo": "feder-cr/Jobs_Applier_AI_Agent",
+      "path": "src/aihawk/shortlist.py",
+      "blob_matches": true,
+      "sha256": "3b3dd3f53887c65b3b62e9268aa9962a415cf8185c676b7a4a2275f9348f7bfd",
+      "bytes": 6091
+    },
+    {
+      "repo": "feder-cr/Jobs_Applier_AI_Agent",
+      "path": "src/aihawk/store.py",
+      "blob_matches": true,
+      "sha256": "60b705d4a688838776ef212e085919681d5c7ce25803d13dcecc6ac6659d3545",
+      "bytes": 17464
+    },
+    {
+      "repo": "feder-cr/Jobs_Applier_AI_Agent",
+      "path": "src/aihawk/secret.py",
+      "blob_matches": true,
+      "sha256": "f970ce8abb7c26b8c1b5fb357fe0aec08d4c1a184deeedb58abba133b8fa12b7",
+      "bytes": 1727
+    },
+    {
+      "repo": "feder-cr/Jobs_Applier_AI_Agent",
+      "path": "src/aihawk/plugins.py",
+      "blob_matches": true,
+      "sha256": "ac9dd641a91fae7bf82f2be6e5d8f2edebcdad6e2be4c1a5fc8c843734619391",
+      "bytes": 4356
+    },
+    {
+      "repo": "GodsScion/Auto_job_applier_linkedIn",
+      "path": "runAiBot.py",
+      "blob_matches": true,
+      "sha256": "36ec393d23ef5b7ffd7490b9ff52e17edb6deebd039129720981ab66d06de001",
+      "bytes": 91102
+    },
+    {
+      "repo": "GodsScion/Auto_job_applier_linkedIn",
+      "path": "modules/ai/prompts.py",
+      "blob_matches": true,
+      "sha256": "a16b41f5939c77435892729fabee9ebafd01be82ccdcf2eb6fd68a243601fce2",
+      "bytes": 2491
+    },
+    {
+      "repo": "GodsScion/Auto_job_applier_linkedIn",
+      "path": "config/settings.py",
+      "blob_matches": true,
+      "sha256": "75ce24fdbbad41089e2f00fc6e1f0cabb2abcc33e11365c4c8d15c8f1adc1ccb",
+      "bytes": 6192
+    },
+    {
+      "repo": "AienTech/dossier",
+      "path": "src/lib/ai/fact-guard.ts",
+      "blob_matches": true,
+      "sha256": "d8f75efcc65758ab4db629159cdb6bdf1c3a43145aaf658ce1cccb7f10a75c9b",
+      "bytes": 8543
+    },
+    {
+      "repo": "AienTech/dossier",
+      "path": "src/lib/ai/tasks/tailor-resume.ts",
+      "blob_matches": true,
+      "sha256": "81849b88faf4a68f921cced90b6fa4979a51b675d39568015e63876f7ddd4aad",
+      "bytes": 7396
+    },
+    {
+      "repo": "AienTech/dossier",
+      "path": "src/lib/ai/tasks/write-cover-letter.ts",
+      "blob_matches": true,
+      "sha256": "461e996c24ec26b59857ee4389107181fb4a8f4110918f85a2d22c69ee39eef2",
+      "bytes": 7539
+    },
+    {
+      "repo": "AienTech/dossier",
+      "path": "src/lib/scoring/jev.ts",
+      "blob_matches": true,
+      "sha256": "a3d66aa0f26a9310197e2927b9c6f8df4f82b2f4ed9a2500fa1264b34988149c",
+      "bytes": 11822
+    },
+    {
+      "repo": "AienTech/dossier",
+      "path": "src/lib/scoring/scorers.ts",
+      "blob_matches": true,
+      "sha256": "7c891dc49723d8798f44abeb640dfcf70721bad850cdea6ff1ce0e4b2fa05e37",
+      "bytes": 1423
+    },
+    {
+      "repo": "srbhr/Resume-Matcher",
+      "path": "apps/backend/app/services/ats.py",
+      "blob_matches": true,
+      "sha256": "ea5b410fd616d9b0ee7bd0453696081c51471fa517bbe46c198d029f7dc20f61",
+      "bytes": 15421
+    },
+    {
+      "repo": "srbhr/Resume-Matcher",
+      "path": "apps/backend/app/services/resume_preservation.py",
+      "blob_matches": true,
+      "sha256": "5a958780224bd3f633eeaf1892c1c1c6ace0dd312c7966e1f99e4bb108c048ef",
+      "bytes": 33910
+    },
+    {
+      "repo": "srbhr/Resume-Matcher",
+      "path": "apps/backend/app/services/writing_loop.py",
+      "blob_matches": true,
+      "sha256": "9a1fa9e7c18b7746692a8364add2a03793e88e86c8d7231befc4b3b6d6469d29",
+      "bytes": 10550
+    },
+    {
+      "repo": "srbhr/Resume-Matcher",
+      "path": "apps/backend/app/services/writing_quality.py",
+      "blob_matches": true,
+      "sha256": "f75aa1614124cc58239ed00d1c1722b413f02b958b575de719517342c5e238c6",
+      "bytes": 10475
+    },
+    {
+      "repo": "srbhr/Resume-Matcher",
+      "path": "apps/backend/app/services/keyword_forcing.py",
+      "blob_matches": true,
+      "sha256": "f339e6df6100cf2c5ca872f5256c3f4d51148f3f9473986831a44817b84d0639",
+      "bytes": 7932
+    },
+    {
+      "repo": "xitanggg/open-resume",
+      "path": "src/app/lib/parse-resume-from-pdf/index.ts",
+      "blob_matches": true,
+      "sha256": "de5acc1acdead1633dae47248ac8d12a8ba56f2f989d02d2716c209b9583f43d",
+      "bytes": 1004
+    },
+    {
+      "repo": "xitanggg/open-resume",
+      "path": "src/app/lib/parse-resume-from-pdf/group-text-items-into-lines.ts",
+      "blob_matches": true,
+      "sha256": "3ce9750b3bf56274414859aafa8fe6aa15f39f06cbc1ec5693670b6036a23366",
+      "bytes": 4735
+    },
+    {
+      "repo": "xitanggg/open-resume",
+      "path": "src/app/lib/parse-resume-from-pdf/extract-resume-from-sections/lib/feature-scoring-system.ts",
+      "blob_matches": true,
+      "sha256": "fcff2ed2947e086c15508dce3a27fcefdfb8b21765eb33e52b6c86cd10f4f949",
+      "bytes": 2333
+    },
+    {
+      "repo": "xitanggg/open-resume",
+      "path": "src/app/components/Resume/ResumePDF/index.tsx",
+      "blob_matches": true,
+      "sha256": "90cf31901b3ac8fd897d5b0e0e99f2bd6dfda515d5590ec5e06b66f39be92e33",
+      "bytes": 4679
+    },
+    {
+      "repo": "rendercv/rendercv",
+      "path": "src/rendercv/renderer/__init__.py",
+      "blob_matches": true,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "repo": "rendercv/rendercv",
+      "path": "src/rendercv/renderer/pdf_png.py",
+      "blob_matches": true,
+      "sha256": "72f4ebfb3cef298fb48e11c68b3cd53b0b90b349c4cdeba9e7393acacbfeb296",
+      "bytes": 7942
+    },
+    {
+      "repo": "rendercv/rendercv",
+      "path": "src/rendercv/renderer/typst.py",
+      "blob_matches": true,
+      "sha256": "130002adf93644d75d636ee00c89ad0f873f541b1a4e6c8d23486b0b6b073d6c",
+      "bytes": 1081
+    },
+    {
+      "repo": "rendercv/rendercv",
+      "path": "src/rendercv/schema/models/cv/cv.py",
+      "blob_matches": true,
+      "sha256": "a3ca50a200d84f1b5c6aa09406a90e53678f86a70c8c736424560aef353c3449",
+      "bytes": 9169
+    },
+    {
+      "repo": "rendercv/rendercv",
+      "path": "docs/ats_compatibility.md",
+      "blob_matches": true,
+      "sha256": "66eee0bbce8d7e6bdfa40901877bfbc4798ed44eec0c36f3153ec4997a9d50a1",
+      "bytes": 8291
+    },
+    {
+      "repo": "reactive-resume/reactive-resume",
+      "path": "packages/schema/src/resume/data.ts",
+      "blob_matches": true,
+      "sha256": "e189ed6c6e7ef1c9e0b64e039cc74e3063c71bb3b2ffd38e3775dd9343d63d43",
+      "bytes": 39127
+    },
+    {
+      "repo": "reactive-resume/reactive-resume",
+      "path": "packages/resume/src/ats-pdf/score.ts",
+      "blob_matches": true,
+      "sha256": "49379d3c3bcd26b4329cf95c6e828a04e87dce7ca90792afed5ece84652874c3",
+      "bytes": 3229
+    },
+    {
+      "repo": "reactive-resume/reactive-resume",
+      "path": "packages/ai/src/resume/extraction-template.ts",
+      "blob_matches": true,
+      "sha256": "67137d06f7884f74b3e9513a1f728970d5b52d249ec0d5c67e0b413e32581b87",
+      "bytes": 2431
+    },
+    {
+      "repo": "reactive-resume/reactive-resume",
+      "path": "packages/resume/src/cover-letter.ts",
+      "blob_matches": true,
+      "sha256": "08acf71383e5577c555b794d143427aa693a1d1cdb7cbf37bb318cad111caef6",
+      "bytes": 6691
+    },
+    {
+      "repo": "mcmespinaa/job-application-toolkit",
+      "path": "plugins/job-application/skills/job-application/SKILL.md",
+      "blob_matches": true,
+      "sha256": "ab65a811b63e3710d438a89c7a97db51c06c1f1882371f37e2c05f780d6dea65",
+      "bytes": 10490
+    },
+    {
+      "repo": "mcmespinaa/job-application-toolkit",
+      "path": "plugins/job-application/skills/slop-proof/SKILL.md",
+      "blob_matches": true,
+      "sha256": "ebfeeb9ba3877952f84928b7a34deb442c2924d0aaa750e77288781663a5ff72",
+      "bytes": 9082
+    },
+    {
+      "repo": "mcmespinaa/job-application-toolkit",
+      "path": "plugins/job-application/templates/00_master/experience-bank.md",
+      "blob_matches": true,
+      "sha256": "bed04a1eaf48e460e15aeabc582c3523a5cca0ba7bd2dd9e38d30f5f20a810ce",
+      "bytes": 1136
+    },
+    {
+      "repo": "mcmespinaa/job-application-toolkit",
+      "path": "plugins/job-application/templates/00_master/voice.md",
+      "blob_matches": true,
+      "sha256": "ab9640a3efe4c518eba8e4ca3df53d8e0b5472c3f452e0ee64b448040d5d1e76",
+      "bytes": 1746
+    },
+    {
+      "repo": "Waaangjl/resume-tailor",
+      "path": "tailor.py",
+      "blob_matches": true,
+      "sha256": "2595ace1b200772f8371346172509906a60e24e00609a412de2463e5925491a8",
+      "bytes": 16429
+    },
+    {
+      "repo": "Waaangjl/resume-tailor",
+      "path": "prompts.py",
+      "blob_matches": true,
+      "sha256": "09194a7fc153a1f4e4c7bab71ea721c49723567b92344614cff8a59efb47bfc7",
+      "bytes": 15356
+    },
+    {
+      "repo": "Waaangjl/resume-tailor",
+      "path": "build.py",
+      "blob_matches": true,
+      "sha256": "c7200affbd246468c92915f88ec5c1c021137aed167b239a73635fe4b30b6711",
+      "bytes": 16966
+    },
+    {
+      "repo": "Waaangjl/resume-tailor",
+      "path": "llm.py",
+      "blob_matches": true,
+      "sha256": "0eb6da068ae2f5503b3c83e458a88042076470345a6cbc4592fbb9c2c08b945f",
+      "bytes": 1382
+    },
+    {
+      "repo": "Waaangjl/resume-tailor",
+      "path": "story_bank.example.yaml",
+      "blob_matches": true,
+      "sha256": "54b8c3dca88af54502160314f367d17f60c5f004b858442e15f8f3f13a1dddf6",
+      "bytes": 2809
+    },
+    {
+      "repo": "firecrawl/fire-enrich",
+      "path": "app/api/enrich/route.ts",
+      "blob_matches": true,
+      "sha256": "4b2f4621db5c7b3a06b0ccd5495dd19378cbf71e6154f71088fd25ee1126ac06",
+      "bytes": 10914
+    },
+    {
+      "repo": "firecrawl/fire-enrich",
+      "path": "lib/agent-architecture/orchestrator.ts",
+      "blob_matches": true,
+      "sha256": "7add0d5c2e1bf45b7836f5a211ae9e34ea03112707d64eaba2cae5a2ddb03fb0",
+      "bytes": 91264
+    },
+    {
+      "repo": "firecrawl/fire-enrich",
+      "path": "lib/strategies/agent-enrichment-strategy.ts",
+      "blob_matches": true,
+      "sha256": "538fa52be3d7b2bae8eeb294b1fc269036df0359dec1ea18b05d3b5bba4178af",
+      "bytes": 2920
+    },
+    {
+      "repo": "firecrawl/fire-enrich",
+      "path": "lib/config/enrichment.ts",
+      "blob_matches": true,
+      "sha256": "4dfbfb7cadcbeaa44b88cf7965e44eb0e7da4a7f0e19805b0071536aa3bf8dcb",
+      "bytes": 374
+    },
+    {
+      "repo": "romit-23/jobapply",
+      "path": "jobapply/graph.py",
+      "blob_matches": true,
+      "sha256": "b1c73cd68f10f5dc1f31ac1c34f3ef7f27fcc82858a0984a842737afaf3c51cf",
+      "bytes": 1777
+    },
+    {
+      "repo": "romit-23/jobapply",
+      "path": "jobapply/agents/resume_tailor.py",
+      "blob_matches": true,
+      "sha256": "21b50122b0a46b3136d519a76e6b4c37c8e24fc17a75fb2aa611802ee9dfd72e",
+      "bytes": 23172
+    },
+    {
+      "repo": "romit-23/jobapply",
+      "path": "jobapply/agents/cover_letter.py",
+      "blob_matches": true,
+      "sha256": "e39f9e33ccdca1850a609d8a2bca05e860696b932907ff250c960183a447a637",
+      "bytes": 1919
+    },
+    {
+      "repo": "romit-23/jobapply",
+      "path": "jobapply/profile_validation.py",
+      "blob_matches": true,
+      "sha256": "1b730c0cb64ac487afaaa2636b86630d631afaa4677ea07e1e7160710bb1f501",
+      "bytes": 7648
+    },
+    {
+      "repo": "romit-23/jobapply",
+      "path": "jobapply/ledger.py",
+      "blob_matches": true,
+      "sha256": "5aab426fa71a21fe2c9ce7f0456c4eee9a968b6dd84aa73aa57748fad958574b",
+      "bytes": 4483
+    },
+    {
+      "repo": "tbhb/vale-ai-tells",
+      "path": "styles/ai-tells/ContrastiveFormulas.yml",
+      "blob_matches": true,
+      "sha256": "99d23e10cd483496bb398dd7abfe0d58138dc0121c65726f00f42f6fb67e403e",
+      "bytes": 9375
+    },
+    {
+      "repo": "tbhb/vale-ai-tells",
+      "path": "styles/ai-tells/EmptyPadding.yml",
+      "blob_matches": true,
+      "sha256": "396916c3a234455912787edd3243fb9940f887575a376b5734bc3e5827e24824",
+      "bytes": 448
+    },
+    {
+      "repo": "tbhb/vale-ai-tells",
+      "path": "styles/ai-tells/EmDashUsage.yml",
+      "blob_matches": true,
+      "sha256": "c72c2d2a77049428a58eaa59932aa0ff0a18fcf03a15f6b8cd207eef7132b7d9",
+      "bytes": 168
+    },
+    {
+      "repo": "tbhb/vale-ai-tells",
+      "path": "EXPERIMENTAL.md",
+      "blob_matches": true,
+      "sha256": "c44c6e653bca7819a045d18c1da69e54fe44afa375e2318e501d48700aabe194",
+      "bytes": 25034
+    },
+    {
+      "repo": "btford/write-good",
+      "path": "write-good.js",
+      "blob_matches": true,
+      "sha256": "1a24f19d1aa6eda7ac8353e94b24961f6c11166c3e519b84fd5bf8293e8372e5",
+      "bytes": 3594
+    },
+    {
+      "repo": "btford/write-good",
+      "path": "package.json",
+      "blob_matches": true,
+      "sha256": "06a3fdbdc386028d17f88de4b08b32fed8aee158693454cb4d1d86e57f30bb6d",
+      "bytes": 1611
+    },
+    {
+      "repo": "blader/humanizer",
+      "path": "SKILL.md",
+      "blob_matches": true,
+      "sha256": "0612f1dfb1672b0ea9b97e139bf1f06cabe98d8b27424fe8ff01e1fb4cc99cad",
+      "bytes": 32348
+    },
+    {
+      "repo": "blader/humanizer",
+      "path": "scripts/validate-package.py",
+      "blob_matches": true,
+      "sha256": "941bd99e52b2ba21449719bb7969607ac8117e3dc173d0c9dfe64fd274c65938",
+      "bytes": 5418
+    },
+    {
+      "repo": "Aboudjem/humanizer-skill",
+      "path": "cli/lib/facts.js",
+      "blob_matches": true,
+      "sha256": "e887d0f2fbc77ac8d7f5972a9e4489d184e285e1d0ba14ccc0608bbec13b603b",
+      "bytes": 6692
+    },
+    {
+      "repo": "Aboudjem/humanizer-skill",
+      "path": "cli/lib/metrics.js",
+      "blob_matches": true,
+      "sha256": "e1a471342b5f89f61f10d893d5b9827535fd6c05b0ffb7228b39ead10e107c9d",
+      "bytes": 7592
+    },
+    {
+      "repo": "Aboudjem/humanizer-skill",
+      "path": "cli/lib/scan.js",
+      "blob_matches": true,
+      "sha256": "7cbd2c1782d2fcc72f4f62912b620cadec7b261a580cfb8c126f1ebe145e238c",
+      "bytes": 2736
+    },
+    {
+      "repo": "Aboudjem/humanizer-skill",
+      "path": "skills/humanizer/SKILL.md",
+      "blob_matches": true,
+      "sha256": "71f0825d5ccc3b466d78b1656c71b35332931dc653271e1ab6b04f787299d9c6",
+      "bytes": 39047
+    },
+    {
+      "repo": "Anbeeld/WRITING.md",
+      "path": "WRITING.md",
+      "blob_matches": true,
+      "sha256": "9d8237d9927478a88dfbc1c3d637a75415462baeb648e160e211042b38a4ce22",
+      "bytes": 40190
+    },
+    {
+      "repo": "Anbeeld/WRITING.md",
+      "path": "WRITING-mini.md",
+      "blob_matches": true,
+      "sha256": "c803b4bf2e5ab60dbd9a7f3c4967df0a0789b5e4513f64b4cc607954db7da9ae",
+      "bytes": 2532
+    },
+    {
+      "repo": "textlint-ja/textlint-rule-preset-ai-writing",
+      "path": "src/index.ts",
+      "blob_matches": true,
+      "sha256": "17db41074d35b7a532ba8a9bb3c86f50b41e7bd49661119f86e96723e4adb987",
+      "bytes": 954
+    },
+    {
+      "repo": "textlint-ja/textlint-rule-preset-ai-writing",
+      "path": "src/rules/no-ai-hype-expressions.ts",
+      "blob_matches": true,
+      "sha256": "764d264adca09faca8a8dbf49e583b901674ad5a67cab78f5437d5ff9989e030",
+      "bytes": 9086
+    },
+    {
+      "repo": "textlint-ja/textlint-rule-preset-ai-writing",
+      "path": "src/rules/no-ai-colon-continuation.ts",
+      "blob_matches": true,
+      "sha256": "d3a0020571556f0fbd25aca3b70485479c47df3ef89f4bbff840c1da9502755d",
+      "bytes": 7084
+    },
+    {
+      "repo": "eliasbiondo/linkedin-mcp-server",
+      "path": "src/linkedin_mcp_server/application/search_people.py",
+      "blob_matches": true,
+      "sha256": "cc647335dd982f0edc31fc8d42b2879159f8f514bd569d611bb2d86b03561577",
+      "bytes": 1920
+    },
+    {
+      "repo": "eliasbiondo/linkedin-mcp-server",
+      "path": "src/linkedin_mcp_server/adapters/driven/profile_auth.py",
+      "blob_matches": true,
+      "sha256": "00afdfbeb74d5f9bde172a2d921cce3eeac9083a95e23e1d116441f7ce850f5c",
+      "bytes": 15501
+    },
+    {
+      "repo": "eliasbiondo/linkedin-mcp-server",
+      "path": "src/linkedin_mcp_server/adapters/driving/mcp_tools/person.py",
+      "blob_matches": true,
+      "sha256": "799b1e40f320e6640b54651c7f40c591c4d6f22d2a32b6a8260c2e75d7f8d384",
+      "bytes": 2317
+    },
+    {
+      "repo": "Josue87/EmailFinder",
+      "path": "emailfinder/core.py",
+      "blob_matches": true,
+      "sha256": "2ce2f32b6768e3c01f947c01fbbd245dfb0cbf4fdb1d15a3645fd2ef831dd416",
+      "bytes": 1907
+    },
+    {
+      "repo": "Josue87/EmailFinder",
+      "path": "emailfinder/extractor.py",
+      "blob_matches": true,
+      "sha256": "b999eadf8b9f5925d489e7565159d19cc0820990cb1f2df9cd0fcd91b1650d26",
+      "bytes": 197
+    },
+    {
+      "repo": "hardikpandya/stop-slop",
+      "path": "SKILL.md",
+      "blob_matches": true,
+      "sha256": "7432a1d9ebdd42b27666da8458af252edf549f723fb14bcd4791425103930310",
+      "bytes": 2629
+    },
+    {
+      "repo": "dripips/plain-prose",
+      "path": "check.js",
+      "blob_matches": true,
+      "sha256": "9f45ecb3552f4a01269eb4a913b56f33b5fd1a2dc42d2a779d1ae7b7c9de813a",
+      "bytes": 26254
+    },
+    {
+      "repo": "dripips/plain-prose",
+      "path": "SKILL.md",
+      "blob_matches": true,
+      "sha256": "77fc2f59053d362102f321cb88781cad584681a7dbeb0f5d98c183f90d7c0a77",
+      "bytes": 10725
+    },
+    {
+      "repo": "yashvardhancs/opportunity-hunter",
+      "path": "scripts/import_leads.py",
+      "blob_matches": true,
+      "sha256": "cbee0624d8d8d52fe5b79e81984894b0d5ffff8e933add5466b0ee982d9850a6",
+      "bytes": 3471
+    },
+    {
+      "repo": "yashvardhancs/opportunity-hunter",
+      "path": "server/agent.mjs",
+      "blob_matches": true,
+      "sha256": "b907fa1510f670d6d0221696e41189ad9f553464523a38b168063e82aed4fb36",
+      "bytes": 11701
+    },
+    {
+      "repo": "menicosia/con.cli",
+      "path": "src/con/enrich.py",
+      "blob_matches": true,
+      "sha256": "7ad40f505a636bf0211abaeb6b7f60587c6c38b088bbbc5c2c9cbc2f7f5dd4fc",
+      "bytes": 9971
+    },
+    {
+      "repo": "menicosia/con.cli",
+      "path": "src/con/pdl/client.py",
+      "blob_matches": true,
+      "sha256": "2781b0c2a16a943ddc45eefab015791047222f45bf23bd6678aaeeffa11f0563",
+      "bytes": 9492
+    },
+    {
+      "repo": "conorbronsdon/avoid-ai-writing",
+      "path": "SKILL.md",
+      "blob_matches": true,
+      "sha256": "3a9ed45b9b01b1112a6c9da28ddc27e7332170668d839c90e48994522509eaaf",
+      "bytes": 33256
+    },
+    {
+      "repo": "conorbronsdon/avoid-ai-writing",
+      "path": "bin/avoid-ai-writing-gate.js",
+      "blob_matches": true,
+      "sha256": "8d584a2145f0991842fea4bb21d6ed06f34b2af3073bbe9ff5b20bce7e3e2a76",
+      "bytes": 7034
+    }
+  ],
+  "errors": [],
+  "ok": true
+}

@@ -1,0 +1,7 @@
+{
+  "_comment": "Fact-gate configuration for verify-cv-facts.mjs; copy to config/cv-facts.json (not in git) and fill it from your own record. forbidden_phrases and warn_phrases are case-insensitive substring matches against the generated document's visible text; a warn_phrases entry may be { \"phrase\", \"max\" } to warn only past max uses. allow_metrics and allow_facts list verified numbers and claims the gate would otherwise flag.",
+  "forbidden_phrases": [],
+  "warn_phrases": [],
+  "allow_metrics": [],
+  "allow_facts": []
+}

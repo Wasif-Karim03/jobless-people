@@ -1,0 +1,20 @@
+# Personal production relay. Credentials are Worker secrets, never plain vars.
+name = "jobless-people-relay"
+main = "src/index.js"
+compatibility_date = "2026-09-01"
+
+[vars]
+REQUIRE_ACCESS = "true"
+
+[[durable_objects.bindings]]
+name = "ROOMS"
+class_name = "Room"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["Room"]
+
+[assets]
+directory = "../../web"
+binding = "WEB_ASSETS"
+run_worker_first = true

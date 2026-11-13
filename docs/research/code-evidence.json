@@ -1,0 +1,658 @@
+[
+  {
+    "repo": "speedyapply/JobSpy",
+    "path": "jobspy/__init__.py",
+    "ref": "68b88d6909a2342ad75fbb945c4204a3a7ed6665",
+    "url": "https://github.com/speedyapply/JobSpy/blob/68b88d6909a2342ad75fbb945c4204a3a7ed6665/jobspy/__init__.py",
+    "sha": "58703375151ae31190d8161b9543f122e39addb5",
+    "characters": 4675
+  },
+  {
+    "repo": "speedyapply/JobSpy",
+    "path": "jobspy/model.py",
+    "ref": "68b88d6909a2342ad75fbb945c4204a3a7ed6665",
+    "url": "https://github.com/speedyapply/JobSpy/blob/68b88d6909a2342ad75fbb945c4204a3a7ed6665/jobspy/model.py",
+    "sha": "38b3d032f2be8904cdfdf2d4f2b313809c8fe801",
+    "characters": 8522
+  },
+  {
+    "repo": "speedyapply/JobSpy",
+    "path": "jobspy/indeed/__init__.py",
+    "ref": "68b88d6909a2342ad75fbb945c4204a3a7ed6665",
+    "url": "https://github.com/speedyapply/JobSpy/blob/68b88d6909a2342ad75fbb945c4204a3a7ed6665/jobspy/indeed/__init__.py",
+    "sha": "c1783d399e156e239b0b7f3e7f3f82de3deefd04",
+    "characters": 7559
+  },
+  {
+    "repo": "speedyapply/JobSpy",
+    "path": "jobspy/linkedin/__init__.py",
+    "ref": "68b88d6909a2342ad75fbb945c4204a3a7ed6665",
+    "url": "https://github.com/speedyapply/JobSpy/blob/68b88d6909a2342ad75fbb945c4204a3a7ed6665/jobspy/linkedin/__init__.py",
+    "sha": "cfc5b599963329479fb53b25acfa72473d9b1fe1",
+    "characters": 9559
+  },
+  {
+    "repo": "speedyapply/JobSpy",
+    "path": "jobspy/records.py",
+    "ref": "68b88d6909a2342ad75fbb945c4204a3a7ed6665",
+    "url": "https://github.com/speedyapply/JobSpy/blob/68b88d6909a2342ad75fbb945c4204a3a7ed6665/jobspy/records.py",
+    "sha": "433dd7a173103311aecb705287fcbfc3a8dc6d2b",
+    "characters": 1654
+  },
+  {
+    "repo": "DaKheera47/job-ops",
+    "path": "LICENSE",
+    "ref": "7fac74fc709aa64ba7b590042757101e39c5ec60",
+    "url": "https://github.com/DaKheera47/job-ops/blob/7fac74fc709aa64ba7b590042757101e39c5ec60/LICENSE",
+    "sha": "7894050b65e9906668d987c3eb77750a044d18f5",
+    "characters": 35471
+  },
+  {
+    "repo": "DaKheera47/job-ops",
+    "path": "orchestrator/src/server/pipeline/orchestrator.ts",
+    "ref": "7fac74fc709aa64ba7b590042757101e39c5ec60",
+    "url": "https://github.com/DaKheera47/job-ops/blob/7fac74fc709aa64ba7b590042757101e39c5ec60/orchestrator/src/server/pipeline/orchestrator.ts",
+    "sha": "b9ed508228f8978cc9d2a2bb8f0f24aee4affea7",
+    "characters": 38917
+  },
+  {
+    "repo": "DaKheera47/job-ops",
+    "path": "orchestrator/src/server/pipeline/steps/score-jobs.ts",
+    "ref": "7fac74fc709aa64ba7b590042757101e39c5ec60",
+    "url": "https://github.com/DaKheera47/job-ops/blob/7fac74fc709aa64ba7b590042757101e39c5ec60/orchestrator/src/server/pipeline/steps/score-jobs.ts",
+    "sha": "7a3b60c04ddd39c0bf876630950a5331b9c122e9",
+    "characters": 6713
+  },
+  {
+    "repo": "DaKheera47/job-ops",
+    "path": "orchestrator/src/server/services/scorer.ts",
+    "ref": "7fac74fc709aa64ba7b590042757101e39c5ec60",
+    "url": "https://github.com/DaKheera47/job-ops/blob/7fac74fc709aa64ba7b590042757101e39c5ec60/orchestrator/src/server/services/scorer.ts",
+    "sha": "895b0053826e519ab32e050fbc82fa04ebf14404",
+    "characters": 21784
+  },
+  {
+    "repo": "DaKheera47/job-ops",
+    "path": "orchestrator/src/server/services/ghostwriter.ts",
+    "ref": "7fac74fc709aa64ba7b590042757101e39c5ec60",
+    "url": "https://github.com/DaKheera47/job-ops/blob/7fac74fc709aa64ba7b590042757101e39c5ec60/orchestrator/src/server/services/ghostwriter.ts",
+    "sha": "fb0b277b9c7e7cca4d390cf39ef9cfbcbbc36cd2",
+    "characters": 42851
+  },
+  {
+    "repo": "DaKheera47/job-ops",
+    "path": "docs-site/docs/features/ghostwriter.md",
+    "ref": "7fac74fc709aa64ba7b590042757101e39c5ec60",
+    "url": "https://github.com/DaKheera47/job-ops/blob/7fac74fc709aa64ba7b590042757101e39c5ec60/docs-site/docs/features/ghostwriter.md",
+    "sha": "e31428ea840f694571d9f95593265b2ce4025f74",
+    "characters": 5598
+  },
+  {
+    "repo": "feder-cr/Jobs_Applier_AI_Agent",
+    "path": "src/aihawk/apply.py",
+    "ref": "1488dcd824694123a194aa18d6b81a6c556d66c4",
+    "url": "https://github.com/feder-cr/Jobs_Applier_AI_Agent/blob/1488dcd824694123a194aa18d6b81a6c556d66c4/src/aihawk/apply.py",
+    "sha": "8b04e58316fb131ac740f7ef51c0e9c7cac8382a",
+    "characters": 35845
+  },
+  {
+    "repo": "feder-cr/Jobs_Applier_AI_Agent",
+    "path": "src/aihawk/shortlist.py",
+    "ref": "1488dcd824694123a194aa18d6b81a6c556d66c4",
+    "url": "https://github.com/feder-cr/Jobs_Applier_AI_Agent/blob/1488dcd824694123a194aa18d6b81a6c556d66c4/src/aihawk/shortlist.py",
+    "sha": "3143fd27aed319f124fabd17fd1ee77254b56200",
+    "characters": 6091
+  },
+  {
+    "repo": "feder-cr/Jobs_Applier_AI_Agent",
+    "path": "src/aihawk/store.py",
+    "ref": "1488dcd824694123a194aa18d6b81a6c556d66c4",
+    "url": "https://github.com/feder-cr/Jobs_Applier_AI_Agent/blob/1488dcd824694123a194aa18d6b81a6c556d66c4/src/aihawk/store.py",
+    "sha": "839b6f99a1c9e94fae295fd91b8ff2d93dc98999",
+    "characters": 17464
+  },
+  {
+    "repo": "feder-cr/Jobs_Applier_AI_Agent",
+    "path": "src/aihawk/secret.py",
+    "ref": "1488dcd824694123a194aa18d6b81a6c556d66c4",
+    "url": "https://github.com/feder-cr/Jobs_Applier_AI_Agent/blob/1488dcd824694123a194aa18d6b81a6c556d66c4/src/aihawk/secret.py",
+    "sha": "b56baffc82353474d13680627ee12bbc8bf268ab",
+    "characters": 1727
+  },
+  {
+    "repo": "feder-cr/Jobs_Applier_AI_Agent",
+    "path": "src/aihawk/plugins.py",
+    "ref": "1488dcd824694123a194aa18d6b81a6c556d66c4",
+    "url": "https://github.com/feder-cr/Jobs_Applier_AI_Agent/blob/1488dcd824694123a194aa18d6b81a6c556d66c4/src/aihawk/plugins.py",
+    "sha": "0c80a05ee4e75c8f72e4c4a13e9ad4151854d254",
+    "characters": 4356
+  },
+  {
+    "repo": "GodsScion/Auto_job_applier_linkedIn",
+    "path": "runAiBot.py",
+    "ref": "e0b2401a7a7b333eab0b518e80be5285c3ee85c5",
+    "url": "https://github.com/GodsScion/Auto_job_applier_linkedIn/blob/e0b2401a7a7b333eab0b518e80be5285c3ee85c5/runAiBot.py",
+    "sha": "148e295eb72f59e615bc534ac824604db8960d5f",
+    "characters": 91095
+  },
+  {
+    "repo": "GodsScion/Auto_job_applier_linkedIn",
+    "path": "modules/ai/prompts.py",
+    "ref": "e0b2401a7a7b333eab0b518e80be5285c3ee85c5",
+    "url": "https://github.com/GodsScion/Auto_job_applier_linkedIn/blob/e0b2401a7a7b333eab0b518e80be5285c3ee85c5/modules/ai/prompts.py",
+    "sha": "fe80f47464970740288b5eb774d28dd0a12b6127",
+    "characters": 2491
+  },
+  {
+    "repo": "GodsScion/Auto_job_applier_linkedIn",
+    "path": "config/settings.py",
+    "ref": "e0b2401a7a7b333eab0b518e80be5285c3ee85c5",
+    "url": "https://github.com/GodsScion/Auto_job_applier_linkedIn/blob/e0b2401a7a7b333eab0b518e80be5285c3ee85c5/config/settings.py",
+    "sha": "85ff4b3622cca84f57bcef84c6668ce5b6b6f851",
+    "characters": 6180
+  },
+  {
+    "repo": "AienTech/dossier",
+    "path": "src/lib/ai/fact-guard.ts",
+    "ref": "6773f4886415b0600ec1f40b5367a816a2a74593",
+    "url": "https://github.com/AienTech/dossier/blob/6773f4886415b0600ec1f40b5367a816a2a74593/src/lib/ai/fact-guard.ts",
+    "sha": "2ebd109da689f9342c04b6d67f90e5ffaabed5a6",
+    "characters": 8510
+  },
+  {
+    "repo": "AienTech/dossier",
+    "path": "src/lib/ai/tasks/tailor-resume.ts",
+    "ref": "6773f4886415b0600ec1f40b5367a816a2a74593",
+    "url": "https://github.com/AienTech/dossier/blob/6773f4886415b0600ec1f40b5367a816a2a74593/src/lib/ai/tasks/tailor-resume.ts",
+    "sha": "b29b9e827cf7e98ee8e377d473b9a1334fbf139c",
+    "characters": 7390
+  },
+  {
+    "repo": "AienTech/dossier",
+    "path": "src/lib/ai/tasks/write-cover-letter.ts",
+    "ref": "6773f4886415b0600ec1f40b5367a816a2a74593",
+    "url": "https://github.com/AienTech/dossier/blob/6773f4886415b0600ec1f40b5367a816a2a74593/src/lib/ai/tasks/write-cover-letter.ts",
+    "sha": "c57b1582dd9fa038f59ebc39f400dd015c3306ad",
+    "characters": 7534
+  },
+  {
+    "repo": "AienTech/dossier",
+    "path": "src/lib/scoring/jev.ts",
+    "ref": "6773f4886415b0600ec1f40b5367a816a2a74593",
+    "url": "https://github.com/AienTech/dossier/blob/6773f4886415b0600ec1f40b5367a816a2a74593/src/lib/scoring/jev.ts",
+    "sha": "5aa2e351c2a6566989d313a848fb23f27b5f0c56",
+    "characters": 11816
+  },
+  {
+    "repo": "AienTech/dossier",
+    "path": "src/lib/scoring/scorers.ts",
+    "ref": "6773f4886415b0600ec1f40b5367a816a2a74593",
+    "url": "https://github.com/AienTech/dossier/blob/6773f4886415b0600ec1f40b5367a816a2a74593/src/lib/scoring/scorers.ts",
+    "sha": "ece943ce5b54cbac37f35917e8648996787387fd",
+    "characters": 1411
+  },
+  {
+    "repo": "srbhr/Resume-Matcher",
+    "path": "apps/backend/app/services/ats.py",
+    "ref": "950b700b3cc84ba8543e954d4212d7c375b09a27",
+    "url": "https://github.com/srbhr/Resume-Matcher/blob/950b700b3cc84ba8543e954d4212d7c375b09a27/apps/backend/app/services/ats.py",
+    "sha": "340ed5fca2de4a258bb71ae2e1f946d1f56da693",
+    "characters": 15407
+  },
+  {
+    "repo": "srbhr/Resume-Matcher",
+    "path": "apps/backend/app/services/resume_preservation.py",
+    "ref": "950b700b3cc84ba8543e954d4212d7c375b09a27",
+    "url": "https://github.com/srbhr/Resume-Matcher/blob/950b700b3cc84ba8543e954d4212d7c375b09a27/apps/backend/app/services/resume_preservation.py",
+    "sha": "3b90979932291e227671454aec67eb47f5bddc5e",
+    "characters": 33889
+  },
+  {
+    "repo": "srbhr/Resume-Matcher",
+    "path": "apps/backend/app/services/writing_loop.py",
+    "ref": "950b700b3cc84ba8543e954d4212d7c375b09a27",
+    "url": "https://github.com/srbhr/Resume-Matcher/blob/950b700b3cc84ba8543e954d4212d7c375b09a27/apps/backend/app/services/writing_loop.py",
+    "sha": "2f1ef4b735e8bc187089392967fb27dde6a2dcf4",
+    "characters": 10550
+  },
+  {
+    "repo": "srbhr/Resume-Matcher",
+    "path": "apps/backend/app/services/writing_quality.py",
+    "ref": "950b700b3cc84ba8543e954d4212d7c375b09a27",
+    "url": "https://github.com/srbhr/Resume-Matcher/blob/950b700b3cc84ba8543e954d4212d7c375b09a27/apps/backend/app/services/writing_quality.py",
+    "sha": "7dd01d4d51b4dde51a8f9063600d54901ef493cb",
+    "characters": 10471
+  },
+  {
+    "repo": "srbhr/Resume-Matcher",
+    "path": "apps/backend/app/services/keyword_forcing.py",
+    "ref": "950b700b3cc84ba8543e954d4212d7c375b09a27",
+    "url": "https://github.com/srbhr/Resume-Matcher/blob/950b700b3cc84ba8543e954d4212d7c375b09a27/apps/backend/app/services/keyword_forcing.py",
+    "sha": "76c1b256e5f3fb193b081917b295bb32cd0fd6e7",
+    "characters": 7932
+  },
+  {
+    "repo": "xitanggg/open-resume",
+    "path": "src/app/lib/parse-resume-from-pdf/index.ts",
+    "ref": "4f8255a2c763479837f69f1dccf2a3338730cd79",
+    "url": "https://github.com/xitanggg/open-resume/blob/4f8255a2c763479837f69f1dccf2a3338730cd79/src/app/lib/parse-resume-from-pdf/index.ts",
+    "sha": "197c0940a53d0d6b33cc6c2299fb2ffa941c5bbc",
+    "characters": 1004
+  },
+  {
+    "repo": "xitanggg/open-resume",
+    "path": "src/app/lib/parse-resume-from-pdf/group-text-items-into-lines.ts",
+    "ref": "4f8255a2c763479837f69f1dccf2a3338730cd79",
+    "url": "https://github.com/xitanggg/open-resume/blob/4f8255a2c763479837f69f1dccf2a3338730cd79/src/app/lib/parse-resume-from-pdf/group-text-items-into-lines.ts",
+    "sha": "36b76f3c24efdfde8fc6c8ce2d5b2b034be118af",
+    "characters": 4735
+  },
+  {
+    "repo": "xitanggg/open-resume",
+    "path": "src/app/lib/parse-resume-from-pdf/extract-resume-from-sections/lib/feature-scoring-system.ts",
+    "ref": "4f8255a2c763479837f69f1dccf2a3338730cd79",
+    "url": "https://github.com/xitanggg/open-resume/blob/4f8255a2c763479837f69f1dccf2a3338730cd79/src/app/lib/parse-resume-from-pdf/extract-resume-from-sections/lib/feature-scoring-system.ts",
+    "sha": "ae28d21622e311ad382d8abd28d3ce37a9fa2787",
+    "characters": 2333
+  },
+  {
+    "repo": "xitanggg/open-resume",
+    "path": "src/app/components/Resume/ResumePDF/index.tsx",
+    "ref": "4f8255a2c763479837f69f1dccf2a3338730cd79",
+    "url": "https://github.com/xitanggg/open-resume/blob/4f8255a2c763479837f69f1dccf2a3338730cd79/src/app/components/Resume/ResumePDF/index.tsx",
+    "sha": "b1ad01d757f942c6d019ef74226e3d66dea18787",
+    "characters": 4679
+  },
+  {
+    "repo": "rendercv/rendercv",
+    "path": "src/rendercv/renderer/__init__.py",
+    "ref": "1d4b87bc427e4cf61c0ef49623c971b0e2224708",
+    "url": "https://github.com/rendercv/rendercv/blob/1d4b87bc427e4cf61c0ef49623c971b0e2224708/src/rendercv/renderer/__init__.py",
+    "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+    "characters": 0
+  },
+  {
+    "repo": "rendercv/rendercv",
+    "path": "src/rendercv/renderer/pdf_png.py",
+    "ref": "1d4b87bc427e4cf61c0ef49623c971b0e2224708",
+    "url": "https://github.com/rendercv/rendercv/blob/1d4b87bc427e4cf61c0ef49623c971b0e2224708/src/rendercv/renderer/pdf_png.py",
+    "sha": "f736dcdeb00ae94ea2b9f61f69225d2168f955cf",
+    "characters": 7942
+  },
+  {
+    "repo": "rendercv/rendercv",
+    "path": "src/rendercv/renderer/typst.py",
+    "ref": "1d4b87bc427e4cf61c0ef49623c971b0e2224708",
+    "url": "https://github.com/rendercv/rendercv/blob/1d4b87bc427e4cf61c0ef49623c971b0e2224708/src/rendercv/renderer/typst.py",
+    "sha": "49d67768dab80fdd56242021be2a0db0df91fc0d",
+    "characters": 1081
+  },
+  {
+    "repo": "rendercv/rendercv",
+    "path": "src/rendercv/schema/models/cv/cv.py",
+    "ref": "1d4b87bc427e4cf61c0ef49623c971b0e2224708",
+    "url": "https://github.com/rendercv/rendercv/blob/1d4b87bc427e4cf61c0ef49623c971b0e2224708/src/rendercv/schema/models/cv/cv.py",
+    "sha": "a2594a55479d5c0fe234b043087ed5020a32e93f",
+    "characters": 9168
+  },
+  {
+    "repo": "rendercv/rendercv",
+    "path": "docs/ats_compatibility.md",
+    "ref": "1d4b87bc427e4cf61c0ef49623c971b0e2224708",
+    "url": "https://github.com/rendercv/rendercv/blob/1d4b87bc427e4cf61c0ef49623c971b0e2224708/docs/ats_compatibility.md",
+    "sha": "484e60deb5886d6b82cfbeda4b1b7c10e9799595",
+    "characters": 8289
+  },
+  {
+    "repo": "reactive-resume/reactive-resume",
+    "path": "packages/schema/src/resume/data.ts",
+    "ref": "fed8ab5aa02248b6d2198757d4608cf6a700aedf",
+    "url": "https://github.com/reactive-resume/reactive-resume/blob/fed8ab5aa02248b6d2198757d4608cf6a700aedf/packages/schema/src/resume/data.ts",
+    "sha": "97829d0a19ceda24725cc7bc49617f4dd86f181e",
+    "characters": 39126
+  },
+  {
+    "repo": "reactive-resume/reactive-resume",
+    "path": "packages/resume/src/ats-pdf/score.ts",
+    "ref": "fed8ab5aa02248b6d2198757d4608cf6a700aedf",
+    "url": "https://github.com/reactive-resume/reactive-resume/blob/fed8ab5aa02248b6d2198757d4608cf6a700aedf/packages/resume/src/ats-pdf/score.ts",
+    "sha": "fb31db8350d5a52d9ce5d5c4988a55b3cf98b011",
+    "characters": 3227
+  },
+  {
+    "repo": "reactive-resume/reactive-resume",
+    "path": "packages/ai/src/resume/extraction-template.ts",
+    "ref": "fed8ab5aa02248b6d2198757d4608cf6a700aedf",
+    "url": "https://github.com/reactive-resume/reactive-resume/blob/fed8ab5aa02248b6d2198757d4608cf6a700aedf/packages/ai/src/resume/extraction-template.ts",
+    "sha": "1a9caaaf837e898507b429530e45008b9f56b936",
+    "characters": 2431
+  },
+  {
+    "repo": "reactive-resume/reactive-resume",
+    "path": "packages/resume/src/cover-letter.ts",
+    "ref": "fed8ab5aa02248b6d2198757d4608cf6a700aedf",
+    "url": "https://github.com/reactive-resume/reactive-resume/blob/fed8ab5aa02248b6d2198757d4608cf6a700aedf/packages/resume/src/cover-letter.ts",
+    "sha": "195eb5fb4d687c2d3a69558504ddebb0124e819d",
+    "characters": 6687
+  },
+  {
+    "repo": "mcmespinaa/job-application-toolkit",
+    "path": "plugins/job-application/skills/job-application/SKILL.md",
+    "ref": "6de21fa6273af75c62916dda8194a6f061069c8f",
+    "url": "https://github.com/mcmespinaa/job-application-toolkit/blob/6de21fa6273af75c62916dda8194a6f061069c8f/plugins/job-application/skills/job-application/SKILL.md",
+    "sha": "ea514eaecb7b0bd251e6ad34a7c9b89fbdad9b69",
+    "characters": 10478
+  },
+  {
+    "repo": "mcmespinaa/job-application-toolkit",
+    "path": "plugins/job-application/skills/slop-proof/SKILL.md",
+    "ref": "6de21fa6273af75c62916dda8194a6f061069c8f",
+    "url": "https://github.com/mcmespinaa/job-application-toolkit/blob/6de21fa6273af75c62916dda8194a6f061069c8f/plugins/job-application/skills/slop-proof/SKILL.md",
+    "sha": "192811d2eecdc58177f7063f1ce18a63895eabad",
+    "characters": 9074
+  },
+  {
+    "repo": "mcmespinaa/job-application-toolkit",
+    "path": "plugins/job-application/templates/00_master/experience-bank.md",
+    "ref": "6de21fa6273af75c62916dda8194a6f061069c8f",
+    "url": "https://github.com/mcmespinaa/job-application-toolkit/blob/6de21fa6273af75c62916dda8194a6f061069c8f/plugins/job-application/templates/00_master/experience-bank.md",
+    "sha": "3bdefebafad4b09dcfae12c8e317a35fc2332ade",
+    "characters": 1132
+  },
+  {
+    "repo": "mcmespinaa/job-application-toolkit",
+    "path": "plugins/job-application/templates/00_master/voice.md",
+    "ref": "6de21fa6273af75c62916dda8194a6f061069c8f",
+    "url": "https://github.com/mcmespinaa/job-application-toolkit/blob/6de21fa6273af75c62916dda8194a6f061069c8f/plugins/job-application/templates/00_master/voice.md",
+    "sha": "cb34c5a3e09539cee7d989fd94a257ba5f3221df",
+    "characters": 1722
+  },
+  {
+    "repo": "Waaangjl/resume-tailor",
+    "path": "tailor.py",
+    "ref": "975f7229e1cbc7c3ea8cee92e1e15a173f3ddf74",
+    "url": "https://github.com/Waaangjl/resume-tailor/blob/975f7229e1cbc7c3ea8cee92e1e15a173f3ddf74/tailor.py",
+    "sha": "8aabd5f2d2c414d1b71680869ec93ffe000d0492",
+    "characters": 16409
+  },
+  {
+    "repo": "Waaangjl/resume-tailor",
+    "path": "prompts.py",
+    "ref": "975f7229e1cbc7c3ea8cee92e1e15a173f3ddf74",
+    "url": "https://github.com/Waaangjl/resume-tailor/blob/975f7229e1cbc7c3ea8cee92e1e15a173f3ddf74/prompts.py",
+    "sha": "b036c7398fac277e9612fd9e4dc0306a0150954d",
+    "characters": 15266
+  },
+  {
+    "repo": "Waaangjl/resume-tailor",
+    "path": "build.py",
+    "ref": "975f7229e1cbc7c3ea8cee92e1e15a173f3ddf74",
+    "url": "https://github.com/Waaangjl/resume-tailor/blob/975f7229e1cbc7c3ea8cee92e1e15a173f3ddf74/build.py",
+    "sha": "680b0eb0a5951aebe0467f473a725c6cefc43a10",
+    "characters": 16944
+  },
+  {
+    "repo": "Waaangjl/resume-tailor",
+    "path": "llm.py",
+    "ref": "975f7229e1cbc7c3ea8cee92e1e15a173f3ddf74",
+    "url": "https://github.com/Waaangjl/resume-tailor/blob/975f7229e1cbc7c3ea8cee92e1e15a173f3ddf74/llm.py",
+    "sha": "7c168d4edf9a78d6b5222da147fff9594234a36b",
+    "characters": 1380
+  },
+  {
+    "repo": "Waaangjl/resume-tailor",
+    "path": "story_bank.example.yaml",
+    "ref": "975f7229e1cbc7c3ea8cee92e1e15a173f3ddf74",
+    "url": "https://github.com/Waaangjl/resume-tailor/blob/975f7229e1cbc7c3ea8cee92e1e15a173f3ddf74/story_bank.example.yaml",
+    "sha": "c46fee3f1c1729e7c97dd61e45aa1e190b4b302f",
+    "characters": 2801
+  },
+  {
+    "repo": "firecrawl/fire-enrich",
+    "path": "app/api/enrich/route.ts",
+    "ref": "4ce8ba2fcf8a65578208e2caa729b47bca0ab5ac",
+    "url": "https://github.com/firecrawl/fire-enrich/blob/4ce8ba2fcf8a65578208e2caa729b47bca0ab5ac/app/api/enrich/route.ts",
+    "sha": "8dab28643cb343c14afe7916b29530f658bd803c",
+    "characters": 10910
+  },
+  {
+    "repo": "firecrawl/fire-enrich",
+    "path": "lib/agent-architecture/orchestrator.ts",
+    "ref": "4ce8ba2fcf8a65578208e2caa729b47bca0ab5ac",
+    "url": "https://github.com/firecrawl/fire-enrich/blob/4ce8ba2fcf8a65578208e2caa729b47bca0ab5ac/lib/agent-architecture/orchestrator.ts",
+    "sha": "90f908ce9d1cf08e9d9f763427b37c398cd3117d",
+    "characters": 91249
+  },
+  {
+    "repo": "firecrawl/fire-enrich",
+    "path": "lib/strategies/agent-enrichment-strategy.ts",
+    "ref": "4ce8ba2fcf8a65578208e2caa729b47bca0ab5ac",
+    "url": "https://github.com/firecrawl/fire-enrich/blob/4ce8ba2fcf8a65578208e2caa729b47bca0ab5ac/lib/strategies/agent-enrichment-strategy.ts",
+    "sha": "3b95894e1d521645f9b7532eacb636313d296dd9",
+    "characters": 2920
+  },
+  {
+    "repo": "firecrawl/fire-enrich",
+    "path": "lib/config/enrichment.ts",
+    "ref": "4ce8ba2fcf8a65578208e2caa729b47bca0ab5ac",
+    "url": "https://github.com/firecrawl/fire-enrich/blob/4ce8ba2fcf8a65578208e2caa729b47bca0ab5ac/lib/config/enrichment.ts",
+    "sha": "da79711f29e8e25ebf7a128e30c0243d69315e73",
+    "characters": 374
+  },
+  {
+    "repo": "romit-23/jobapply",
+    "path": "jobapply/graph.py",
+    "ref": "de37ea55b566d076433d41d84f4f1f186b8c724c",
+    "url": "https://github.com/romit-23/jobapply/blob/de37ea55b566d076433d41d84f4f1f186b8c724c/jobapply/graph.py",
+    "sha": "07837a8219fe44bdd92577ddc021ecc97261a745",
+    "characters": 1771
+  },
+  {
+    "repo": "romit-23/jobapply",
+    "path": "jobapply/agents/resume_tailor.py",
+    "ref": "de37ea55b566d076433d41d84f4f1f186b8c724c",
+    "url": "https://github.com/romit-23/jobapply/blob/de37ea55b566d076433d41d84f4f1f186b8c724c/jobapply/agents/resume_tailor.py",
+    "sha": "bcd1379feb54196930438e91e9637c0a9b20e19a",
+    "characters": 23116
+  },
+  {
+    "repo": "romit-23/jobapply",
+    "path": "jobapply/agents/cover_letter.py",
+    "ref": "de37ea55b566d076433d41d84f4f1f186b8c724c",
+    "url": "https://github.com/romit-23/jobapply/blob/de37ea55b566d076433d41d84f4f1f186b8c724c/jobapply/agents/cover_letter.py",
+    "sha": "4382d2b126c2a30a18cdca86e97121910bfd03f3",
+    "characters": 1910
+  },
+  {
+    "repo": "romit-23/jobapply",
+    "path": "jobapply/profile_validation.py",
+    "ref": "de37ea55b566d076433d41d84f4f1f186b8c724c",
+    "url": "https://github.com/romit-23/jobapply/blob/de37ea55b566d076433d41d84f4f1f186b8c724c/jobapply/profile_validation.py",
+    "sha": "af32e1325f7a1117e983996ba3fab9b3a111724e",
+    "characters": 7626
+  },
+  {
+    "repo": "romit-23/jobapply",
+    "path": "jobapply/ledger.py",
+    "ref": "de37ea55b566d076433d41d84f4f1f186b8c724c",
+    "url": "https://github.com/romit-23/jobapply/blob/de37ea55b566d076433d41d84f4f1f186b8c724c/jobapply/ledger.py",
+    "sha": "4e09b182e807f23eebba20a345eb4e7e6eedd2ae",
+    "characters": 4483
+  },
+  {
+    "repo": "tbhb/vale-ai-tells",
+    "path": "styles/ai-tells/ContrastiveFormulas.yml",
+    "ref": "51f646e366ba7c9dcb078ebeae345b7ff353eb3b",
+    "url": "https://github.com/tbhb/vale-ai-tells/blob/51f646e366ba7c9dcb078ebeae345b7ff353eb3b/styles/ai-tells/ContrastiveFormulas.yml",
+    "sha": "5b7131ac6b3069ca86744e11d0996be204d61930",
+    "characters": 9105
+  },
+  {
+    "repo": "tbhb/vale-ai-tells",
+    "path": "styles/ai-tells/EmptyPadding.yml",
+    "ref": "51f646e366ba7c9dcb078ebeae345b7ff353eb3b",
+    "url": "https://github.com/tbhb/vale-ai-tells/blob/51f646e366ba7c9dcb078ebeae345b7ff353eb3b/styles/ai-tells/EmptyPadding.yml",
+    "sha": "d825b4573e21fe6a9b68ced35e6750b53c4d47f9",
+    "characters": 448
+  },
+  {
+    "repo": "tbhb/vale-ai-tells",
+    "path": "styles/ai-tells/EmDashUsage.yml",
+    "ref": "51f646e366ba7c9dcb078ebeae345b7ff353eb3b",
+    "url": "https://github.com/tbhb/vale-ai-tells/blob/51f646e366ba7c9dcb078ebeae345b7ff353eb3b/styles/ai-tells/EmDashUsage.yml",
+    "sha": "cbe9bac459c4aa220e6966ed2867e34ce2f46f17",
+    "characters": 164
+  },
+  {
+    "repo": "tbhb/vale-ai-tells",
+    "path": "EXPERIMENTAL.md",
+    "ref": "51f646e366ba7c9dcb078ebeae345b7ff353eb3b",
+    "url": "https://github.com/tbhb/vale-ai-tells/blob/51f646e366ba7c9dcb078ebeae345b7ff353eb3b/EXPERIMENTAL.md",
+    "sha": "ce0212c07e97e06472be68261ab110f31b1cf7ef",
+    "characters": 25026
+  },
+  {
+    "repo": "btford/write-good",
+    "path": "write-good.js",
+    "ref": "6940b034c6f5a7e101c01a24d651a778fc3fe435",
+    "url": "https://github.com/btford/write-good/blob/6940b034c6f5a7e101c01a24d651a778fc3fe435/write-good.js",
+    "sha": "911e796a6a3de1690769560c719afde121cd0626",
+    "characters": 3594
+  },
+  {
+    "repo": "btford/write-good",
+    "path": "package.json",
+    "ref": "6940b034c6f5a7e101c01a24d651a778fc3fe435",
+    "url": "https://github.com/btford/write-good/blob/6940b034c6f5a7e101c01a24d651a778fc3fe435/package.json",
+    "sha": "33237dc07f25787195c54b406a06a7719d9e42bb",
+    "characters": 1611
+  },
+  {
+    "repo": "blader/humanizer",
+    "path": "SKILL.md",
+    "ref": "0ef9fe5bc3572734fd3ae6c448fe00a30cd5dcf0",
+    "url": "https://github.com/blader/humanizer/blob/0ef9fe5bc3572734fd3ae6c448fe00a30cd5dcf0/SKILL.md",
+    "sha": "19fc634208e8cc6ae55d4ff287152583216fd244",
+    "characters": 32311
+  },
+  {
+    "repo": "blader/humanizer",
+    "path": "scripts/validate-package.py",
+    "ref": "0ef9fe5bc3572734fd3ae6c448fe00a30cd5dcf0",
+    "url": "https://github.com/blader/humanizer/blob/0ef9fe5bc3572734fd3ae6c448fe00a30cd5dcf0/scripts/validate-package.py",
+    "sha": "9b20d72cecd28bb4589ca05039e8586f902e74b6",
+    "characters": 5417
+  },
+  {
+    "repo": "Aboudjem/humanizer-skill",
+    "path": "cli/lib/facts.js",
+    "ref": "a58df065367550b6ce40ff3f648335018d8e0589",
+    "url": "https://github.com/Aboudjem/humanizer-skill/blob/a58df065367550b6ce40ff3f648335018d8e0589/cli/lib/facts.js",
+    "sha": "1079d5505d2997355b65fe0676248f9b64115583",
+    "characters": 6692
+  },
+  {
+    "repo": "Aboudjem/humanizer-skill",
+    "path": "cli/lib/metrics.js",
+    "ref": "a58df065367550b6ce40ff3f648335018d8e0589",
+    "url": "https://github.com/Aboudjem/humanizer-skill/blob/a58df065367550b6ce40ff3f648335018d8e0589/cli/lib/metrics.js",
+    "sha": "031cbc83b6e70aed183e04a00b43d90cf2be473f",
+    "characters": 7592
+  },
+  {
+    "repo": "Aboudjem/humanizer-skill",
+    "path": "cli/lib/scan.js",
+    "ref": "a58df065367550b6ce40ff3f648335018d8e0589",
+    "url": "https://github.com/Aboudjem/humanizer-skill/blob/a58df065367550b6ce40ff3f648335018d8e0589/cli/lib/scan.js",
+    "sha": "f970b4e409c14e5cef3779171679c32f328dd626",
+    "characters": 2736
+  },
+  {
+    "repo": "Aboudjem/humanizer-skill",
+    "path": "skills/humanizer/SKILL.md",
+    "ref": "a58df065367550b6ce40ff3f648335018d8e0589",
+    "url": "https://github.com/Aboudjem/humanizer-skill/blob/a58df065367550b6ce40ff3f648335018d8e0589/skills/humanizer/SKILL.md",
+    "sha": "574e4cd95e0d35fca569d5eed207e8a087ab7995",
+    "characters": 39044
+  },
+  {
+    "repo": "Anbeeld/WRITING.md",
+    "path": "WRITING.md",
+    "ref": "0c127ca4a4e51debec5adf4816f2bf464d83438b",
+    "url": "https://github.com/Anbeeld/WRITING.md/blob/0c127ca4a4e51debec5adf4816f2bf464d83438b/WRITING.md",
+    "sha": "1723bd420e16a91a1d905d8ff98b5a6a8c4df639",
+    "characters": 40188
+  },
+  {
+    "repo": "Anbeeld/WRITING.md",
+    "path": "WRITING-mini.md",
+    "ref": "0c127ca4a4e51debec5adf4816f2bf464d83438b",
+    "url": "https://github.com/Anbeeld/WRITING.md/blob/0c127ca4a4e51debec5adf4816f2bf464d83438b/WRITING-mini.md",
+    "sha": "70d0368f7d99eeed3f7b18ce805e60014541bdea",
+    "characters": 2532
+  },
+  {
+    "repo": "textlint-ja/textlint-rule-preset-ai-writing",
+    "path": "src/index.ts",
+    "ref": "45bb6485062b96a8578c5fa6ae37a41de01d9b80",
+    "url": "https://github.com/textlint-ja/textlint-rule-preset-ai-writing/blob/45bb6485062b96a8578c5fa6ae37a41de01d9b80/src/index.ts",
+    "sha": "9fb85ed7bd4a5f6f6b7eddfc92528923ec6a4105",
+    "characters": 954
+  },
+  {
+    "repo": "textlint-ja/textlint-rule-preset-ai-writing",
+    "path": "src/rules/no-ai-hype-expressions.ts",
+    "ref": "45bb6485062b96a8578c5fa6ae37a41de01d9b80",
+    "url": "https://github.com/textlint-ja/textlint-rule-preset-ai-writing/blob/45bb6485062b96a8578c5fa6ae37a41de01d9b80/src/rules/no-ai-hype-expressions.ts",
+    "sha": "d709b0242ae43e0d18c4cca77e52a4e841f7c076",
+    "characters": 5968
+  },
+  {
+    "repo": "textlint-ja/textlint-rule-preset-ai-writing",
+    "path": "src/rules/no-ai-colon-continuation.ts",
+    "ref": "45bb6485062b96a8578c5fa6ae37a41de01d9b80",
+    "url": "https://github.com/textlint-ja/textlint-rule-preset-ai-writing/blob/45bb6485062b96a8578c5fa6ae37a41de01d9b80/src/rules/no-ai-colon-continuation.ts",
+    "sha": "bec91964774c479441e7f59eed2db4abfe656f52",
+    "characters": 5564
+  },
+  {
+    "repo": "eliasbiondo/linkedin-mcp-server",
+    "path": "src/linkedin_mcp_server/application/search_people.py",
+    "ref": "042fd22c20c447b7da9c7a31eef77a50c8bd24bb",
+    "url": "https://github.com/eliasbiondo/linkedin-mcp-server/blob/042fd22c20c447b7da9c7a31eef77a50c8bd24bb/src/linkedin_mcp_server/application/search_people.py",
+    "sha": "96ebc20e5a7711845c7e773ad89f351e95acb4d7",
+    "characters": 1920
+  },
+  {
+    "repo": "eliasbiondo/linkedin-mcp-server",
+    "path": "src/linkedin_mcp_server/adapters/driven/profile_auth.py",
+    "ref": "042fd22c20c447b7da9c7a31eef77a50c8bd24bb",
+    "url": "https://github.com/eliasbiondo/linkedin-mcp-server/blob/042fd22c20c447b7da9c7a31eef77a50c8bd24bb/src/linkedin_mcp_server/adapters/driven/profile_auth.py",
+    "sha": "2976433297f79bc885cbe5e26388e321a1c758e4",
+    "characters": 15363
+  },
+  {
+    "repo": "eliasbiondo/linkedin-mcp-server",
+    "path": "src/linkedin_mcp_server/adapters/driving/mcp_tools/person.py",
+    "ref": "042fd22c20c447b7da9c7a31eef77a50c8bd24bb",
+    "url": "https://github.com/eliasbiondo/linkedin-mcp-server/blob/042fd22c20c447b7da9c7a31eef77a50c8bd24bb/src/linkedin_mcp_server/adapters/driving/mcp_tools/person.py",
+    "sha": "8b230a1fdf4fc79632b3d0ffe5205d186e9a6fad",
+    "characters": 2317
+  },
+  {
+    "repo": "Josue87/EmailFinder",
+    "path": "emailfinder/core.py",
+    "ref": "0676bc0343f7b66b59e051138499be9fd21d89e0",
+    "url": "https://github.com/Josue87/EmailFinder/blob/0676bc0343f7b66b59e051138499be9fd21d89e0/emailfinder/core.py",
+    "sha": "6d29beb9fccc7179f0b045315acd91c664e665f1",
+    "characters": 1907
+  },
+  {
+    "repo": "Josue87/EmailFinder",
+    "path": "emailfinder/extractor.py",
+    "ref": "0676bc0343f7b66b59e051138499be9fd21d89e0",
+    "url": "https://github.com/Josue87/EmailFinder/blob/0676bc0343f7b66b59e051138499be9fd21d89e0/emailfinder/extractor.py",
+    "sha": "6ddeaea177609e8dd1bf1aad60728a87559e0917",
+    "characters": 197
+  }
+]

@@ -1,0 +1,130 @@
+{
+  "version": 1,
+  "scope": "Packet preparation and manual tracking only; no employer automation",
+  "request": {
+    "type": "packet",
+    "v": 1,
+    "id": "UUID",
+    "op": "sync|start|pause|resume|cancel|retry|track|approve|file",
+    "epoch": "Snapshot store UUID; required for mutations and artifact requests",
+    "config": {
+      "maxCandidates": 15,
+      "maxPackets": 5
+    },
+    "runId": "For run controls",
+    "packetId": "For tracking/approval",
+    "assetId": "For file",
+    "status": "Tracking status",
+    "note": "Owner note",
+    "expectedRevision": "Tracking revision integer",
+    "revision": "Packet revision hash for approval",
+    "sentAt": "Required original ISO8601 start request timestamp",
+    "expiresAt": "Optional start expiry, at most15minutes aftersentAt"
+  },
+  "reply": {
+    "type": "packet-back",
+    "v": 1,
+    "id": "Request ID, or snapshot for unsolicited snapshot",
+    "ok": true,
+    "error": "Optional plain error",
+    "runId": "Accepted/coalesced run UUID when applicable",
+    "snapshot": "Object below",
+    "file": {
+      "assetId": "Opaque ID",
+      "name": "Human-readable filename.pdf",
+      "mime": "application/pdf",
+      "sha256": "Hex digest",
+      "bytes": 40000,
+      "data": "Base64 bytes",
+      "historical": "Optional bool",
+      "revision": "Optional applied document revision"
+    },
+    "coalesced": "Optional bool: start joined the existing active run",
+    "resumed": "Optional bool: start resumed a paused/owner-held run or cancelled a pending pause (2026-11-13)"
+  },
+  "snapshot": {
+    "epoch": "Store UUID",
+    "revision": 1,
+    "packets": [
+      {
+        "id": "Durable posting identity",
+        "number": 1,
+        "company": "Employer",
+        "role": "Role",
+        "track": "Robotics",
+        "url": "https://official.example/jobs/1",
+        "location": "Location",
+        "status": "needs_review|hold|reviewed_owner_checks_pending",
+        "notes": "String",
+        "revision": "Content revision hash",
+        "posting": {
+          "state": "open|closed|unknown",
+          "verifiedAt": "ISO8601"
+        },
+        "tracking": {
+          "status": "not_applied|in_progress|applied_by_owner|interview|rejected|offer|withdrawn",
+          "note": "String",
+          "revision": 0,
+          "appliedAt": "Optional ISO8601",
+          "appliedRevision": "Optional content revision",
+          "ownerApprovedRevision": "Optional content revision",
+          "statusChangedAt": "Optional ISO8601: last tracking status change (outcome-tab date)"
+        },
+        "assets": [
+          {
+            "id": "Opaque",
+            "kind": "resume|letter",
+            "name": "Name_Company_Resume.pdf",
+            "sha256": "Hex",
+            "bytes": 20000,
+            "mime": "application/pdf"
+          }
+        ],
+        "appliedAssets": "Optional exact applied-version historical PDF descriptors; distinct IDs, historical:true, revision. Read-only historical access never promotes current readiness.",
+        "listedAt": "Optional ISO8601: first seen by the store",
+        "finalizedAt": "Optional ISO8601: when the current reviewed revision was finalized (Jobs-tab date)"
+      }
+    ],
+    "runs": [
+      {
+        "id": "UUID",
+        "status": "queued|running|pausing|paused|needs_owner|completed|completed_with_warnings|completed_with_issues|failed|cancelled|interrupted",
+        "stage": "preflight|discovery|evaluation|tailoring|validation|review|export",
+        "line": "Actual current progress",
+        "startedAt": "Optional ISO8601",
+        "updatedAt": "ISO8601",
+        "config": {
+          "maxCandidates": 15,
+          "maxPackets": 5
+        },
+        "events": [
+          {
+            "seq": 1,
+            "at": "ISO8601",
+            "stage": "discovery",
+            "state": "running|completed|failed|needs_owner|cancelled|paused",
+            "worker": "Optional actual worker identity",
+            "line": "Sanitized actual event"
+          }
+        ]
+      }
+    ],
+    "health": {
+      "ready": true,
+      "state": "ready|working|blocked|offline",
+      "reason": "Optional",
+      "lastSeenAt": "ISO8601"
+    }
+  },
+  "rules": [
+    "Fresh correlated sync required before replay mutations",
+    "UUID dedup binds payload; start coalesces active run",
+    "Snapshots monotonic within epoch",
+    "Tracking expectedRevision conflicts never overwrite silently",
+    "Owner approval binds exact packet revision",
+    "File exact digest+size+PDF magic verified at receiver",
+    "Legacy prepare/send remain blocked",
+    "No arbitrary paths, shell commands or secrets in wire",
+    "Run statuses: queued, running, pausing, paused, needs_owner, recovering (active); interrupted, completed, completed_with_warnings, completed_with_issues, failed, cancelled (not active). Health adds mode and capabilities. Six exclusive tabs: Jobs, Applied, Rejection, Interview, Acceptance, Withdrawn."
+  ]
+}

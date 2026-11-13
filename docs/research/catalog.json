@@ -1,0 +1,1675 @@
+{
+  "reviewed_on": "2026-11-09",
+  "scope": "Bounded landscape; not every GitHub repository, not a complete security or runtime audit. Metadata is a point-in-time snapshot.",
+  "repositories": [
+    {
+      "requested": "speedyapply/JobSpy",
+      "full_name": "speedyapply/JobSpy",
+      "url": "https://github.com/speedyapply/JobSpy",
+      "description": "Jobs scraper library for LinkedIn, Indeed, Glassdoor, ZipRecruiter, Bayt, Naukri, BDJobs & HelloWork",
+      "stars": 4680,
+      "archived": false,
+      "license": "MIT",
+      "last_push": "2026-10-27T15:30:44Z",
+      "created": "2023-07-06T19:30:52Z",
+      "branch": "main",
+      "language": "Python",
+      "fork": false,
+      "open_issues": 37,
+      "category": "discovery",
+      "role": "Multiboard scraper adapter",
+      "assessment": "Shortlist for an isolated discovery worker; preserve raw source fields, errors and dedup. Not an application submitter.",
+      "review": "selected implementation paths",
+      "source_files": 5,
+      "commit": "68b88d6909a2342ad75fbb945c4204a3a7ed6665",
+      "sources": [
+        {
+          "path": "jobspy/__init__.py",
+          "url": "https://github.com/speedyapply/JobSpy/blob/68b88d6909a2342ad75fbb945c4204a3a7ed6665/jobspy/__init__.py",
+          "sha": "58703375151ae31190d8161b9543f122e39addb5"
+        },
+        {
+          "path": "jobspy/model.py",
+          "url": "https://github.com/speedyapply/JobSpy/blob/68b88d6909a2342ad75fbb945c4204a3a7ed6665/jobspy/model.py",
+          "sha": "38b3d032f2be8904cdfdf2d4f2b313809c8fe801"
+        },
+        {
+          "path": "jobspy/indeed/__init__.py",
+          "url": "https://github.com/speedyapply/JobSpy/blob/68b88d6909a2342ad75fbb945c4204a3a7ed6665/jobspy/indeed/__init__.py",
+          "sha": "c1783d399e156e239b0b7f3e7f3f82de3deefd04"
+        },
+        {
+          "path": "jobspy/linkedin/__init__.py",
+          "url": "https://github.com/speedyapply/JobSpy/blob/68b88d6909a2342ad75fbb945c4204a3a7ed6665/jobspy/linkedin/__init__.py",
+          "sha": "cfc5b599963329479fb53b25acfa72473d9b1fe1"
+        },
+        {
+          "path": "jobspy/records.py",
+          "url": "https://github.com/speedyapply/JobSpy/blob/68b88d6909a2342ad75fbb945c4204a3a7ed6665/jobspy/records.py",
+          "sha": "433dd7a173103311aecb705287fcbfc3a8dc6d2b"
+        }
+      ]
+    },
+    {
+      "requested": "PaulMcInnis/JobFunnel",
+      "full_name": "PaulMcInnis/JobFunnel",
+      "url": "https://github.com/PaulMcInnis/JobFunnel",
+      "description": "Scrape job websites into a single spreadsheet with no duplicates.",
+      "stars": 2198,
+      "archived": true,
+      "license": "MIT",
+      "last_push": "2025-12-10T03:01:02Z",
+      "created": "2017-08-25T00:51:25Z",
+      "branch": "master",
+      "language": "Python",
+      "fork": false,
+      "open_issues": 10,
+      "category": "discovery",
+      "role": "Earlier scraper/filter funnel",
+      "assessment": "Archived reference; useful for older funnel design, lower priority than current adapters.",
+      "review": "metadata and documentation",
+      "source_files": 0,
+      "commit": null,
+      "sources": []
+    },
+    {
+      "requested": "DaKheera47/job-ops",
+      "full_name": "DaKheera47/job-ops",
+      "url": "https://github.com/DaKheera47/job-ops",
+      "description": "job-ops: DevOps principles applied to job hunting. A self-hosted pipeline to track, analyze, and assist your application process",
+      "stars": 4129,
+      "archived": false,
+      "license": "NOASSERTION",
+      "last_push": "2026-10-30T11:09:58Z",
+      "created": "2025-12-11T23:57:21Z",
+      "branch": "main",
+      "language": "TypeScript",
+      "fork": false,
+      "open_issues": 70,
+      "category": "pipeline",
+      "role": "Discovery/scoring/drafting orchestration",
+      "assessment": "Strong architecture reference; LICENSE adds Commons Clause to AGPL. Do not treat as permissively licensed code.",
+      "review": "selected implementation paths",
+      "source_files": 6,
+      "commit": "7fac74fc709aa64ba7b590042757101e39c5ec60",
+      "sources": [
+        {
+          "path": "LICENSE",
+          "url": "https://github.com/DaKheera47/job-ops/blob/7fac74fc709aa64ba7b590042757101e39c5ec60/LICENSE",
+          "sha": "7894050b65e9906668d987c3eb77750a044d18f5"
+        },
+        {
+          "path": "orchestrator/src/server/pipeline/orchestrator.ts",
+          "url": "https://github.com/DaKheera47/job-ops/blob/7fac74fc709aa64ba7b590042757101e39c5ec60/orchestrator/src/server/pipeline/orchestrator.ts",
+          "sha": "b9ed508228f8978cc9d2a2bb8f0f24aee4affea7"
+        },
+        {
+          "path": "orchestrator/src/server/pipeline/steps/score-jobs.ts",
+          "url": "https://github.com/DaKheera47/job-ops/blob/7fac74fc709aa64ba7b590042757101e39c5ec60/orchestrator/src/server/pipeline/steps/score-jobs.ts",
+          "sha": "7a3b60c04ddd39c0bf876630950a5331b9c122e9"
+        },
+        {
+          "path": "orchestrator/src/server/services/scorer.ts",
+          "url": "https://github.com/DaKheera47/job-ops/blob/7fac74fc709aa64ba7b590042757101e39c5ec60/orchestrator/src/server/services/scorer.ts",
+          "sha": "895b0053826e519ab32e050fbc82fa04ebf14404"
+        },
+        {
+          "path": "orchestrator/src/server/services/ghostwriter.ts",
+          "url": "https://github.com/DaKheera47/job-ops/blob/7fac74fc709aa64ba7b590042757101e39c5ec60/orchestrator/src/server/services/ghostwriter.ts",
+          "sha": "fb0b277b9c7e7cca4d390cf39ef9cfbcbbc36cd2"
+        },
+        {
+          "path": "docs-site/docs/features/ghostwriter.md",
+          "url": "https://github.com/DaKheera47/job-ops/blob/7fac74fc709aa64ba7b590042757101e39c5ec60/docs-site/docs/features/ghostwriter.md",
+          "sha": "e31428ea840f694571d9f95593265b2ce4025f74"
+        }
+      ]
+    },
+    {
+      "requested": "feder-cr/Jobs_Applier_AI_Agent",
+      "full_name": "feder-cr/Jobs_Applier_AI_Agent",
+      "url": "https://github.com/feder-cr/Jobs_Applier_AI_Agent",
+      "description": "AI job application bot: automated job search and job hunting, auto-apply to resume-matching jobs while you sleep.",
+      "stars": 32428,
+      "archived": false,
+      "license": "MIT",
+      "last_push": "2026-11-09T19:55:09Z",
+      "created": "2024-08-04T12:15:06Z",
+      "branch": "main",
+      "language": "Python",
+      "fork": false,
+      "open_issues": 2,
+      "category": "application",
+      "role": "Current AIHawk browser application agent",
+      "assessment": "Study current staged preparation/submit/evidence code; older Selenium tutorials describe a different revision.",
+      "review": "selected implementation paths",
+      "source_files": 5,
+      "commit": "1488dcd824694123a194aa18d6b81a6c556d66c4",
+      "sources": [
+        {
+          "path": "src/aihawk/apply.py",
+          "url": "https://github.com/feder-cr/Jobs_Applier_AI_Agent/blob/1488dcd824694123a194aa18d6b81a6c556d66c4/src/aihawk/apply.py",
+          "sha": "8b04e58316fb131ac740f7ef51c0e9c7cac8382a"
+        },
+        {
+          "path": "src/aihawk/shortlist.py",
+          "url": "https://github.com/feder-cr/Jobs_Applier_AI_Agent/blob/1488dcd824694123a194aa18d6b81a6c556d66c4/src/aihawk/shortlist.py",
+          "sha": "3143fd27aed319f124fabd17fd1ee77254b56200"
+        },
+        {
+          "path": "src/aihawk/store.py",
+          "url": "https://github.com/feder-cr/Jobs_Applier_AI_Agent/blob/1488dcd824694123a194aa18d6b81a6c556d66c4/src/aihawk/store.py",
+          "sha": "839b6f99a1c9e94fae295fd91b8ff2d93dc98999"
+        },
+        {
+          "path": "src/aihawk/secret.py",
+          "url": "https://github.com/feder-cr/Jobs_Applier_AI_Agent/blob/1488dcd824694123a194aa18d6b81a6c556d66c4/src/aihawk/secret.py",
+          "sha": "b56baffc82353474d13680627ee12bbc8bf268ab"
+        },
+        {
+          "path": "src/aihawk/plugins.py",
+          "url": "https://github.com/feder-cr/Jobs_Applier_AI_Agent/blob/1488dcd824694123a194aa18d6b81a6c556d66c4/src/aihawk/plugins.py",
+          "sha": "0c80a05ee4e75c8f72e4c4a13e9ad4151854d254"
+        }
+      ]
+    },
+    {
+      "requested": "GodsScion/Auto_job_applier_linkedIn",
+      "full_name": "GodsScion/Auto_job_applier_linkedIn",
+      "url": "https://github.com/GodsScion/Auto_job_applier_linkedIn",
+      "description": "Make your job hunt easy by automating your application process with this Auto Applier",
+      "stars": 3023,
+      "archived": false,
+      "license": "MIT",
+      "last_push": "2026-11-08T10:25:12Z",
+      "created": "2023-06-17T18:59:25Z",
+      "branch": "main",
+      "language": "Python",
+      "fork": false,
+      "open_issues": 78,
+      "category": "application",
+      "role": "LinkedIn Easy Apply automation",
+      "assessment": "Useful field/dialog and dry-run reference; platform-specific automation is not a replacement for our employer-form approval boundary.",
+      "review": "selected implementation paths",
+      "source_files": 3,
+      "commit": "e0b2401a7a7b333eab0b518e80be5285c3ee85c5",
+      "sources": [
+        {
+          "path": "runAiBot.py",
+          "url": "https://github.com/GodsScion/Auto_job_applier_linkedIn/blob/e0b2401a7a7b333eab0b518e80be5285c3ee85c5/runAiBot.py",
+          "sha": "148e295eb72f59e615bc534ac824604db8960d5f"
+        },
+        {
+          "path": "modules/ai/prompts.py",
+          "url": "https://github.com/GodsScion/Auto_job_applier_linkedIn/blob/e0b2401a7a7b333eab0b518e80be5285c3ee85c5/modules/ai/prompts.py",
+          "sha": "fe80f47464970740288b5eb774d28dd0a12b6127"
+        },
+        {
+          "path": "config/settings.py",
+          "url": "https://github.com/GodsScion/Auto_job_applier_linkedIn/blob/e0b2401a7a7b333eab0b518e80be5285c3ee85c5/config/settings.py",
+          "sha": "85ff4b3622cca84f57bcef84c6668ce5b6b6f851"
+        }
+      ]
+    },
+    {
+      "requested": "Gsync/jobsync",
+      "full_name": "Gsync/jobsync",
+      "url": "https://github.com/Gsync/jobsync",
+      "description": "Job application tracker and AI-powered job search assistant. Helps job seekers manage their search journey with AI resume review, job matching, task logging, and application analytics, all while keeping your data private.",
+      "stars": 1517,
+      "archived": false,
+      "license": "MIT",
+      "last_push": "2026-11-09T20:12:59Z",
+      "created": "2024-05-21T22:30:01Z",
+      "branch": "main",
+      "language": "TypeScript",
+      "fork": false,
+      "open_issues": 37,
+      "category": "tracking",
+      "role": "Self-hosted application/job dashboard",
+      "assessment": "Documentation-level benchmark for tracking/discovery/MCP; hosted model selection changes the data boundary.",
+      "review": "metadata and documentation",
+      "source_files": 0,
+      "commit": null,
+      "sources": []
+    },
+    {
+      "requested": "romit-23/jobapply",
+      "full_name": "romit-23/jobapply",
+      "url": "https://github.com/romit-23/jobapply",
+      "description": "Search jobs, rank matches, and tailor resumes and cover letters with AI through a local CLI and web dashboard.",
+      "stars": 0,
+      "archived": false,
+      "license": "MIT",
+      "last_push": "2026-10-06T19:21:24Z",
+      "created": "2026-10-05T19:08:30Z",
+      "branch": "main",
+      "language": "Python",
+      "fork": false,
+      "open_issues": 0,
+      "category": "pipeline",
+      "role": "JobSpy-to-fit-to-tailored-documents workflow",
+      "assessment": "Strong reference for explicit graph stages, structured generation and durable artifacts. No proven universal fact guarantee.",
+      "review": "selected implementation paths",
+      "source_files": 5,
+      "commit": "de37ea55b566d076433d41d84f4f1f186b8c724c",
+      "sources": [
+        {
+          "path": "jobapply/graph.py",
+          "url": "https://github.com/romit-23/jobapply/blob/de37ea55b566d076433d41d84f4f1f186b8c724c/jobapply/graph.py",
+          "sha": "07837a8219fe44bdd92577ddc021ecc97261a745"
+        },
+        {
+          "path": "jobapply/agents/resume_tailor.py",
+          "url": "https://github.com/romit-23/jobapply/blob/de37ea55b566d076433d41d84f4f1f186b8c724c/jobapply/agents/resume_tailor.py",
+          "sha": "bcd1379feb54196930438e91e9637c0a9b20e19a"
+        },
+        {
+          "path": "jobapply/agents/cover_letter.py",
+          "url": "https://github.com/romit-23/jobapply/blob/de37ea55b566d076433d41d84f4f1f186b8c724c/jobapply/agents/cover_letter.py",
+          "sha": "4382d2b126c2a30a18cdca86e97121910bfd03f3"
+        },
+        {
+          "path": "jobapply/profile_validation.py",
+          "url": "https://github.com/romit-23/jobapply/blob/de37ea55b566d076433d41d84f4f1f186b8c724c/jobapply/profile_validation.py",
+          "sha": "af32e1325f7a1117e983996ba3fab9b3a111724e"
+        },
+        {
+          "path": "jobapply/ledger.py",
+          "url": "https://github.com/romit-23/jobapply/blob/de37ea55b566d076433d41d84f4f1f186b8c724c/jobapply/ledger.py",
+          "sha": "4e09b182e807f23eebba20a345eb4e7e6eedd2ae"
+        }
+      ]
+    },
+    {
+      "requested": "career-ops-hq/career-ops",
+      "full_name": "career-ops-hq/career-ops",
+      "url": "https://github.com/career-ops-hq/career-ops",
+      "description": "Open-source AI job search agent and job finder: scan job boards, score each job 1-5 against your CV before you apply, tailor an ATS-friendly resume and cover letter, get interview prep and an application tracker. It helps you fill in each application; you press Submit. Runs locally in Codex, OpenCode and other AI CLIs, or as a Claude Code plugin.",
+      "stars": 81459,
+      "archived": false,
+      "license": "MIT",
+      "last_push": "2026-11-09T20:35:24Z",
+      "created": "2026-04-04T18:21:18Z",
+      "branch": "main",
+      "language": "JavaScript",
+      "fork": false,
+      "open_issues": 444,
+      "category": "pipeline",
+      "role": "Agent-led job-search workspace",
+      "assessment": "Compare upstream concepts and provenance before reimplementing what our fork already has; external head is not our pinned base.",
+      "review": "metadata and documentation",
+      "source_files": 0,
+      "commit": null,
+      "sources": []
+    },
+    {
+      "requested": "reactive-resume/reactive-resume",
+      "full_name": "reactive-resume/reactive-resume",
+      "url": "https://github.com/reactive-resume/reactive-resume",
+      "description": "A one-of-a-kind resume builder that keeps your privacy in mind. Completely secure, customizable, portable, open-source and free forever. Try it out today!",
+      "stars": 45546,
+      "archived": false,
+      "license": "MIT",
+      "last_push": "2026-11-08T20:43:39Z",
+      "created": "2020-03-25T14:08:22Z",
+      "branch": "main",
+      "language": "TypeScript",
+      "fork": false,
+      "open_issues": 18,
+      "category": "resume",
+      "role": "Schema-driven resume/application platform",
+      "assessment": "Study typed sections and PDF parse checks; current monorepo is broader than older resume-builder tutorials. Keep our original native UI.",
+      "review": "selected implementation paths",
+      "source_files": 4,
+      "commit": "fed8ab5aa02248b6d2198757d4608cf6a700aedf",
+      "sources": [
+        {
+          "path": "packages/schema/src/resume/data.ts",
+          "url": "https://github.com/reactive-resume/reactive-resume/blob/fed8ab5aa02248b6d2198757d4608cf6a700aedf/packages/schema/src/resume/data.ts",
+          "sha": "97829d0a19ceda24725cc7bc49617f4dd86f181e"
+        },
+        {
+          "path": "packages/resume/src/ats-pdf/score.ts",
+          "url": "https://github.com/reactive-resume/reactive-resume/blob/fed8ab5aa02248b6d2198757d4608cf6a700aedf/packages/resume/src/ats-pdf/score.ts",
+          "sha": "fb31db8350d5a52d9ce5d5c4988a55b3cf98b011"
+        },
+        {
+          "path": "packages/ai/src/resume/extraction-template.ts",
+          "url": "https://github.com/reactive-resume/reactive-resume/blob/fed8ab5aa02248b6d2198757d4608cf6a700aedf/packages/ai/src/resume/extraction-template.ts",
+          "sha": "1a9caaaf837e898507b429530e45008b9f56b936"
+        },
+        {
+          "path": "packages/resume/src/cover-letter.ts",
+          "url": "https://github.com/reactive-resume/reactive-resume/blob/fed8ab5aa02248b6d2198757d4608cf6a700aedf/packages/resume/src/cover-letter.ts",
+          "sha": "195eb5fb4d687c2d3a69558504ddebb0124e819d"
+        }
+      ]
+    },
+    {
+      "requested": "xitanggg/open-resume",
+      "full_name": "xitanggg/open-resume",
+      "url": "https://github.com/xitanggg/open-resume",
+      "description": "OpenResume is a powerful open-source resume builder and resume parser. https://open-resume.com/",
+      "stars": 8971,
+      "archived": false,
+      "license": "AGPL-3.0",
+      "last_push": "2024-10-29T07:41:51Z",
+      "created": "2023-06-24T06:06:30Z",
+      "branch": "main",
+      "language": "TypeScript",
+      "fork": false,
+      "open_issues": 147,
+      "category": "resume",
+      "role": "Browser-local PDF parsing and builder",
+      "assessment": "Useful transparent coordinate/section/feature parsing baseline. Single-column English assumptions; older last push and AGPL label matter.",
+      "review": "selected implementation paths",
+      "source_files": 4,
+      "commit": "4f8255a2c763479837f69f1dccf2a3338730cd79",
+      "sources": [
+        {
+          "path": "src/app/lib/parse-resume-from-pdf/index.ts",
+          "url": "https://github.com/xitanggg/open-resume/blob/4f8255a2c763479837f69f1dccf2a3338730cd79/src/app/lib/parse-resume-from-pdf/index.ts",
+          "sha": "197c0940a53d0d6b33cc6c2299fb2ffa941c5bbc"
+        },
+        {
+          "path": "src/app/lib/parse-resume-from-pdf/group-text-items-into-lines.ts",
+          "url": "https://github.com/xitanggg/open-resume/blob/4f8255a2c763479837f69f1dccf2a3338730cd79/src/app/lib/parse-resume-from-pdf/group-text-items-into-lines.ts",
+          "sha": "36b76f3c24efdfde8fc6c8ce2d5b2b034be118af"
+        },
+        {
+          "path": "src/app/lib/parse-resume-from-pdf/extract-resume-from-sections/lib/feature-scoring-system.ts",
+          "url": "https://github.com/xitanggg/open-resume/blob/4f8255a2c763479837f69f1dccf2a3338730cd79/src/app/lib/parse-resume-from-pdf/extract-resume-from-sections/lib/feature-scoring-system.ts",
+          "sha": "ae28d21622e311ad382d8abd28d3ce37a9fa2787"
+        },
+        {
+          "path": "src/app/components/Resume/ResumePDF/index.tsx",
+          "url": "https://github.com/xitanggg/open-resume/blob/4f8255a2c763479837f69f1dccf2a3338730cd79/src/app/components/Resume/ResumePDF/index.tsx",
+          "sha": "b1ad01d757f942c6d019ef74226e3d66dea18787"
+        }
+      ]
+    },
+    {
+      "requested": "srbhr/Resume-Matcher",
+      "full_name": "srbhr/Resume-Matcher",
+      "url": "https://github.com/srbhr/Resume-Matcher",
+      "description": "The #1 AI Harness for Building Resumes, PDFs, Cover Letters & more, locally with 100+ LLMs support.",
+      "stars": 29211,
+      "archived": false,
+      "license": "Apache-2.0",
+      "last_push": "2026-11-07T18:09:52Z",
+      "created": "2020-04-08T03:26:49Z",
+      "branch": "main",
+      "language": "Python",
+      "fork": false,
+      "open_issues": 42,
+      "category": "matching",
+      "role": "ATS breakdown, tailoring and writing review",
+      "assessment": "Top source reference for separate match/parse/writing signals and verified diffs. Its scores are internal heuristics, not employer ATS predictions.",
+      "review": "selected implementation paths",
+      "source_files": 5,
+      "commit": "950b700b3cc84ba8543e954d4212d7c375b09a27",
+      "sources": [
+        {
+          "path": "apps/backend/app/services/ats.py",
+          "url": "https://github.com/srbhr/Resume-Matcher/blob/950b700b3cc84ba8543e954d4212d7c375b09a27/apps/backend/app/services/ats.py",
+          "sha": "340ed5fca2de4a258bb71ae2e1f946d1f56da693"
+        },
+        {
+          "path": "apps/backend/app/services/resume_preservation.py",
+          "url": "https://github.com/srbhr/Resume-Matcher/blob/950b700b3cc84ba8543e954d4212d7c375b09a27/apps/backend/app/services/resume_preservation.py",
+          "sha": "3b90979932291e227671454aec67eb47f5bddc5e"
+        },
+        {
+          "path": "apps/backend/app/services/writing_loop.py",
+          "url": "https://github.com/srbhr/Resume-Matcher/blob/950b700b3cc84ba8543e954d4212d7c375b09a27/apps/backend/app/services/writing_loop.py",
+          "sha": "2f1ef4b735e8bc187089392967fb27dde6a2dcf4"
+        },
+        {
+          "path": "apps/backend/app/services/writing_quality.py",
+          "url": "https://github.com/srbhr/Resume-Matcher/blob/950b700b3cc84ba8543e954d4212d7c375b09a27/apps/backend/app/services/writing_quality.py",
+          "sha": "7dd01d4d51b4dde51a8f9063600d54901ef493cb"
+        },
+        {
+          "path": "apps/backend/app/services/keyword_forcing.py",
+          "url": "https://github.com/srbhr/Resume-Matcher/blob/950b700b3cc84ba8543e954d4212d7c375b09a27/apps/backend/app/services/keyword_forcing.py",
+          "sha": "76c1b256e5f3fb193b081917b295bb32cd0fd6e7"
+        }
+      ]
+    },
+    {
+      "requested": "rendercv/rendercv",
+      "full_name": "rendercv/rendercv",
+      "url": "https://github.com/rendercv/rendercv",
+      "description": "Resume builder for academics and engineers",
+      "stars": 17928,
+      "archived": false,
+      "license": "MIT",
+      "last_push": "2026-10-31T03:16:04Z",
+      "created": "2023-06-11T13:58:25Z",
+      "branch": "main",
+      "language": "Python",
+      "fork": false,
+      "open_issues": 108,
+      "category": "rendering",
+      "role": "Typed CV model to Typst/PDF",
+      "assessment": "Strong renderer comparison; current source uses Typst. Prototype separately rather than silently replacing our LaTeX contract.",
+      "review": "selected implementation paths",
+      "source_files": 5,
+      "commit": "1d4b87bc427e4cf61c0ef49623c971b0e2224708",
+      "sources": [
+        {
+          "path": "src/rendercv/renderer/__init__.py",
+          "url": "https://github.com/rendercv/rendercv/blob/1d4b87bc427e4cf61c0ef49623c971b0e2224708/src/rendercv/renderer/__init__.py",
+          "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+        },
+        {
+          "path": "src/rendercv/renderer/pdf_png.py",
+          "url": "https://github.com/rendercv/rendercv/blob/1d4b87bc427e4cf61c0ef49623c971b0e2224708/src/rendercv/renderer/pdf_png.py",
+          "sha": "f736dcdeb00ae94ea2b9f61f69225d2168f955cf"
+        },
+        {
+          "path": "src/rendercv/renderer/typst.py",
+          "url": "https://github.com/rendercv/rendercv/blob/1d4b87bc427e4cf61c0ef49623c971b0e2224708/src/rendercv/renderer/typst.py",
+          "sha": "49d67768dab80fdd56242021be2a0db0df91fc0d"
+        },
+        {
+          "path": "src/rendercv/schema/models/cv/cv.py",
+          "url": "https://github.com/rendercv/rendercv/blob/1d4b87bc427e4cf61c0ef49623c971b0e2224708/src/rendercv/schema/models/cv/cv.py",
+          "sha": "a2594a55479d5c0fe234b043087ed5020a32e93f"
+        },
+        {
+          "path": "docs/ats_compatibility.md",
+          "url": "https://github.com/rendercv/rendercv/blob/1d4b87bc427e4cf61c0ef49623c971b0e2224708/docs/ats_compatibility.md",
+          "sha": "484e60deb5886d6b82cfbeda4b1b7c10e9799595"
+        }
+      ]
+    },
+    {
+      "requested": "jsonresume/resume-schema",
+      "full_name": "jsonresume/resume-schema",
+      "url": "https://github.com/jsonresume/resume-schema",
+      "description": "MOVED to jsonresume/jsonresume.org (packages/schema) \u2014 npm @jsonresume/schema unchanged",
+      "stars": 2387,
+      "archived": true,
+      "license": "MIT",
+      "last_push": "2026-06-12T11:52:05Z",
+      "created": "2014-06-20T13:17:53Z",
+      "branch": "master",
+      "language": "JavaScript",
+      "fork": false,
+      "open_issues": 6,
+      "category": "resume",
+      "role": "Portable resume JSON schema",
+      "assessment": "Useful interoperability vocabulary; repository archived at this snapshot. Schema validation does not validate facts.",
+      "review": "metadata and documentation",
+      "source_files": 0,
+      "commit": null,
+      "sources": []
+    },
+    {
+      "requested": "jsonresume/resume-cli",
+      "full_name": "jsonresume/resume-cli",
+      "url": "https://github.com/jsonresume/resume-cli",
+      "description": "MOVED to jsonresume/jsonresume.org (packages/cli) \u2014 npm 'resume-cli' unchanged, revived for Node 18+",
+      "stars": 4710,
+      "archived": true,
+      "license": "MIT",
+      "last_push": "2026-06-12T11:44:14Z",
+      "created": "2014-06-15T06:21:01Z",
+      "branch": "master",
+      "language": "JavaScript",
+      "fork": false,
+      "open_issues": 6,
+      "category": "rendering",
+      "role": "JSON Resume command/export tooling",
+      "assessment": "Archived companion tooling; evaluate a current supported path before introducing it as infrastructure.",
+      "review": "metadata and documentation",
+      "source_files": 0,
+      "commit": null,
+      "sources": []
+    },
+    {
+      "requested": "posquit0/Awesome-CV",
+      "full_name": "posquit0/Awesome-CV",
+      "url": "https://github.com/posquit0/Awesome-CV",
+      "description": ":page_facing_up: Awesome CV is LaTeX template for your outstanding job application",
+      "stars": 28905,
+      "archived": false,
+      "license": "LPPL-1.3c",
+      "last_push": "2026-10-30T15:15:18Z",
+      "created": "2015-01-18T08:42:23Z",
+      "branch": "master",
+      "language": "TeX",
+      "fork": false,
+      "open_issues": 94,
+      "category": "rendering",
+      "role": "LaTeX CV and letter templates",
+      "assessment": "Template/layout reference with LPPL label. Appearance and parsing quality require testing on the exact exported document.",
+      "review": "metadata and documentation",
+      "source_files": 0,
+      "commit": null,
+      "sources": []
+    },
+    {
+      "requested": "sb2nov/resume",
+      "full_name": "sb2nov/resume",
+      "url": "https://github.com/sb2nov/resume",
+      "description": "Software developer resume in Latex",
+      "stars": 7069,
+      "archived": false,
+      "license": "MIT",
+      "last_push": "2026-05-17T20:07:31Z",
+      "created": "2015-10-11T23:37:23Z",
+      "branch": "master",
+      "language": "TeX",
+      "fork": false,
+      "open_issues": 35,
+      "category": "rendering",
+      "role": "Minimal LaTeX resume template",
+      "assessment": "Small reference for conservative single-column output, not a tailoring or truth-checking engine.",
+      "review": "metadata and documentation",
+      "source_files": 0,
+      "commit": null,
+      "sources": []
+    },
+    {
+      "requested": "OmkarPathak/pyresparser",
+      "full_name": "OmkarPathak/pyresparser",
+      "url": "https://github.com/OmkarPathak/pyresparser",
+      "description": "A simple resume parser used for extracting information from resumes",
+      "stars": 958,
+      "archived": false,
+      "license": "GPL-3.0",
+      "last_push": "2023-09-13T06:54:26Z",
+      "created": "2019-07-01T14:43:02Z",
+      "branch": "master",
+      "language": "Python",
+      "fork": false,
+      "open_issues": 45,
+      "category": "parsing",
+      "role": "NLP-based resume entity extraction",
+      "assessment": "Older parser baseline; dependency/model assumptions and GPL label lower reuse priority. Extraction needs confirmation.",
+      "review": "metadata and documentation",
+      "source_files": 0,
+      "commit": null,
+      "sources": []
+    },
+    {
+      "requested": "docling-project/docling",
+      "full_name": "docling-project/docling",
+      "url": "https://github.com/docling-project/docling",
+      "description": "Get your documents ready for gen AI",
+      "stars": 70335,
+      "archived": false,
+      "license": "MIT",
+      "last_push": "2026-11-09T12:50:05Z",
+      "created": "2024-07-09T07:50:26Z",
+      "branch": "main",
+      "language": "Python",
+      "fork": false,
+      "open_issues": 967,
+      "category": "parsing",
+      "role": "Structured document/OCR conversion",
+      "assessment": "Useful future import comparison for varied layouts; heavier than current text-first path. Model/dependency/runtime audit still needed.",
+      "review": "metadata and documentation",
+      "source_files": 0,
+      "commit": null,
+      "sources": []
+    },
+    {
+      "requested": "AienTech/dossier",
+      "full_name": "AienTech/dossier",
+      "url": "https://github.com/AienTech/dossier",
+      "description": "A self-hosted job search and resume builder app that writes tailored resumes and cover letters from your profile.",
+      "stars": 4906,
+      "archived": false,
+      "license": "AGPL-3.0",
+      "last_push": "2026-11-08T13:29:38Z",
+      "created": "2026-10-03T21:26:15Z",
+      "branch": "main",
+      "language": "TypeScript",
+      "fork": false,
+      "open_issues": 13,
+      "category": "pipeline",
+      "role": "Profile-grounded documents and application tracking",
+      "assessment": "Strong pattern reference for per-unit fact flags, version/refinement and staged job search; AGPL label and source trust-domain mixing need review.",
+      "review": "selected implementation paths",
+      "source_files": 5,
+      "commit": "6773f4886415b0600ec1f40b5367a816a2a74593",
+      "sources": [
+        {
+          "path": "src/lib/ai/fact-guard.ts",
+          "url": "https://github.com/AienTech/dossier/blob/6773f4886415b0600ec1f40b5367a816a2a74593/src/lib/ai/fact-guard.ts",
+          "sha": "2ebd109da689f9342c04b6d67f90e5ffaabed5a6"
+        },
+        {
+          "path": "src/lib/ai/tasks/tailor-resume.ts",
+          "url": "https://github.com/AienTech/dossier/blob/6773f4886415b0600ec1f40b5367a816a2a74593/src/lib/ai/tasks/tailor-resume.ts",
+          "sha": "b29b9e827cf7e98ee8e377d473b9a1334fbf139c"
+        },
+        {
+          "path": "src/lib/ai/tasks/write-cover-letter.ts",
+          "url": "https://github.com/AienTech/dossier/blob/6773f4886415b0600ec1f40b5367a816a2a74593/src/lib/ai/tasks/write-cover-letter.ts",
+          "sha": "c57b1582dd9fa038f59ebc39f400dd015c3306ad"
+        },
+        {
+          "path": "src/lib/scoring/jev.ts",
+          "url": "https://github.com/AienTech/dossier/blob/6773f4886415b0600ec1f40b5367a816a2a74593/src/lib/scoring/jev.ts",
+          "sha": "5aa2e351c2a6566989d313a848fb23f27b5f0c56"
+        },
+        {
+          "path": "src/lib/scoring/scorers.ts",
+          "url": "https://github.com/AienTech/dossier/blob/6773f4886415b0600ec1f40b5367a816a2a74593/src/lib/scoring/scorers.ts",
+          "sha": "ece943ce5b54cbac37f35917e8648996787387fd"
+        }
+      ]
+    },
+    {
+      "requested": "Waaangjl/resume-tailor",
+      "full_name": "Waaangjl/resume-tailor",
+      "url": "https://github.com/Waaangjl/resume-tailor",
+      "description": "AI-powered LaTeX resume tailoring + cover letter generator. Rewrites bullets to match job descriptions without fabricating anything. Works with Claude Code (claude -p) or any LiteLLM model.",
+      "stars": 2,
+      "archived": false,
+      "license": null,
+      "last_push": "2026-05-01T17:44:20Z",
+      "created": "2026-04-25T21:26:32Z",
+      "branch": "main",
+      "language": "Python",
+      "fork": false,
+      "open_issues": 0,
+      "category": "cover-letter",
+      "role": "Local LaTeX tailoring with story-bank voice",
+      "assessment": "Useful experience/story selection and personal-style ideas. No license identified; prompt fact rules do not authorize blind code reuse.",
+      "review": "selected implementation paths",
+      "source_files": 5,
+      "commit": "975f7229e1cbc7c3ea8cee92e1e15a173f3ddf74",
+      "sources": [
+        {
+          "path": "tailor.py",
+          "url": "https://github.com/Waaangjl/resume-tailor/blob/975f7229e1cbc7c3ea8cee92e1e15a173f3ddf74/tailor.py",
+          "sha": "8aabd5f2d2c414d1b71680869ec93ffe000d0492"
+        },
+        {
+          "path": "prompts.py",
+          "url": "https://github.com/Waaangjl/resume-tailor/blob/975f7229e1cbc7c3ea8cee92e1e15a173f3ddf74/prompts.py",
+          "sha": "b036c7398fac277e9612fd9e4dc0306a0150954d"
+        },
+        {
+          "path": "build.py",
+          "url": "https://github.com/Waaangjl/resume-tailor/blob/975f7229e1cbc7c3ea8cee92e1e15a173f3ddf74/build.py",
+          "sha": "680b0eb0a5951aebe0467f473a725c6cefc43a10"
+        },
+        {
+          "path": "llm.py",
+          "url": "https://github.com/Waaangjl/resume-tailor/blob/975f7229e1cbc7c3ea8cee92e1e15a173f3ddf74/llm.py",
+          "sha": "7c168d4edf9a78d6b5222da147fff9594234a36b"
+        },
+        {
+          "path": "story_bank.example.yaml",
+          "url": "https://github.com/Waaangjl/resume-tailor/blob/975f7229e1cbc7c3ea8cee92e1e15a173f3ddf74/story_bank.example.yaml",
+          "sha": "c46fee3f1c1729e7c97dd61e45aa1e190b4b302f"
+        }
+      ]
+    },
+    {
+      "requested": "mcmespinaa/job-application-toolkit",
+      "full_name": "mcmespinaa/job-application-toolkit",
+      "url": "https://github.com/mcmespinaa/job-application-toolkit",
+      "description": "Turn a job post into a tailored, ATS-ready application (CV, cover letter, form answers), grounded in your own CV. Installable Claude Code plugin with an ICM-structured workspace.",
+      "stars": 1,
+      "archived": false,
+      "license": "MIT",
+      "last_push": "2026-09-12T16:59:39Z",
+      "created": "2026-06-14T21:55:49Z",
+      "branch": "main",
+      "language": "Shell",
+      "fork": false,
+      "open_issues": 1,
+      "category": "cover-letter",
+      "role": "CV-grounded application package and DOCX workflow",
+      "assessment": "Strong prompt/workspace reference: experience bank, voice, application/form answers, final slop review. Do not install the whole plugin during research.",
+      "review": "selected implementation paths",
+      "source_files": 4,
+      "commit": "6de21fa6273af75c62916dda8194a6f061069c8f",
+      "sources": [
+        {
+          "path": "plugins/job-application/skills/job-application/SKILL.md",
+          "url": "https://github.com/mcmespinaa/job-application-toolkit/blob/6de21fa6273af75c62916dda8194a6f061069c8f/plugins/job-application/skills/job-application/SKILL.md",
+          "sha": "ea514eaecb7b0bd251e6ad34a7c9b89fbdad9b69"
+        },
+        {
+          "path": "plugins/job-application/skills/slop-proof/SKILL.md",
+          "url": "https://github.com/mcmespinaa/job-application-toolkit/blob/6de21fa6273af75c62916dda8194a6f061069c8f/plugins/job-application/skills/slop-proof/SKILL.md",
+          "sha": "192811d2eecdc58177f7063f1ce18a63895eabad"
+        },
+        {
+          "path": "plugins/job-application/templates/00_master/experience-bank.md",
+          "url": "https://github.com/mcmespinaa/job-application-toolkit/blob/6de21fa6273af75c62916dda8194a6f061069c8f/plugins/job-application/templates/00_master/experience-bank.md",
+          "sha": "3bdefebafad4b09dcfae12c8e317a35fc2332ade"
+        },
+        {
+          "path": "plugins/job-application/templates/00_master/voice.md",
+          "url": "https://github.com/mcmespinaa/job-application-toolkit/blob/6de21fa6273af75c62916dda8194a6f061069c8f/plugins/job-application/templates/00_master/voice.md",
+          "sha": "cb34c5a3e09539cee7d989fd94a257ba5f3221df"
+        }
+      ]
+    },
+    {
+      "requested": "Joulessss/cv-coverletter-opt-claude",
+      "full_name": "Joulessss/cv-coverletter-opt-claude",
+      "url": "https://github.com/Joulessss/cv-coverletter-opt-claude",
+      "description": "A Claude Skill that turns a generic r\u00e9sum\u00e9/CV into a targeted, interview-ready application package for one of three tracks \u2014 a job, an academic opportunity (Master's / PhD / cotutelle / scholarship), or a freelance/consulting gig \u2014 and writes the matching cover letter. Final deliverables are ATS-safe Word (.docx) files.",
+      "stars": 0,
+      "archived": false,
+      "license": "MIT",
+      "last_push": "2026-05-30T22:18:17Z",
+      "created": "2026-05-30T21:11:05Z",
+      "branch": "main",
+      "language": null,
+      "fork": false,
+      "open_issues": 0,
+      "category": "cover-letter",
+      "role": "Track-aware CV and cover-letter skill",
+      "assessment": "Documentation-level prompt comparison across job/academic/freelance tracks; adapt relevant concepts only.",
+      "review": "metadata and documentation",
+      "source_files": 0,
+      "commit": null,
+      "sources": []
+    },
+    {
+      "requested": "qqqstuv/Cover-Letter-Generator",
+      "full_name": "qqqstuv/Cover-Letter-Generator",
+      "url": "https://github.com/qqqstuv/Cover-Letter-Generator",
+      "description": "Generate Cover Letter based on your information! Automate date, names and reuse paragraphs",
+      "stars": 35,
+      "archived": false,
+      "license": "MIT",
+      "last_push": "2022-02-26T18:15:19Z",
+      "created": "2018-03-09T09:17:02Z",
+      "branch": "master",
+      "language": "Python",
+      "fork": false,
+      "open_issues": 0,
+      "category": "cover-letter",
+      "role": "Older template-driven letter generator",
+      "assessment": "Historical baseline for deterministic personalization; old activity, not a current quality benchmark.",
+      "review": "metadata and documentation",
+      "source_files": 0,
+      "commit": null,
+      "sources": []
+    },
+    {
+      "requested": "daveshap/CoverLetterGenerator",
+      "full_name": "daveshap/CoverLetterGenerator",
+      "url": "https://github.com/daveshap/CoverLetterGenerator",
+      "description": "Finetune GPT-3 to ask a few questions and generate a perfect cover letter",
+      "stars": 37,
+      "archived": false,
+      "license": "MIT",
+      "last_push": "2022-09-15T14:56:51Z",
+      "created": "2022-09-15T13:35:09Z",
+      "branch": "main",
+      "language": null,
+      "fork": false,
+      "open_issues": 0,
+      "category": "cover-letter",
+      "role": "Small early LLM letter example",
+      "assessment": "Historical minimal example; not a production architecture or reliable provider/API baseline.",
+      "review": "metadata and documentation",
+      "source_files": 0,
+      "commit": null,
+      "sources": []
+    },
+    {
+      "requested": "profitelai/hireforge",
+      "full_name": "profitelai/hireforge",
+      "url": "https://github.com/profitelai/hireforge",
+      "description": "AI resume builder, cover letter generator & interview prep \u2014 ATS scoring, job tracker, CV import. Self-hosted, open-source. Works with OpenAI, Gemini, Anthropic, Ollama.",
+      "stars": 0,
+      "archived": false,
+      "license": "MIT",
+      "last_push": "2026-05-25T17:38:58Z",
+      "created": "2026-05-25T12:57:42Z",
+      "branch": "main",
+      "language": "Svelte",
+      "fork": false,
+      "open_issues": 0,
+      "category": "pipeline",
+      "role": "Self-hosted profile, documents and tracker",
+      "assessment": "Documentation-level product benchmark; never infer tenant isolation/fact safety from feature claims alone.",
+      "review": "metadata and documentation",
+      "source_files": 0,
+      "commit": null,
+      "sources": []
+    },
+    {
+      "requested": "firecrawl/fire-enrich",
+      "full_name": "firecrawl/fire-enrich",
+      "url": "https://github.com/firecrawl/fire-enrich",
+      "description": "\ud83d\udd25 AI-powered data enrichment tool that transforms emails into rich datasets with company profiles, funding data, tech stacks, and more using Firecrawl and multi-agent AI",
+      "stars": 1303,
+      "archived": false,
+      "license": "MIT",
+      "last_push": "2026-10-26T14:19:23Z",
+      "created": "2025-06-06T14:32:34Z",
+      "branch": "main",
+      "language": "TypeScript",
+      "fork": false,
+      "open_issues": 47,
+      "category": "contacts",
+      "role": "Email-seeded research/enrichment",
+      "assessment": "Study staged source-linked enrichment and progress. Starts with an email seed; not proof of finding a relevant recruiter from a job URL.",
+      "review": "selected implementation paths",
+      "source_files": 4,
+      "commit": "4ce8ba2fcf8a65578208e2caa729b47bca0ab5ac",
+      "sources": [
+        {
+          "path": "app/api/enrich/route.ts",
+          "url": "https://github.com/firecrawl/fire-enrich/blob/4ce8ba2fcf8a65578208e2caa729b47bca0ab5ac/app/api/enrich/route.ts",
+          "sha": "8dab28643cb343c14afe7916b29530f658bd803c"
+        },
+        {
+          "path": "lib/agent-architecture/orchestrator.ts",
+          "url": "https://github.com/firecrawl/fire-enrich/blob/4ce8ba2fcf8a65578208e2caa729b47bca0ab5ac/lib/agent-architecture/orchestrator.ts",
+          "sha": "90f908ce9d1cf08e9d9f763427b37c398cd3117d"
+        },
+        {
+          "path": "lib/strategies/agent-enrichment-strategy.ts",
+          "url": "https://github.com/firecrawl/fire-enrich/blob/4ce8ba2fcf8a65578208e2caa729b47bca0ab5ac/lib/strategies/agent-enrichment-strategy.ts",
+          "sha": "3b95894e1d521645f9b7532eacb636313d296dd9"
+        },
+        {
+          "path": "lib/config/enrichment.ts",
+          "url": "https://github.com/firecrawl/fire-enrich/blob/4ce8ba2fcf8a65578208e2caa729b47bca0ab5ac/lib/config/enrichment.ts",
+          "sha": "da79711f29e8e25ebf7a128e30c0243d69315e73"
+        }
+      ]
+    },
+    {
+      "requested": "Josue87/EmailFinder",
+      "full_name": "Josue87/EmailFinder",
+      "url": "https://github.com/Josue87/EmailFinder",
+      "description": "Search emails from a domain through search engines",
+      "stars": 429,
+      "archived": true,
+      "license": "GPL-3.0",
+      "last_push": "2023-03-09T21:08:54Z",
+      "created": "2021-05-13T17:34:54Z",
+      "branch": "main",
+      "language": "Python",
+      "fork": false,
+      "open_issues": 5,
+      "category": "contacts",
+      "role": "Search-engine domain email extraction",
+      "assessment": "Archived OSINT reference. Email occurrence does not prove identity, current employment, relevance or deliverability.",
+      "review": "selected implementation paths",
+      "source_files": 2,
+      "commit": "0676bc0343f7b66b59e051138499be9fd21d89e0",
+      "sources": [
+        {
+          "path": "emailfinder/core.py",
+          "url": "https://github.com/Josue87/EmailFinder/blob/0676bc0343f7b66b59e051138499be9fd21d89e0/emailfinder/core.py",
+          "sha": "6d29beb9fccc7179f0b045315acd91c664e665f1"
+        },
+        {
+          "path": "emailfinder/extractor.py",
+          "url": "https://github.com/Josue87/EmailFinder/blob/0676bc0343f7b66b59e051138499be9fd21d89e0/emailfinder/extractor.py",
+          "sha": "6ddeaea177609e8dd1bf1aad60728a87559e0917"
+        }
+      ]
+    },
+    {
+      "requested": "laramies/theHarvester",
+      "full_name": "laramies/theHarvester",
+      "url": "https://github.com/laramies/theHarvester",
+      "description": "E-mails, subdomains and names Harvester - OSINT ",
+      "stars": 18277,
+      "archived": false,
+      "license": "GPL-2.0",
+      "last_push": "2026-11-08T19:53:57Z",
+      "created": "2011-01-01T20:40:15Z",
+      "branch": "master",
+      "language": "Python",
+      "fork": false,
+      "open_issues": 8,
+      "category": "contacts",
+      "role": "Broad domain/OSINT discovery",
+      "assessment": "Broader security reconnaissance tool, not recruiter ranking. Only a conceptual comparison for public source collection.",
+      "review": "metadata and documentation",
+      "source_files": 0,
+      "commit": null,
+      "sources": []
+    },
+    {
+      "requested": "twentyhq/twenty",
+      "full_name": "twentyhq/twenty",
+      "url": "https://github.com/twentyhq/twenty",
+      "description": "The open alternative to Salesforce, designed for AI.",
+      "stars": 60700,
+      "archived": false,
+      "license": "NOASSERTION",
+      "last_push": "2026-11-09T20:29:33Z",
+      "created": "2022-12-01T13:04:40Z",
+      "branch": "main",
+      "language": "TypeScript",
+      "fork": false,
+      "open_issues": 99,
+      "category": "contacts",
+      "role": "CRM/contact storage and workflows",
+      "assessment": "Useful data-model benchmark, not an email-discovery engine. GitHub license label is unclassified; inspect per-component terms.",
+      "review": "metadata and documentation",
+      "source_files": 0,
+      "commit": null,
+      "sources": []
+    },
+    {
+      "requested": "vale-cli/vale",
+      "full_name": "vale-cli/vale",
+      "url": "https://github.com/vale-cli/vale",
+      "description": ":pencil: A markup-aware linter for prose built with speed and extensibility in mind.",
+      "stars": 6359,
+      "archived": false,
+      "license": "MIT",
+      "last_push": "2026-11-09T05:27:19Z",
+      "created": "2017-02-05T20:34:36Z",
+      "branch": "v3",
+      "language": "Go",
+      "fork": false,
+      "open_issues": 19,
+      "category": "writing",
+      "role": "Configurable deterministic prose linter",
+      "assessment": "Shortlist as a rule engine for our own small style policy; test rule scope, output offsets and domain vocabulary.",
+      "review": "metadata and documentation",
+      "source_files": 0,
+      "commit": null,
+      "sources": []
+    },
+    {
+      "requested": "tbhb/vale-ai-tells",
+      "full_name": "tbhb/vale-ai-tells",
+      "url": "https://github.com/tbhb/vale-ai-tells",
+      "description": "In today's rapidly evolving landscape, vale-ai-tells is a comprehensive, cutting-edge Vale style package that empowers writers to seamlessly delve into the rich tapestry of AI tells. It's not just a rule set; it's a game-changer that supercharges your prose, unlocks new possibilities, and really lands. Ship cleaner prose. Full stop. \ud83d\ude80",
+      "stars": 125,
+      "archived": false,
+      "license": "MIT",
+      "last_push": "2026-11-03T20:17:35Z",
+      "created": "2025-12-02T20:36:50Z",
+      "branch": "main",
+      "language": "Shell",
+      "fork": false,
+      "open_issues": 14,
+      "category": "writing",
+      "role": "Vale AI-tell rule collection",
+      "assessment": "Inspect selected rules, default severities and experimental separation. Do not enable every rule or treat hits as authorship evidence.",
+      "review": "selected implementation paths",
+      "source_files": 4,
+      "commit": "51f646e366ba7c9dcb078ebeae345b7ff353eb3b",
+      "sources": [
+        {
+          "path": "styles/ai-tells/ContrastiveFormulas.yml",
+          "url": "https://github.com/tbhb/vale-ai-tells/blob/51f646e366ba7c9dcb078ebeae345b7ff353eb3b/styles/ai-tells/ContrastiveFormulas.yml",
+          "sha": "5b7131ac6b3069ca86744e11d0996be204d61930"
+        },
+        {
+          "path": "styles/ai-tells/EmptyPadding.yml",
+          "url": "https://github.com/tbhb/vale-ai-tells/blob/51f646e366ba7c9dcb078ebeae345b7ff353eb3b/styles/ai-tells/EmptyPadding.yml",
+          "sha": "d825b4573e21fe6a9b68ced35e6750b53c4d47f9"
+        },
+        {
+          "path": "styles/ai-tells/EmDashUsage.yml",
+          "url": "https://github.com/tbhb/vale-ai-tells/blob/51f646e366ba7c9dcb078ebeae345b7ff353eb3b/styles/ai-tells/EmDashUsage.yml",
+          "sha": "cbe9bac459c4aa220e6966ed2867e34ce2f46f17"
+        },
+        {
+          "path": "EXPERIMENTAL.md",
+          "url": "https://github.com/tbhb/vale-ai-tells/blob/51f646e366ba7c9dcb078ebeae345b7ff353eb3b/EXPERIMENTAL.md",
+          "sha": "ce0212c07e97e06472be68261ab110f31b1cf7ef"
+        }
+      ]
+    },
+    {
+      "requested": "btford/write-good",
+      "full_name": "btford/write-good",
+      "url": "https://github.com/btford/write-good",
+      "description": "Naive linter for English prose",
+      "stars": 5111,
+      "archived": false,
+      "license": "MIT",
+      "last_push": "2025-03-10T04:04:12Z",
+      "created": "2014-04-25T00:15:20Z",
+      "branch": "master",
+      "language": "JavaScript",
+      "fork": false,
+      "open_issues": 25,
+      "category": "writing",
+      "role": "Local phrase/passive/wordiness diagnostics",
+      "assessment": "Lightweight baseline producing located suggestions. Contextual false positives and dependency/license checks remain.",
+      "review": "selected implementation paths",
+      "source_files": 2,
+      "commit": "6940b034c6f5a7e101c01a24d651a778fc3fe435",
+      "sources": [
+        {
+          "path": "write-good.js",
+          "url": "https://github.com/btford/write-good/blob/6940b034c6f5a7e101c01a24d651a778fc3fe435/write-good.js",
+          "sha": "911e796a6a3de1690769560c719afde121cd0626"
+        },
+        {
+          "path": "package.json",
+          "url": "https://github.com/btford/write-good/blob/6940b034c6f5a7e101c01a24d651a778fc3fe435/package.json",
+          "sha": "33237dc07f25787195c54b406a06a7719d9e42bb"
+        }
+      ]
+    },
+    {
+      "requested": "get-alex/alex",
+      "full_name": "get-alex/alex",
+      "url": "https://github.com/get-alex/alex",
+      "description": "Catch insensitive, inconsiderate writing",
+      "stars": 5106,
+      "archived": false,
+      "license": "MIT",
+      "last_push": "2024-11-27T17:45:46Z",
+      "created": "2015-08-15T19:53:54Z",
+      "branch": "main",
+      "language": "JavaScript",
+      "fork": false,
+      "open_issues": 28,
+      "category": "writing",
+      "role": "Inclusive-language review",
+      "assessment": "Complementary review pass, not AI-authorship detection or fact verification.",
+      "review": "metadata and documentation",
+      "source_files": 0,
+      "commit": null,
+      "sources": []
+    },
+    {
+      "requested": "textlint/textlint",
+      "full_name": "textlint/textlint",
+      "url": "https://github.com/textlint/textlint",
+      "description": "textlint is the pluggable linter for natural language text.",
+      "stars": 3207,
+      "archived": false,
+      "license": "MIT",
+      "last_push": "2026-11-09T20:10:56Z",
+      "created": "2014-12-25T10:34:46Z",
+      "branch": "master",
+      "language": "TypeScript",
+      "fork": false,
+      "open_issues": 69,
+      "category": "writing",
+      "role": "Plugin/AST-based text lint framework",
+      "assessment": "Useful alternative to Vale when staying in Node; configure language-appropriate rules instead of stacking all presets.",
+      "review": "metadata and documentation",
+      "source_files": 0,
+      "commit": null,
+      "sources": []
+    },
+    {
+      "requested": "textlint-ja/textlint-rule-preset-ai-writing",
+      "full_name": "textlint-ja/textlint-rule-preset-ai-writing",
+      "url": "https://github.com/textlint-ja/textlint-rule-preset-ai-writing",
+      "description": "textlint\u30d7\u30ea\u30bb\u30c3\u30c8\uff1aAI\u3063\u307d\u3044\u8a18\u8ff0\u30d1\u30bf\u30fc\u30f3\u3092\u691c\u51fa\u3057\u3001\u3088\u308a\u81ea\u7136\u306a\u65e5\u672c\u8a9e\u8868\u73fe\u3092\u4fc3\u3059\u30eb\u30fc\u30eb\u96c6",
+      "stars": 1161,
+      "archived": false,
+      "license": "MIT",
+      "last_push": "2026-06-16T14:45:47Z",
+      "created": "2025-06-16T00:27:02Z",
+      "branch": "main",
+      "language": "TypeScript",
+      "fork": false,
+      "open_issues": 2,
+      "category": "writing",
+      "role": "AI-style rules for Japanese technical writing",
+      "assessment": "Useful AST/context pattern reference; not an English cover-letter policy to copy unchanged.",
+      "review": "selected implementation paths",
+      "source_files": 3,
+      "commit": "45bb6485062b96a8578c5fa6ae37a41de01d9b80",
+      "sources": [
+        {
+          "path": "src/index.ts",
+          "url": "https://github.com/textlint-ja/textlint-rule-preset-ai-writing/blob/45bb6485062b96a8578c5fa6ae37a41de01d9b80/src/index.ts",
+          "sha": "9fb85ed7bd4a5f6f6b7eddfc92528923ec6a4105"
+        },
+        {
+          "path": "src/rules/no-ai-hype-expressions.ts",
+          "url": "https://github.com/textlint-ja/textlint-rule-preset-ai-writing/blob/45bb6485062b96a8578c5fa6ae37a41de01d9b80/src/rules/no-ai-hype-expressions.ts",
+          "sha": "d709b0242ae43e0d18c4cca77e52a4e841f7c076"
+        },
+        {
+          "path": "src/rules/no-ai-colon-continuation.ts",
+          "url": "https://github.com/textlint-ja/textlint-rule-preset-ai-writing/blob/45bb6485062b96a8578c5fa6ae37a41de01d9b80/src/rules/no-ai-colon-continuation.ts",
+          "sha": "bec91964774c479441e7f59eed2db4abfe656f52"
+        }
+      ]
+    },
+    {
+      "requested": "Automattic/harper",
+      "full_name": "Automattic/harper",
+      "url": "https://github.com/Automattic/harper",
+      "description": "Offline, privacy-first grammar checker. Fast, open-source, Rust-powered",
+      "stars": 17517,
+      "archived": false,
+      "license": "Apache-2.0",
+      "last_push": "2026-11-09T20:02:25Z",
+      "created": "2023-10-22T02:58:35Z",
+      "branch": "master",
+      "language": "Rust",
+      "fork": false,
+      "open_issues": 1064,
+      "category": "writing",
+      "role": "Local-first English grammar engine",
+      "assessment": "Potential grammar baseline; native/WASM integration and rules need a dedicated corpus test.",
+      "review": "metadata and documentation",
+      "source_files": 0,
+      "commit": null,
+      "sources": []
+    },
+    {
+      "requested": "languagetool-org/languagetool",
+      "full_name": "languagetool-org/languagetool",
+      "url": "https://github.com/languagetool-org/languagetool",
+      "description": "Style and Grammar Checker for 25+ Languages",
+      "stars": 15241,
+      "archived": false,
+      "license": "LGPL-2.1",
+      "last_push": "2026-11-09T19:54:07Z",
+      "created": "2013-08-08T16:37:22Z",
+      "branch": "master",
+      "language": "Java",
+      "fork": false,
+      "open_issues": 2163,
+      "category": "writing",
+      "role": "Grammar/style and multilingual service",
+      "assessment": "Broader grammar comparison; self-hosted and public-service data paths differ. More operational weight than simple linting.",
+      "review": "metadata and documentation",
+      "source_files": 0,
+      "commit": null,
+      "sources": []
+    },
+    {
+      "requested": "amperser/proselint",
+      "full_name": "amperser/proselint",
+      "url": "https://github.com/amperser/proselint",
+      "description": "[Mirror] A linter for prose.",
+      "stars": 4599,
+      "archived": false,
+      "license": "BSD-3-Clause",
+      "last_push": "2026-09-04T12:53:07Z",
+      "created": "2015-01-14T01:24:07Z",
+      "branch": "main",
+      "language": "JavaScript",
+      "fork": false,
+      "open_issues": 236,
+      "category": "writing",
+      "role": "Editorial phrase and usage checks",
+      "assessment": "Good complementary editorial reference, not a deterministic judge of truth or writing origin.",
+      "review": "metadata and documentation",
+      "source_files": 0,
+      "commit": null,
+      "sources": []
+    },
+    {
+      "requested": "blader/humanizer",
+      "full_name": "blader/humanizer",
+      "url": "https://github.com/blader/humanizer",
+      "description": "Agent skill that removes signs of AI-generated writing from text",
+      "stars": 67048,
+      "archived": false,
+      "license": "MIT",
+      "last_push": "2026-10-28T07:17:33Z",
+      "created": "2026-01-18T05:30:15Z",
+      "branch": "main",
+      "language": "Python",
+      "fork": false,
+      "open_issues": 17,
+      "category": "writing",
+      "role": "Prompt-based contextual prose revision",
+      "assessment": "Useful draft/critique/rewrite and source-preservation instructions. Quality depends on model/context; no guaranteed authorship outcome.",
+      "review": "selected implementation paths",
+      "source_files": 2,
+      "commit": "0ef9fe5bc3572734fd3ae6c448fe00a30cd5dcf0",
+      "sources": [
+        {
+          "path": "SKILL.md",
+          "url": "https://github.com/blader/humanizer/blob/0ef9fe5bc3572734fd3ae6c448fe00a30cd5dcf0/SKILL.md",
+          "sha": "19fc634208e8cc6ae55d4ff287152583216fd244"
+        },
+        {
+          "path": "scripts/validate-package.py",
+          "url": "https://github.com/blader/humanizer/blob/0ef9fe5bc3572734fd3ae6c448fe00a30cd5dcf0/scripts/validate-package.py",
+          "sha": "9b20d72cecd28bb4589ca05039e8586f902e74b6"
+        }
+      ]
+    },
+    {
+      "requested": "Anbeeld/WRITING.md",
+      "full_name": "Anbeeld/WRITING.md",
+      "url": "https://github.com/Anbeeld/WRITING.md",
+      "description": "\"Humanizer\" rules that make AI text sharper, genre-aware, with concrete anchors and self-auditing workflow",
+      "stars": 390,
+      "archived": false,
+      "license": "MIT",
+      "last_push": "2026-08-02T15:59:12Z",
+      "created": "2026-04-24T12:00:00Z",
+      "branch": "main",
+      "language": null,
+      "fork": false,
+      "open_issues": 1,
+      "category": "writing",
+      "role": "Genre/reader-aware writing policy",
+      "assessment": "Strong compact-policy reference; keeps factual scope and voice. Not an executable quality gate.",
+      "review": "selected implementation paths",
+      "source_files": 2,
+      "commit": "0c127ca4a4e51debec5adf4816f2bf464d83438b",
+      "sources": [
+        {
+          "path": "WRITING.md",
+          "url": "https://github.com/Anbeeld/WRITING.md/blob/0c127ca4a4e51debec5adf4816f2bf464d83438b/WRITING.md",
+          "sha": "1723bd420e16a91a1d905d8ff98b5a6a8c4df639"
+        },
+        {
+          "path": "WRITING-mini.md",
+          "url": "https://github.com/Anbeeld/WRITING.md/blob/0c127ca4a4e51debec5adf4816f2bf464d83438b/WRITING-mini.md",
+          "sha": "70d0368f7d99eeed3f7b18ce805e60014541bdea"
+        }
+      ]
+    },
+    {
+      "requested": "Aboudjem/humanizer-skill",
+      "full_name": "Aboudjem/humanizer-skill",
+      "url": "https://github.com/Aboudjem/humanizer-skill",
+      "description": "Free, open-source AI writing humanizer and detector. 55 patterns, 5 voices, a 0-100 AI-tell score, and nothing leaves your machine.",
+      "stars": 304,
+      "archived": false,
+      "license": "MIT",
+      "last_push": "2026-09-06T18:45:22Z",
+      "created": "2026-03-06T01:48:03Z",
+      "branch": "main",
+      "language": "JavaScript",
+      "fork": false,
+      "open_issues": 0,
+      "category": "writing",
+      "role": "Prompt plus local metrics/fact-token CLI",
+      "assessment": "Useful observability pattern. Synthetic probe confirms one-way token preservation misses additions, ownership changes and negation.",
+      "review": "selected implementation paths",
+      "source_files": 4,
+      "commit": "a58df065367550b6ce40ff3f648335018d8e0589",
+      "sources": [
+        {
+          "path": "cli/lib/facts.js",
+          "url": "https://github.com/Aboudjem/humanizer-skill/blob/a58df065367550b6ce40ff3f648335018d8e0589/cli/lib/facts.js",
+          "sha": "1079d5505d2997355b65fe0676248f9b64115583"
+        },
+        {
+          "path": "cli/lib/metrics.js",
+          "url": "https://github.com/Aboudjem/humanizer-skill/blob/a58df065367550b6ce40ff3f648335018d8e0589/cli/lib/metrics.js",
+          "sha": "031cbc83b6e70aed183e04a00b43d90cf2be473f"
+        },
+        {
+          "path": "cli/lib/scan.js",
+          "url": "https://github.com/Aboudjem/humanizer-skill/blob/a58df065367550b6ce40ff3f648335018d8e0589/cli/lib/scan.js",
+          "sha": "f970b4e409c14e5cef3779171679c32f328dd626"
+        },
+        {
+          "path": "skills/humanizer/SKILL.md",
+          "url": "https://github.com/Aboudjem/humanizer-skill/blob/a58df065367550b6ce40ff3f648335018d8e0589/skills/humanizer/SKILL.md",
+          "sha": "574e4cd95e0d35fca569d5eed207e8a087ab7995"
+        }
+      ]
+    },
+    {
+      "requested": "milock/humanizer",
+      "full_name": "milock/humanizer",
+      "url": "https://github.com/milock/humanizer",
+      "description": "Drop-in writing skill for Claude Code and any LLM agent that scrubs AI tells out of drafts before they ship. Six-step pipeline, 16 structural patterns, 3-tier vocab system, channel-aware strictness, optional voice profiles, guided setup mode.",
+      "stars": 10,
+      "archived": false,
+      "license": "MIT",
+      "last_push": "2026-09-15T17:20:47Z",
+      "created": "2026-04-30T01:16:15Z",
+      "branch": "main",
+      "language": "Python",
+      "fork": false,
+      "open_issues": 0,
+      "category": "writing",
+      "role": "Voice-calibrated editorial workflow",
+      "assessment": "Documentation-level comparison for evidence-based voice profiles and structural revision; not a universal score.",
+      "review": "metadata and documentation",
+      "source_files": 0,
+      "commit": null,
+      "sources": []
+    },
+    {
+      "requested": "microsoft/playwright",
+      "full_name": "microsoft/playwright",
+      "url": "https://github.com/microsoft/playwright",
+      "description": "Playwright is a framework for Web Testing and Automation. It allows testing Chromium, Firefox and WebKit with a single API. ",
+      "stars": 99683,
+      "archived": false,
+      "license": "Apache-2.0",
+      "last_push": "2026-11-09T19:48:04Z",
+      "created": "2019-11-15T18:32:42Z",
+      "branch": "main",
+      "language": "TypeScript",
+      "fork": false,
+      "open_issues": 48,
+      "category": "browser",
+      "role": "Deterministic browser automation primitive",
+      "assessment": "Already foundational in our engine. Evaluate narrow action interception before replacing the browser stack.",
+      "review": "metadata and documentation",
+      "source_files": 0,
+      "commit": null,
+      "sources": []
+    },
+    {
+      "requested": "browser-use/browser-use",
+      "full_name": "browser-use/browser-use",
+      "url": "https://github.com/browser-use/browser-use",
+      "description": "Open-source Python library for AI browser agents, plus Browser Use Cloud: stealth browsers and a hosted agent API.",
+      "stars": 120442,
+      "archived": false,
+      "license": "MIT",
+      "last_push": "2026-11-09T20:29:02Z",
+      "created": "2024-10-31T16:00:56Z",
+      "branch": "main",
+      "language": "Python",
+      "fork": false,
+      "open_issues": 629,
+      "category": "browser",
+      "role": "General LLM browser agent",
+      "assessment": "Alternative execution framework; requires separate task/safety/cost tests. General browser competence is not job-domain correctness.",
+      "review": "metadata and documentation",
+      "source_files": 0,
+      "commit": null,
+      "sources": []
+    },
+    {
+      "requested": "Skyvern-AI/skyvern",
+      "full_name": "Skyvern-AI/skyvern",
+      "url": "https://github.com/Skyvern-AI/skyvern",
+      "description": "Automate browser based workflows with AI",
+      "stars": 23373,
+      "archived": false,
+      "license": "AGPL-3.0",
+      "last_push": "2026-11-09T20:31:43Z",
+      "created": "2024-02-28T15:45:19Z",
+      "branch": "main",
+      "language": "Python",
+      "fork": false,
+      "open_issues": 290,
+      "category": "browser",
+      "role": "Vision/agent workflow automation",
+      "assessment": "Broader workflow reference; deployment weight and AGPL label matter. No current source-level adoption recommendation.",
+      "review": "metadata and documentation",
+      "source_files": 0,
+      "commit": null,
+      "sources": []
+    },
+    {
+      "requested": "browserbase/stagehand",
+      "full_name": "browserbase/stagehand",
+      "url": "https://github.com/browserbase/stagehand",
+      "description": "The SDK to extract data and interact with any site on the web. Get started with Claude Code, Codex, Eve, Mastra, and more.",
+      "stars": 25993,
+      "archived": false,
+      "license": "MIT",
+      "last_push": "2026-11-09T20:30:19Z",
+      "created": "2024-03-24T19:19:44Z",
+      "branch": "main",
+      "language": "TypeScript",
+      "fork": false,
+      "open_issues": 432,
+      "category": "browser",
+      "role": "AI-assisted browser actions/extraction",
+      "assessment": "Potential narrow fallback comparison over deterministic browser tooling; not an automatic replacement for reviewed submission.",
+      "review": "metadata and documentation",
+      "source_files": 0,
+      "commit": null,
+      "sources": []
+    },
+    {
+      "requested": "borgius/jobspy-mcp-server",
+      "full_name": "borgius/jobspy-mcp-server",
+      "url": "https://github.com/borgius/jobspy-mcp-server",
+      "description": "MCP server to search for jobs across multiple job listing platforms",
+      "stars": 128,
+      "archived": false,
+      "license": null,
+      "last_push": "2026-03-13T14:56:08Z",
+      "created": "2025-04-14T17:51:54Z",
+      "branch": "main",
+      "language": "JavaScript",
+      "fork": false,
+      "open_issues": 2,
+      "category": "discovery",
+      "role": "MCP wrapper around JobSpy",
+      "assessment": "Useful interface example; wrapper does not improve underlying source truth. No license identified in API metadata.",
+      "review": "metadata and documentation",
+      "source_files": 0,
+      "commit": null,
+      "sources": []
+    },
+    {
+      "requested": "eliasbiondo/linkedin-mcp-server",
+      "full_name": "eliasbiondo/linkedin-mcp-server",
+      "url": "https://github.com/eliasbiondo/linkedin-mcp-server",
+      "description": "\ud83d\udd17 A Model Context Protocol (MCP) server for LinkedIn \u2014 search people, companies, and jobs, scrape profiles, and get structured data via any MCP-compatible AI client.",
+      "stars": 216,
+      "archived": false,
+      "license": "MIT",
+      "last_push": "2026-10-24T23:24:18Z",
+      "created": "2026-03-07T20:04:16Z",
+      "branch": "main",
+      "language": "Python",
+      "fork": false,
+      "open_issues": 2,
+      "category": "contacts",
+      "role": "Authenticated LinkedIn people/job browser adapter",
+      "assessment": "Study separated ports/parsers and structured failures. Requires authenticated session and live-layout maintenance; not exercised on any account.",
+      "review": "selected implementation paths",
+      "source_files": 3,
+      "commit": "042fd22c20c447b7da9c7a31eef77a50c8bd24bb",
+      "sources": [
+        {
+          "path": "src/linkedin_mcp_server/application/search_people.py",
+          "url": "https://github.com/eliasbiondo/linkedin-mcp-server/blob/042fd22c20c447b7da9c7a31eef77a50c8bd24bb/src/linkedin_mcp_server/application/search_people.py",
+          "sha": "96ebc20e5a7711845c7e773ad89f351e95acb4d7"
+        },
+        {
+          "path": "src/linkedin_mcp_server/adapters/driven/profile_auth.py",
+          "url": "https://github.com/eliasbiondo/linkedin-mcp-server/blob/042fd22c20c447b7da9c7a31eef77a50c8bd24bb/src/linkedin_mcp_server/adapters/driven/profile_auth.py",
+          "sha": "2976433297f79bc885cbe5e26388e321a1c758e4"
+        },
+        {
+          "path": "src/linkedin_mcp_server/adapters/driving/mcp_tools/person.py",
+          "url": "https://github.com/eliasbiondo/linkedin-mcp-server/blob/042fd22c20c447b7da9c7a31eef77a50c8bd24bb/src/linkedin_mcp_server/adapters/driving/mcp_tools/person.py",
+          "sha": "8b230a1fdf4fc79632b3d0ffe5205d186e9a6fad"
+        }
+      ]
+    },
+    {
+      "requested": "SimplifyJobs/New-Grad-Positions",
+      "full_name": "SimplifyJobs/New-Grad-Positions",
+      "url": "https://github.com/SimplifyJobs/New-Grad-Positions",
+      "description": "A collection of full time roles in SWE, Quant, and PM for new grads.",
+      "stars": 18343,
+      "archived": false,
+      "license": null,
+      "last_push": "2026-11-09T20:31:43Z",
+      "created": "2021-06-08T18:44:46Z",
+      "branch": "dev",
+      "language": null,
+      "fork": false,
+      "open_issues": 41,
+      "category": "discovery",
+      "role": "Curated new-grad role list",
+      "assessment": "Narrow-role discovery reference only. Check role fit, live links and reuse terms; no license identified by API.",
+      "review": "metadata and documentation",
+      "source_files": 0,
+      "commit": null,
+      "sources": []
+    },
+    {
+      "requested": "hardikpandya/stop-slop",
+      "full_name": "hardikpandya/stop-slop",
+      "url": "https://github.com/hardikpandya/stop-slop",
+      "description": "A skill file for removing AI tells from prose",
+      "stars": 18773,
+      "archived": false,
+      "license": "MIT",
+      "last_push": "2026-03-17T18:50:39Z",
+      "created": "2026-01-11T12:00:59Z",
+      "branch": "main",
+      "language": null,
+      "fork": false,
+      "open_issues": 59,
+      "category": "writing",
+      "role": "Compact anti-template writing instructions",
+      "assessment": "Useful origin/reference for filler and structure review. Broad stylistic absolutes should become configurable suggestions.",
+      "review": "selected implementation paths",
+      "source_files": 1,
+      "commit": "8da1f030185bdfe8471220585162991eaeb970e9",
+      "sources": [
+        {
+          "path": "SKILL.md",
+          "url": "https://github.com/hardikpandya/stop-slop/blob/8da1f030185bdfe8471220585162991eaeb970e9/SKILL.md",
+          "sha": "83f2032fde406e97492ec48ee05ebe46f6403109"
+        }
+      ]
+    },
+    {
+      "requested": "dripips/plain-prose",
+      "full_name": "dripips/plain-prose",
+      "url": "https://github.com/dripips/plain-prose",
+      "description": "Agent skill that removes AI writing patterns from English, Russian and German prose. Merges stop-slop and avoid-ai-writing, adds a zero-dependency checker.",
+      "stars": 16,
+      "archived": false,
+      "license": "MIT",
+      "last_push": "2026-09-08T07:54:30Z",
+      "created": "2026-09-03T10:23:13Z",
+      "branch": "main",
+      "language": "JavaScript",
+      "fork": false,
+      "open_issues": 1,
+      "category": "writing",
+      "role": "Context-aware multilingual rules and checker",
+      "assessment": "Useful exception handling/zero-dependency checker reference; small project, not independently validated detector accuracy.",
+      "review": "selected implementation paths",
+      "source_files": 2,
+      "commit": "046e2bf65a5da3b299fe3cd51f306276af30e66d",
+      "sources": [
+        {
+          "path": "check.js",
+          "url": "https://github.com/dripips/plain-prose/blob/046e2bf65a5da3b299fe3cd51f306276af30e66d/check.js",
+          "sha": "8b0d24cc5a8c65e4c2ff34c4cc0e9aeb2c0d5e8e"
+        },
+        {
+          "path": "SKILL.md",
+          "url": "https://github.com/dripips/plain-prose/blob/046e2bf65a5da3b299fe3cd51f306276af30e66d/SKILL.md",
+          "sha": "2e32b309db3d4d6fe98af44cc96344fa147a4ae4"
+        }
+      ]
+    },
+    {
+      "requested": "yashvardhancs/opportunity-hunter",
+      "full_name": "yashvardhancs/opportunity-hunter",
+      "url": "https://github.com/yashvardhancs/opportunity-hunter",
+      "description": "unconventional way to find leads",
+      "stars": 0,
+      "archived": false,
+      "license": null,
+      "last_push": "2026-09-13T23:56:18Z",
+      "created": "2026-09-13T22:56:30Z",
+      "branch": "main",
+      "language": "JavaScript",
+      "fork": false,
+      "open_issues": 0,
+      "category": "contacts",
+      "role": "Company leads and contact-export importer",
+      "assessment": "Interesting reviewed-import idea; inspected importer reads XLSX and dedups primarily companies. No license identified; prototype maturity.",
+      "review": "selected implementation paths",
+      "source_files": 2,
+      "commit": "ea70faa8963b6bf6e35aa9f6b4bca103bb4b434e",
+      "sources": [
+        {
+          "path": "scripts/import_leads.py",
+          "url": "https://github.com/yashvardhancs/opportunity-hunter/blob/ea70faa8963b6bf6e35aa9f6b4bca103bb4b434e/scripts/import_leads.py",
+          "sha": "2c726e22e9019b14f29e6a4f6a19fb827e709bcb"
+        },
+        {
+          "path": "server/agent.mjs",
+          "url": "https://github.com/yashvardhancs/opportunity-hunter/blob/ea70faa8963b6bf6e35aa9f6b4bca103bb4b434e/server/agent.mjs",
+          "sha": "82c9db53c985b17e04c1d9ab658fa6a4e2273ab3"
+        }
+      ]
+    },
+    {
+      "requested": "menicosia/con.cli",
+      "full_name": "menicosia/con.cli",
+      "url": "https://github.com/menicosia/con.cli",
+      "description": "Look up people in Microsoft Graph, enrich career history via People Data Labs, and resolve GitHub identities.",
+      "stars": 1,
+      "archived": false,
+      "license": "Apache-2.0",
+      "last_push": "2026-09-04T01:21:09Z",
+      "created": "2026-09-04T01:05:17Z",
+      "branch": "main",
+      "language": "Python",
+      "fork": false,
+      "open_issues": 0,
+      "category": "contacts",
+      "role": "Directory/GitHub identity plus PDL enrichment",
+      "assessment": "Useful identity qualification, cache, bounded candidate and soft-fail patterns; ambiguous noninteractive match defaults need attention.",
+      "review": "selected implementation paths",
+      "source_files": 2,
+      "commit": "1e91d1b02092bad4efa75b3a62766fc334e8e84b",
+      "sources": [
+        {
+          "path": "src/con/enrich.py",
+          "url": "https://github.com/menicosia/con.cli/blob/1e91d1b02092bad4efa75b3a62766fc334e8e84b/src/con/enrich.py",
+          "sha": "df7eeaaf0f0854399fc0d937e42f4bb6be35b6c2"
+        },
+        {
+          "path": "src/con/pdl/client.py",
+          "url": "https://github.com/menicosia/con.cli/blob/1e91d1b02092bad4efa75b3a62766fc334e8e84b/src/con/pdl/client.py",
+          "sha": "3b9d9e60cb8a2657be2c84f26a6f2dc9317b0139"
+        }
+      ]
+    },
+    {
+      "requested": "conorbronsdon/avoid-ai-writing",
+      "full_name": "conorbronsdon/avoid-ai-writing",
+      "url": "https://github.com/conorbronsdon/avoid-ai-writing",
+      "description": "Skill that audits and rewrites content to remove AI writing patterns. Use it with your favorite agents including Claude Code, OpenClaw, Codex, and Hermes.",
+      "stars": 5526,
+      "archived": false,
+      "license": "MIT",
+      "last_push": "2026-11-09T20:03:12Z",
+      "created": "2026-03-06T07:47:40Z",
+      "branch": "main",
+      "language": "JavaScript",
+      "fork": false,
+      "open_issues": 17,
+      "category": "writing",
+      "role": "Context-aware audit/rewrite with deterministic gate",
+      "assessment": "Strong policy/gate separation reference. Gate counts findings rather than composite score; still not semantic fact verification.",
+      "review": "selected implementation paths",
+      "source_files": 2,
+      "commit": "30971f1c50c6412a0c414e8c7b15032a32b21939",
+      "sources": [
+        {
+          "path": "SKILL.md",
+          "url": "https://github.com/conorbronsdon/avoid-ai-writing/blob/30971f1c50c6412a0c414e8c7b15032a32b21939/SKILL.md",
+          "sha": "edd7dab00aad83333430741806a7862bdfe839a4"
+        },
+        {
+          "path": "bin/avoid-ai-writing-gate.js",
+          "url": "https://github.com/conorbronsdon/avoid-ai-writing/blob/30971f1c50c6412a0c414e8c7b15032a32b21939/bin/avoid-ai-writing-gate.js",
+          "sha": "2e87fdea9a7aa0d5dc83f3e9c17e2363ae7325dc"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "repository": "Aboudjem/humanizer-skill",
+  "commit": "a58df065367550b6ce40ff3f648335018d8e0589",
+  "scope": "diffFacts only, four synthetic examples; not an overall model benchmark",
+  "cases": [
+    {
+      "name": "dropped metric",
+      "before": "I saved 20 hours using SQL.",
+      "after": "I improved reporting using SQL.",
+      "result": {
+        "lost": [
+          {
+            "kind": "numbers",
+            "value": "20"
+          }
+        ],
+        "ok": false,
+        "counts": {
+          "before": 2,
+          "after": 1
+        }
+      }
+    },
+    {
+      "name": "added invented metric",
+      "before": "I saved 20 hours using SQL.",
+      "after": "I saved 20 hours using SQL and increased revenue by 90%.",
+      "result": {
+        "lost": [],
+        "ok": true,
+        "counts": {
+          "before": 2,
+          "after": 3
+        }
+      }
+    },
+    {
+      "name": "changed ownership",
+      "before": "I supported a team that saved 20 hours using SQL.",
+      "after": "I led a team that saved 20 hours using SQL.",
+      "result": {
+        "lost": [],
+        "ok": true,
+        "counts": {
+          "before": 2,
+          "after": 2
+        }
+      }
+    },
+    {
+      "name": "changed negation",
+      "before": "I did not lead the SQL migration.",
+      "after": "I did lead the SQL migration.",
+      "result": {
+        "lost": [],
+        "ok": true,
+        "counts": {
+          "before": 1,
+          "after": 1
+        }
+      }
+    }
+  ]
+}

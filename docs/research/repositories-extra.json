@@ -1,0 +1,62 @@
+[
+  {
+    "requested": "hardikpandya/stop-slop",
+    "full_name": "hardikpandya/stop-slop",
+    "url": "https://github.com/hardikpandya/stop-slop",
+    "description": "A skill file for removing AI tells from prose",
+    "stars": 18773,
+    "archived": false,
+    "license": "MIT",
+    "last_push": "2026-03-17T18:50:39Z",
+    "created": "2026-01-11T12:00:59Z",
+    "branch": "main",
+    "language": null,
+    "fork": false,
+    "open_issues": 59
+  },
+  {
+    "requested": "dripips/plain-prose",
+    "full_name": "dripips/plain-prose",
+    "url": "https://github.com/dripips/plain-prose",
+    "description": "Agent skill that removes AI writing patterns from English, Russian and German prose. Merges stop-slop and avoid-ai-writing, adds a zero-dependency checker.",
+    "stars": 16,
+    "archived": false,
+    "license": "MIT",
+    "last_push": "2026-09-08T07:54:30Z",
+    "created": "2026-09-03T10:23:13Z",
+    "branch": "main",
+    "language": "JavaScript",
+    "fork": false,
+    "open_issues": 1
+  },
+  {
+    "requested": "yashvardhancs/opportunity-hunter",
+    "full_name": "yashvardhancs/opportunity-hunter",
+    "url": "https://github.com/yashvardhancs/opportunity-hunter",
+    "description": "unconventional way to find leads",
+    "stars": 0,
+    "archived": false,
+    "license": null,
+    "last_push": "2026-09-13T23:56:18Z",
+    "created": "2026-09-13T22:56:30Z",
+    "branch": "main",
+    "language": "JavaScript",
+    "fork": false,
+    "open_issues": 0
+  },
+  {
+    "requested": "menicosia/con.cli",
+    "full_name": "menicosia/con.cli",
+    "url": "https://github.com/menicosia/con.cli",
+    "description": "Look up people in Microsoft Graph, enrich career history via People Data Labs, and resolve GitHub identities.",
+    "stars": 1,
+    "archived": false,
+    "license": "Apache-2.0",
+    "last_push": "2026-09-04T01:21:09Z",
+    "created": "2026-09-04T01:05:17Z",
+    "branch": "main",
+    "language": "Python",
+    "fork": false,
+    "open_issues": 0
+  }
+]

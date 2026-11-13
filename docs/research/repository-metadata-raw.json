@@ -1,0 +1,1815 @@
+[
+  {
+    "requested": "speedyapply/JobSpy",
+    "response": {
+      "id": "663203219",
+      "name": "JobSpy",
+      "owner": {
+        "login": "speedyapply",
+        "id": 153841985,
+        "type": "Organization",
+        "avatar_url": "https://avatars.githubusercontent.com/u/153841985?v=4",
+        "url": "https://api.github.com/users/speedyapply"
+      },
+      "repository_full_name": "speedyapply/JobSpy",
+      "permissions": {
+        "admin": false,
+        "maintain": false,
+        "pull": true,
+        "push": false,
+        "triage": false
+      },
+      "allow_auto_merge": null,
+      "allow_merge_commit": null,
+      "allow_rebase_merge": null,
+      "allow_squash_merge": null,
+      "allow_update_branch": null,
+      "clone_url": "https://github.com/speedyapply/JobSpy.git",
+      "size": 1266,
+      "default_branch": "main",
+      "git_commits_url": "https://api.github.com/repos/speedyapply/JobSpy/git/commits{/sha}",
+      "git_refs_url": "https://api.github.com/repos/speedyapply/JobSpy/git/refs{/sha}",
+      "git_url": "git://github.com/speedyapply/JobSpy.git",
+      "master_branch": null,
+      "visibility": "public",
+      "archived": false,
+      "is_code_search_indexed": null
+    }
+  },
+  {
+    "requested": "PaulMcInnis/JobFunnel",
+    "response": {
+      "id": "101350165",
+      "name": "JobFunnel",
+      "owner": {
+        "login": "PaulMcInnis",
+        "id": 3189865,
+        "type": "User",
+        "avatar_url": "https://avatars.githubusercontent.com/u/3189865?v=4",
+        "url": "https://api.github.com/users/PaulMcInnis"
+      },
+      "repository_full_name": "PaulMcInnis/JobFunnel",
+      "permissions": {
+        "admin": false,
+        "maintain": false,
+        "pull": true,
+        "push": false,
+        "triage": false
+      },
+      "allow_auto_merge": null,
+      "allow_merge_commit": null,
+      "allow_rebase_merge": null,
+      "allow_squash_merge": null,
+      "allow_update_branch": null,
+      "clone_url": "https://github.com/PaulMcInnis/JobFunnel.git",
+      "size": 2729,
+      "default_branch": "master",
+      "git_commits_url": "https://api.github.com/repos/PaulMcInnis/JobFunnel/git/commits{/sha}",
+      "git_refs_url": "https://api.github.com/repos/PaulMcInnis/JobFunnel/git/refs{/sha}",
+      "git_url": "git://github.com/PaulMcInnis/JobFunnel.git",
+      "master_branch": null,
+      "visibility": "public",
+      "archived": true,
+      "is_code_search_indexed": null
+    }
+  },
+  {
+    "requested": "DaKheera47/job-ops",
+    "response": {
+      "id": "1114821770",
+      "name": "job-ops",
+      "owner": {
+        "login": "DaKheera47",
+        "id": 53654735,
+        "type": "User",
+        "avatar_url": "https://avatars.githubusercontent.com/u/53654735?v=4",
+        "url": "https://api.github.com/users/DaKheera47"
+      },
+      "repository_full_name": "DaKheera47/job-ops",
+      "permissions": {
+        "admin": false,
+        "maintain": false,
+        "pull": true,
+        "push": false,
+        "triage": false
+      },
+      "allow_auto_merge": null,
+      "allow_merge_commit": null,
+      "allow_rebase_merge": null,
+      "allow_squash_merge": null,
+      "allow_update_branch": null,
+      "clone_url": "https://github.com/DaKheera47/job-ops.git",
+      "size": 9480,
+      "default_branch": "main",
+      "git_commits_url": "https://api.github.com/repos/DaKheera47/job-ops/git/commits{/sha}",
+      "git_refs_url": "https://api.github.com/repos/DaKheera47/job-ops/git/refs{/sha}",
+      "git_url": "git://github.com/DaKheera47/job-ops.git",
+      "master_branch": null,
+      "visibility": "public",
+      "archived": false,
+      "is_code_search_indexed": null
+    }
+  },
+  {
+    "requested": "feder-cr/Jobs_Applier_AI_Agent",
+    "response": {
+      "id": "837911756",
+      "name": "Jobs_Applier_AI_Agent",
+      "owner": {
+        "login": "feder-cr",
+        "id": 85809106,
+        "type": "User",
+        "avatar_url": "https://avatars.githubusercontent.com/u/85809106?v=4",
+        "url": "https://api.github.com/users/feder-cr"
+      },
+      "repository_full_name": "feder-cr/Jobs_Applier_AI_Agent",
+      "permissions": {
+        "admin": false,
+        "maintain": false,
+        "pull": true,
+        "push": false,
+        "triage": false
+      },
+      "allow_auto_merge": null,
+      "allow_merge_commit": null,
+      "allow_rebase_merge": null,
+      "allow_squash_merge": null,
+      "allow_update_branch": null,
+      "clone_url": "https://github.com/feder-cr/Jobs_Applier_AI_Agent.git",
+      "size": 139866,
+      "default_branch": "main",
+      "git_commits_url": "https://api.github.com/repos/feder-cr/Jobs_Applier_AI_Agent/git/commits{/sha}",
+      "git_refs_url": "https://api.github.com/repos/feder-cr/Jobs_Applier_AI_Agent/git/refs{/sha}",
+      "git_url": "git://github.com/feder-cr/Jobs_Applier_AI_Agent.git",
+      "master_branch": null,
+      "visibility": "public",
+      "archived": false,
+      "is_code_search_indexed": null
+    }
+  },
+  {
+    "requested": "GodsScion/Auto_job_applier_linkedIn",
+    "response": {
+      "id": "655060914",
+      "name": "Auto_job_applier_linkedIn",
+      "owner": {
+        "login": "GodsScion",
+        "id": 100998531,
+        "type": "User",
+        "avatar_url": "https://avatars.githubusercontent.com/u/100998531?v=4",
+        "url": "https://api.github.com/users/GodsScion"
+      },
+      "repository_full_name": "GodsScion/Auto_job_applier_linkedIn",
+      "permissions": {
+        "admin": false,
+        "maintain": false,
+        "pull": true,
+        "push": false,
+        "triage": false
+      },
+      "allow_auto_merge": null,
+      "allow_merge_commit": null,
+      "allow_rebase_merge": null,
+      "allow_squash_merge": null,
+      "allow_update_branch": null,
+      "clone_url": "https://github.com/GodsScion/Auto_job_applier_linkedIn.git",
+      "size": 6660,
+      "default_branch": "main",
+      "git_commits_url": "https://api.github.com/repos/GodsScion/Auto_job_applier_linkedIn/git/commits{/sha}",
+      "git_refs_url": "https://api.github.com/repos/GodsScion/Auto_job_applier_linkedIn/git/refs{/sha}",
+      "git_url": "git://github.com/GodsScion/Auto_job_applier_linkedIn.git",
+      "master_branch": null,
+      "visibility": "public",
+      "archived": false,
+      "is_code_search_indexed": null
+    }
+  },
+  {
+    "requested": "Gsync/jobsync",
+    "response": {
+      "id": "804067963",
+      "name": "jobsync",
+      "owner": {
+        "login": "Gsync",
+        "id": 22758471,
+        "type": "User",
+        "avatar_url": "https://avatars.githubusercontent.com/u/22758471?v=4",
+        "url": "https://api.github.com/users/Gsync"
+      },
+      "repository_full_name": "Gsync/jobsync",
+      "permissions": {
+        "admin": false,
+        "maintain": false,
+        "pull": true,
+        "push": false,
+        "triage": false
+      },
+      "allow_auto_merge": null,
+      "allow_merge_commit": null,
+      "allow_rebase_merge": null,
+      "allow_squash_merge": null,
+      "allow_update_branch": null,
+      "clone_url": "https://github.com/Gsync/jobsync.git",
+      "size": 19731,
+      "default_branch": "main",
+      "git_commits_url": "https://api.github.com/repos/Gsync/jobsync/git/commits{/sha}",
+      "git_refs_url": "https://api.github.com/repos/Gsync/jobsync/git/refs{/sha}",
+      "git_url": "git://github.com/Gsync/jobsync.git",
+      "master_branch": null,
+      "visibility": "public",
+      "archived": false,
+      "is_code_search_indexed": null
+    }
+  },
+  {
+    "requested": "romit-23/jobapply",
+    "response": {
+      "id": "1406266633",
+      "name": "jobapply",
+      "owner": {
+        "login": "romit-23",
+        "id": 81730553,
+        "type": "User",
+        "avatar_url": "https://avatars.githubusercontent.com/u/81730553?v=4",
+        "url": "https://api.github.com/users/romit-23"
+      },
+      "repository_full_name": "romit-23/jobapply",
+      "permissions": {
+        "admin": false,
+        "maintain": false,
+        "pull": true,
+        "push": false,
+        "triage": false
+      },
+      "allow_auto_merge": null,
+      "allow_merge_commit": null,
+      "allow_rebase_merge": null,
+      "allow_squash_merge": null,
+      "allow_update_branch": null,
+      "clone_url": "https://github.com/romit-23/jobapply.git",
+      "size": 17651,
+      "default_branch": "main",
+      "git_commits_url": "https://api.github.com/repos/romit-23/jobapply/git/commits{/sha}",
+      "git_refs_url": "https://api.github.com/repos/romit-23/jobapply/git/refs{/sha}",
+      "git_url": "git://github.com/romit-23/jobapply.git",
+      "master_branch": null,
+      "visibility": "public",
+      "archived": false,
+      "is_code_search_indexed": null
+    }
+  },
+  {
+    "requested": "career-ops-hq/career-ops",
+    "response": {
+      "id": "1201476594",
+      "name": "career-ops",
+      "owner": {
+        "login": "career-ops-hq",
+        "id": 323287742,
+        "type": "Organization",
+        "avatar_url": "https://avatars.githubusercontent.com/u/323287742?v=4",
+        "url": "https://api.github.com/users/career-ops-hq"
+      },
+      "repository_full_name": "career-ops-hq/career-ops",
+      "permissions": {
+        "admin": false,
+        "maintain": false,
+        "pull": true,
+        "push": false,
+        "triage": false
+      },
+      "allow_auto_merge": null,
+      "allow_merge_commit": null,
+      "allow_rebase_merge": null,
+      "allow_squash_merge": null,
+      "allow_update_branch": null,
+      "clone_url": "https://github.com/career-ops-hq/career-ops.git",
+      "size": 132730,
+      "default_branch": "main",
+      "git_commits_url": "https://api.github.com/repos/career-ops-hq/career-ops/git/commits{/sha}",
+      "git_refs_url": "https://api.github.com/repos/career-ops-hq/career-ops/git/refs{/sha}",
+      "git_url": "git://github.com/career-ops-hq/career-ops.git",
+      "master_branch": null,
+      "visibility": "public",
+      "archived": false,
+      "is_code_search_indexed": null
+    }
+  },
+  {
+    "requested": "reactive-resume/reactive-resume",
+    "response": {
+      "id": "249995750",
+      "name": "reactive-resume",
+      "owner": {
+        "login": "reactive-resume",
+        "id": 245328954,
+        "type": "Organization",
+        "avatar_url": "https://avatars.githubusercontent.com/u/245328954?v=4",
+        "url": "https://api.github.com/users/reactive-resume"
+      },
+      "repository_full_name": "reactive-resume/reactive-resume",
+      "permissions": {
+        "admin": false,
+        "maintain": false,
+        "pull": true,
+        "push": false,
+        "triage": false
+      },
+      "allow_auto_merge": null,
+      "allow_merge_commit": null,
+      "allow_rebase_merge": null,
+      "allow_squash_merge": null,
+      "allow_update_branch": null,
+      "clone_url": "https://github.com/reactive-resume/reactive-resume.git",
+      "size": 2292374,
+      "default_branch": "main",
+      "git_commits_url": "https://api.github.com/repos/reactive-resume/reactive-resume/git/commits{/sha}",
+      "git_refs_url": "https://api.github.com/repos/reactive-resume/reactive-resume/git/refs{/sha}",
+      "git_url": "git://github.com/reactive-resume/reactive-resume.git",
+      "master_branch": null,
+      "visibility": "public",
+      "archived": false,
+      "is_code_search_indexed": null
+    }
+  },
+  {
+    "requested": "xitanggg/open-resume",
+    "response": {
+      "id": "657891792",
+      "name": "open-resume",
+      "owner": {
+        "login": "xitanggg",
+        "id": 23644661,
+        "type": "User",
+        "avatar_url": "https://avatars.githubusercontent.com/u/23644661?v=4",
+        "url": "https://api.github.com/users/xitanggg"
+      },
+      "repository_full_name": "xitanggg/open-resume",
+      "permissions": {
+        "admin": false,
+        "maintain": false,
+        "pull": true,
+        "push": false,
+        "triage": false
+      },
+      "allow_auto_merge": null,
+      "allow_merge_commit": null,
+      "allow_rebase_merge": null,
+      "allow_squash_merge": null,
+      "allow_update_branch": null,
+      "clone_url": "https://github.com/xitanggg/open-resume.git",
+      "size": 25033,
+      "default_branch": "main",
+      "git_commits_url": "https://api.github.com/repos/xitanggg/open-resume/git/commits{/sha}",
+      "git_refs_url": "https://api.github.com/repos/xitanggg/open-resume/git/refs{/sha}",
+      "git_url": "git://github.com/xitanggg/open-resume.git",
+      "master_branch": null,
+      "visibility": "public",
+      "archived": false,
+      "is_code_search_indexed": null
+    }
+  },
+  {
+    "requested": "srbhr/Resume-Matcher",
+    "response": {
+      "id": "253975496",
+      "name": "Resume-Matcher",
+      "owner": {
+        "login": "srbhr",
+        "id": 54472864,
+        "type": "User",
+        "avatar_url": "https://avatars.githubusercontent.com/u/54472864?v=4",
+        "url": "https://api.github.com/users/srbhr"
+      },
+      "repository_full_name": "srbhr/Resume-Matcher",
+      "permissions": {
+        "admin": false,
+        "maintain": false,
+        "pull": true,
+        "push": false,
+        "triage": false
+      },
+      "allow_auto_merge": null,
+      "allow_merge_commit": null,
+      "allow_rebase_merge": null,
+      "allow_squash_merge": null,
+      "allow_update_branch": null,
+      "clone_url": "https://github.com/srbhr/Resume-Matcher.git",
+      "size": 176075,
+      "default_branch": "main",
+      "git_commits_url": "https://api.github.com/repos/srbhr/Resume-Matcher/git/commits{/sha}",
+      "git_refs_url": "https://api.github.com/repos/srbhr/Resume-Matcher/git/refs{/sha}",
+      "git_url": "git://github.com/srbhr/Resume-Matcher.git",
+      "master_branch": null,
+      "visibility": "public",
+      "archived": false,
+      "is_code_search_indexed": null
+    }
+  },
+  {
+    "requested": "rendercv/rendercv",
+    "response": {
+      "id": "652229784",
+      "name": "rendercv",
+      "owner": {
+        "login": "rendercv",
+        "id": 168781519,
+        "type": "Organization",
+        "avatar_url": "https://avatars.githubusercontent.com/u/168781519?v=4",
+        "url": "https://api.github.com/users/rendercv"
+      },
+      "repository_full_name": "rendercv/rendercv",
+      "permissions": {
+        "admin": false,
+        "maintain": false,
+        "pull": true,
+        "push": false,
+        "triage": false
+      },
+      "allow_auto_merge": null,
+      "allow_merge_commit": null,
+      "allow_rebase_merge": null,
+      "allow_squash_merge": null,
+      "allow_update_branch": null,
+      "clone_url": "https://github.com/rendercv/rendercv.git",
+      "size": 319070,
+      "default_branch": "main",
+      "git_commits_url": "https://api.github.com/repos/rendercv/rendercv/git/commits{/sha}",
+      "git_refs_url": "https://api.github.com/repos/rendercv/rendercv/git/refs{/sha}",
+      "git_url": "git://github.com/rendercv/rendercv.git",
+      "master_branch": null,
+      "visibility": "public",
+      "archived": false,
+      "is_code_search_indexed": null
+    }
+  },
+  {
+    "requested": "jsonresume/resume-schema",
+    "response": {
+      "id": "21038508",
+      "name": "resume-schema",
+      "owner": {
+        "login": "jsonresume",
+        "id": 7943272,
+        "type": "Organization",
+        "avatar_url": "https://avatars.githubusercontent.com/u/7943272?v=4",
+        "url": "https://api.github.com/users/jsonresume"
+      },
+      "repository_full_name": "jsonresume/resume-schema",
+      "permissions": {
+        "admin": false,
+        "maintain": false,
+        "pull": true,
+        "push": false,
+        "triage": false
+      },
+      "allow_auto_merge": null,
+      "allow_merge_commit": null,
+      "allow_rebase_merge": null,
+      "allow_squash_merge": null,
+      "allow_update_branch": null,
+      "clone_url": "https://github.com/jsonresume/resume-schema.git",
+      "size": 2129,
+      "default_branch": "master",
+      "git_commits_url": "https://api.github.com/repos/jsonresume/resume-schema/git/commits{/sha}",
+      "git_refs_url": "https://api.github.com/repos/jsonresume/resume-schema/git/refs{/sha}",
+      "git_url": "git://github.com/jsonresume/resume-schema.git",
+      "master_branch": null,
+      "visibility": "public",
+      "archived": true,
+      "is_code_search_indexed": null
+    }
+  },
+  {
+    "requested": "jsonresume/resume-cli",
+    "response": {
+      "id": "20849484",
+      "name": "resume-cli",
+      "owner": {
+        "login": "jsonresume",
+        "id": 7943272,
+        "type": "Organization",
+        "avatar_url": "https://avatars.githubusercontent.com/u/7943272?v=4",
+        "url": "https://api.github.com/users/jsonresume"
+      },
+      "repository_full_name": "jsonresume/resume-cli",
+      "permissions": {
+        "admin": false,
+        "maintain": false,
+        "pull": true,
+        "push": false,
+        "triage": false
+      },
+      "allow_auto_merge": null,
+      "allow_merge_commit": null,
+      "allow_rebase_merge": null,
+      "allow_squash_merge": null,
+      "allow_update_branch": null,
+      "clone_url": "https://github.com/jsonresume/resume-cli.git",
+      "size": 18662,
+      "default_branch": "master",
+      "git_commits_url": "https://api.github.com/repos/jsonresume/resume-cli/git/commits{/sha}",
+      "git_refs_url": "https://api.github.com/repos/jsonresume/resume-cli/git/refs{/sha}",
+      "git_url": "git://github.com/jsonresume/resume-cli.git",
+      "master_branch": null,
+      "visibility": "public",
+      "archived": true,
+      "is_code_search_indexed": null
+    }
+  },
+  {
+    "requested": "posquit0/Awesome-CV",
+    "response": {
+      "id": "29420377",
+      "name": "Awesome-CV",
+      "owner": {
+        "login": "posquit0",
+        "id": 1484002,
+        "type": "User",
+        "avatar_url": "https://avatars.githubusercontent.com/u/1484002?v=4",
+        "url": "https://api.github.com/users/posquit0"
+      },
+      "repository_full_name": "posquit0/Awesome-CV",
+      "permissions": {
+        "admin": false,
+        "maintain": false,
+        "pull": true,
+        "push": false,
+        "triage": false
+      },
+      "allow_auto_merge": null,
+      "allow_merge_commit": null,
+      "allow_rebase_merge": null,
+      "allow_squash_merge": null,
+      "allow_update_branch": null,
+      "clone_url": "https://github.com/posquit0/Awesome-CV.git",
+      "size": 17292,
+      "default_branch": "master",
+      "git_commits_url": "https://api.github.com/repos/posquit0/Awesome-CV/git/commits{/sha}",
+      "git_refs_url": "https://api.github.com/repos/posquit0/Awesome-CV/git/refs{/sha}",
+      "git_url": "git://github.com/posquit0/Awesome-CV.git",
+      "master_branch": null,
+      "visibility": "public",
+      "archived": false,
+      "is_code_search_indexed": null
+    }
+  },
+  {
+    "requested": "sb2nov/resume",
+    "response": {
+      "id": "44073937",
+      "name": "resume",
+      "owner": {
+        "login": "sb2nov",
+        "id": 1517779,
+        "type": "User",
+        "avatar_url": "https://avatars.githubusercontent.com/u/1517779?v=4",
+        "url": "https://api.github.com/users/sb2nov"
+      },
+      "repository_full_name": "sb2nov/resume",
+      "permissions": {
+        "admin": false,
+        "maintain": false,
+        "pull": true,
+        "push": false,
+        "triage": false
+      },
+      "allow_auto_merge": null,
+      "allow_merge_commit": null,
+      "allow_rebase_merge": null,
+      "allow_squash_merge": null,
+      "allow_update_branch": null,
+      "clone_url": "https://github.com/sb2nov/resume.git",
+      "size": 3445,
+      "default_branch": "master",
+      "git_commits_url": "https://api.github.com/repos/sb2nov/resume/git/commits{/sha}",
+      "git_refs_url": "https://api.github.com/repos/sb2nov/resume/git/refs{/sha}",
+      "git_url": "git://github.com/sb2nov/resume.git",
+      "master_branch": null,
+      "visibility": "public",
+      "archived": false,
+      "is_code_search_indexed": null
+    }
+  },
+  {
+    "requested": "OmkarPathak/pyresparser",
+    "response": {
+      "id": "194691524",
+      "name": "pyresparser",
+      "owner": {
+        "login": "OmkarPathak",
+        "id": 17998893,
+        "type": "User",
+        "avatar_url": "https://avatars.githubusercontent.com/u/17998893?v=4",
+        "url": "https://api.github.com/users/OmkarPathak"
+      },
+      "repository_full_name": "OmkarPathak/pyresparser",
+      "permissions": {
+        "admin": false,
+        "maintain": false,
+        "pull": true,
+        "push": false,
+        "triage": false
+      },
+      "allow_auto_merge": null,
+      "allow_merge_commit": null,
+      "allow_rebase_merge": null,
+      "allow_squash_merge": null,
+      "allow_update_branch": null,
+      "clone_url": "https://github.com/OmkarPathak/pyresparser.git",
+      "size": 6045,
+      "default_branch": "master",
+      "git_commits_url": "https://api.github.com/repos/OmkarPathak/pyresparser/git/commits{/sha}",
+      "git_refs_url": "https://api.github.com/repos/OmkarPathak/pyresparser/git/refs{/sha}",
+      "git_url": "git://github.com/OmkarPathak/pyresparser.git",
+      "master_branch": null,
+      "visibility": "public",
+      "archived": false,
+      "is_code_search_indexed": null
+    }
+  },
+  {
+    "requested": "docling-project/docling",
+    "response": {
+      "id": "826168160",
+      "name": "docling",
+      "owner": {
+        "login": "docling-project",
+        "id": 188446108,
+        "type": "Organization",
+        "avatar_url": "https://avatars.githubusercontent.com/u/188446108?v=4",
+        "url": "https://api.github.com/users/docling-project"
+      },
+      "repository_full_name": "docling-project/docling",
+      "permissions": {
+        "admin": false,
+        "maintain": false,
+        "pull": true,
+        "push": false,
+        "triage": false
+      },
+      "allow_auto_merge": null,
+      "allow_merge_commit": null,
+      "allow_rebase_merge": null,
+      "allow_squash_merge": null,
+      "allow_update_branch": null,
+      "clone_url": "https://github.com/docling-project/docling.git",
+      "size": 483247,
+      "default_branch": "main",
+      "git_commits_url": "https://api.github.com/repos/docling-project/docling/git/commits{/sha}",
+      "git_refs_url": "https://api.github.com/repos/docling-project/docling/git/refs{/sha}",
+      "git_url": "git://github.com/docling-project/docling.git",
+      "master_branch": null,
+      "visibility": "public",
+      "archived": false,
+      "is_code_search_indexed": null
+    }
+  },
+  {
+    "requested": "AienTech/dossier",
+    "response": {
+      "id": "1403649056",
+      "name": "dossier",
+      "owner": {
+        "login": "AienTech",
+        "id": 2676700,
+        "type": "User",
+        "avatar_url": "https://avatars.githubusercontent.com/u/2676700?v=4",
+        "url": "https://api.github.com/users/AienTech"
+      },
+      "repository_full_name": "AienTech/dossier",
+      "permissions": {
+        "admin": false,
+        "maintain": false,
+        "pull": true,
+        "push": false,
+        "triage": false
+      },
+      "allow_auto_merge": null,
+      "allow_merge_commit": null,
+      "allow_rebase_merge": null,
+      "allow_squash_merge": null,
+      "allow_update_branch": null,
+      "clone_url": "https://github.com/AienTech/dossier.git",
+      "size": 29682,
+      "default_branch": "main",
+      "git_commits_url": "https://api.github.com/repos/AienTech/dossier/git/commits{/sha}",
+      "git_refs_url": "https://api.github.com/repos/AienTech/dossier/git/refs{/sha}",
+      "git_url": "git://github.com/AienTech/dossier.git",
+      "master_branch": null,
+      "visibility": "public",
+      "archived": false,
+      "is_code_search_indexed": null
+    }
+  },
+  {
+    "requested": "Waaangjl/resume-tailor",
+    "response": {
+      "id": "1221181759",
+      "name": "resume-tailor",
+      "owner": {
+        "login": "Waaangjl",
+        "id": 146066674,
+        "type": "User",
+        "avatar_url": "https://avatars.githubusercontent.com/u/146066674?v=4",
+        "url": "https://api.github.com/users/Waaangjl"
+      },
+      "repository_full_name": "Waaangjl/resume-tailor",
+      "permissions": {
+        "admin": false,
+        "maintain": false,
+        "pull": true,
+        "push": false,
+        "triage": false
+      },
+      "allow_auto_merge": null,
+      "allow_merge_commit": null,
+      "allow_rebase_merge": null,
+      "allow_squash_merge": null,
+      "allow_update_branch": null,
+      "clone_url": "https://github.com/Waaangjl/resume-tailor.git",
+      "size": 209,
+      "default_branch": "main",
+      "git_commits_url": "https://api.github.com/repos/Waaangjl/resume-tailor/git/commits{/sha}",
+      "git_refs_url": "https://api.github.com/repos/Waaangjl/resume-tailor/git/refs{/sha}",
+      "git_url": "git://github.com/Waaangjl/resume-tailor.git",
+      "master_branch": null,
+      "visibility": "public",
+      "archived": false,
+      "is_code_search_indexed": null
+    }
+  },
+  {
+    "requested": "mcmespinaa/job-application-toolkit",
+    "response": {
+      "id": "1269570292",
+      "name": "job-application-toolkit",
+      "owner": {
+        "login": "mcmespinaa",
+        "id": 187249471,
+        "type": "User",
+        "avatar_url": "https://avatars.githubusercontent.com/u/187249471?v=4",
+        "url": "https://api.github.com/users/mcmespinaa"
+      },
+      "repository_full_name": "mcmespinaa/job-application-toolkit",
+      "permissions": {
+        "admin": false,
+        "maintain": false,
+        "pull": true,
+        "push": false,
+        "triage": false
+      },
+      "allow_auto_merge": null,
+      "allow_merge_commit": null,
+      "allow_rebase_merge": null,
+      "allow_squash_merge": null,
+      "allow_update_branch": null,
+      "clone_url": "https://github.com/mcmespinaa/job-application-toolkit.git",
+      "size": 120,
+      "default_branch": "main",
+      "git_commits_url": "https://api.github.com/repos/mcmespinaa/job-application-toolkit/git/commits{/sha}",
+      "git_refs_url": "https://api.github.com/repos/mcmespinaa/job-application-toolkit/git/refs{/sha}",
+      "git_url": "git://github.com/mcmespinaa/job-application-toolkit.git",
+      "master_branch": null,
+      "visibility": "public",
+      "archived": false,
+      "is_code_search_indexed": null
+    }
+  },
+  {
+    "requested": "Joulessss/cv-coverletter-opt-claude",
+    "response": {
+      "id": "1254659873",
+      "name": "cv-coverletter-opt-claude",
+      "owner": {
+        "login": "Joulessss",
+        "id": 176848771,
+        "type": "User",
+        "avatar_url": "https://avatars.githubusercontent.com/u/176848771?v=4",
+        "url": "https://api.github.com/users/Joulessss"
+      },
+      "repository_full_name": "Joulessss/cv-coverletter-opt-claude",
+      "permissions": {
+        "admin": false,
+        "maintain": false,
+        "pull": true,
+        "push": false,
+        "triage": false
+      },
+      "allow_auto_merge": null,
+      "allow_merge_commit": null,
+      "allow_rebase_merge": null,
+      "allow_squash_merge": null,
+      "allow_update_branch": null,
+      "clone_url": "https://github.com/Joulessss/cv-coverletter-opt-claude.git",
+      "size": 41,
+      "default_branch": "main",
+      "git_commits_url": "https://api.github.com/repos/Joulessss/cv-coverletter-opt-claude/git/commits{/sha}",
+      "git_refs_url": "https://api.github.com/repos/Joulessss/cv-coverletter-opt-claude/git/refs{/sha}",
+      "git_url": "git://github.com/Joulessss/cv-coverletter-opt-claude.git",
+      "master_branch": null,
+      "visibility": "public",
+      "archived": false,
+      "is_code_search_indexed": null
+    }
+  },
+  {
+    "requested": "qqqstuv/Cover-Letter-Generator",
+    "response": {
+      "id": "124517346",
+      "name": "Cover-Letter-Generator",
+      "owner": {
+        "login": "qqqstuv",
+        "id": 15764340,
+        "type": "User",
+        "avatar_url": "https://avatars.githubusercontent.com/u/15764340?v=4",
+        "url": "https://api.github.com/users/qqqstuv"
+      },
+      "repository_full_name": "qqqstuv/Cover-Letter-Generator",
+      "permissions": {
+        "admin": false,
+        "maintain": false,
+        "pull": true,
+        "push": false,
+        "triage": false
+      },
+      "allow_auto_merge": null,
+      "allow_merge_commit": null,
+      "allow_rebase_merge": null,
+      "allow_squash_merge": null,
+      "allow_update_branch": null,
+      "clone_url": "https://github.com/qqqstuv/Cover-Letter-Generator.git",
+      "size": 261,
+      "default_branch": "master",
+      "git_commits_url": "https://api.github.com/repos/qqqstuv/Cover-Letter-Generator/git/commits{/sha}",
+      "git_refs_url": "https://api.github.com/repos/qqqstuv/Cover-Letter-Generator/git/refs{/sha}",
+      "git_url": "git://github.com/qqqstuv/Cover-Letter-Generator.git",
+      "master_branch": null,
+      "visibility": "public",
+      "archived": false,
+      "is_code_search_indexed": null
+    }
+  },
+  {
+    "requested": "daveshap/CoverLetterGenerator",
+    "response": {
+      "id": "537042843",
+      "name": "CoverLetterGenerator",
+      "owner": {
+        "login": "daveshap",
+        "id": 10718065,
+        "type": "User",
+        "avatar_url": "https://avatars.githubusercontent.com/u/10718065?v=4",
+        "url": "https://api.github.com/users/daveshap"
+      },
+      "repository_full_name": "daveshap/CoverLetterGenerator",
+      "permissions": {
+        "admin": false,
+        "maintain": false,
+        "pull": true,
+        "push": false,
+        "triage": false
+      },
+      "allow_auto_merge": null,
+      "allow_merge_commit": null,
+      "allow_rebase_merge": null,
+      "allow_squash_merge": null,
+      "allow_update_branch": null,
+      "clone_url": "https://github.com/daveshap/CoverLetterGenerator.git",
+      "size": 139,
+      "default_branch": "main",
+      "git_commits_url": "https://api.github.com/repos/daveshap/CoverLetterGenerator/git/commits{/sha}",
+      "git_refs_url": "https://api.github.com/repos/daveshap/CoverLetterGenerator/git/refs{/sha}",
+      "git_url": "git://github.com/daveshap/CoverLetterGenerator.git",
+      "master_branch": null,
+      "visibility": "public",
+      "archived": false,
+      "is_code_search_indexed": null
+    }
+  },
+  {
+    "requested": "profitelai/hireforge",
+    "response": {
+      "id": "1249196569",
+      "name": "hireforge",
+      "owner": {
+        "login": "profitelai",
+        "id": 154901538,
+        "type": "User",
+        "avatar_url": "https://avatars.githubusercontent.com/u/154901538?v=4",
+        "url": "https://api.github.com/users/profitelai"
+      },
+      "repository_full_name": "profitelai/hireforge",
+      "permissions": {
+        "admin": false,
+        "maintain": false,
+        "pull": true,
+        "push": false,
+        "triage": false
+      },
+      "allow_auto_merge": null,
+      "allow_merge_commit": null,
+      "allow_rebase_merge": null,
+      "allow_squash_merge": null,
+      "allow_update_branch": null,
+      "clone_url": "https://github.com/profitelai/hireforge.git",
+      "size": 3481,
+      "default_branch": "main",
+      "git_commits_url": "https://api.github.com/repos/profitelai/hireforge/git/commits{/sha}",
+      "git_refs_url": "https://api.github.com/repos/profitelai/hireforge/git/refs{/sha}",
+      "git_url": "git://github.com/profitelai/hireforge.git",
+      "master_branch": null,
+      "visibility": "public",
+      "archived": false,
+      "is_code_search_indexed": null
+    }
+  },
+  {
+    "requested": "firecrawl/fire-enrich",
+    "response": {
+      "id": "997442488",
+      "name": "fire-enrich",
+      "owner": {
+        "login": "firecrawl",
+        "id": 135057108,
+        "type": "Organization",
+        "avatar_url": "https://avatars.githubusercontent.com/u/135057108?v=4",
+        "url": "https://api.github.com/users/firecrawl"
+      },
+      "repository_full_name": "firecrawl/fire-enrich",
+      "permissions": {
+        "admin": false,
+        "maintain": false,
+        "pull": true,
+        "push": false,
+        "triage": false
+      },
+      "allow_auto_merge": null,
+      "allow_merge_commit": null,
+      "allow_rebase_merge": null,
+      "allow_squash_merge": null,
+      "allow_update_branch": null,
+      "clone_url": "https://github.com/firecrawl/fire-enrich.git",
+      "size": 499,
+      "default_branch": "main",
+      "git_commits_url": "https://api.github.com/repos/firecrawl/fire-enrich/git/commits{/sha}",
+      "git_refs_url": "https://api.github.com/repos/firecrawl/fire-enrich/git/refs{/sha}",
+      "git_url": "git://github.com/firecrawl/fire-enrich.git",
+      "master_branch": null,
+      "visibility": "public",
+      "archived": false,
+      "is_code_search_indexed": null
+    }
+  },
+  {
+    "requested": "Josue87/EmailFinder",
+    "response": {
+      "id": "367126152",
+      "name": "EmailFinder",
+      "owner": {
+        "login": "Josue87",
+        "id": 16885065,
+        "type": "User",
+        "avatar_url": "https://avatars.githubusercontent.com/u/16885065?v=4",
+        "url": "https://api.github.com/users/Josue87"
+      },
+      "repository_full_name": "Josue87/EmailFinder",
+      "permissions": {
+        "admin": false,
+        "maintain": false,
+        "pull": true,
+        "push": false,
+        "triage": false
+      },
+      "allow_auto_merge": null,
+      "allow_merge_commit": null,
+      "allow_rebase_merge": null,
+      "allow_squash_merge": null,
+      "allow_update_branch": null,
+      "clone_url": "https://github.com/Josue87/EmailFinder.git",
+      "size": 39,
+      "default_branch": "main",
+      "git_commits_url": "https://api.github.com/repos/Josue87/EmailFinder/git/commits{/sha}",
+      "git_refs_url": "https://api.github.com/repos/Josue87/EmailFinder/git/refs{/sha}",
+      "git_url": "git://github.com/Josue87/EmailFinder.git",
+      "master_branch": null,
+      "visibility": "public",
+      "archived": true,
+      "is_code_search_indexed": null
+    }
+  },
+  {
+    "requested": "laramies/theHarvester",
+    "response": {
+      "id": "1212922",
+      "name": "theHarvester",
+      "owner": {
+        "login": "laramies",
+        "id": 543611,
+        "type": "User",
+        "avatar_url": "https://avatars.githubusercontent.com/u/543611?v=4",
+        "url": "https://api.github.com/users/laramies"
+      },
+      "repository_full_name": "laramies/theHarvester",
+      "permissions": {
+        "admin": false,
+        "maintain": false,
+        "pull": true,
+        "push": false,
+        "triage": false
+      },
+      "allow_auto_merge": null,
+      "allow_merge_commit": null,
+      "allow_rebase_merge": null,
+      "allow_squash_merge": null,
+      "allow_update_branch": null,
+      "clone_url": "https://github.com/laramies/theHarvester.git",
+      "size": 13079,
+      "default_branch": "master",
+      "git_commits_url": "https://api.github.com/repos/laramies/theHarvester/git/commits{/sha}",
+      "git_refs_url": "https://api.github.com/repos/laramies/theHarvester/git/refs{/sha}",
+      "git_url": "git://github.com/laramies/theHarvester.git",
+      "master_branch": null,
+      "visibility": "public",
+      "archived": false,
+      "is_code_search_indexed": null
+    }
+  },
+  {
+    "requested": "twentyhq/twenty",
+    "response": {
+      "id": "572984571",
+      "name": "twenty",
+      "owner": {
+        "login": "twentyhq",
+        "id": 119600397,
+        "type": "Organization",
+        "avatar_url": "https://avatars.githubusercontent.com/u/119600397?v=4",
+        "url": "https://api.github.com/users/twentyhq"
+      },
+      "repository_full_name": "twentyhq/twenty",
+      "permissions": {
+        "admin": false,
+        "maintain": false,
+        "pull": true,
+        "push": false,
+        "triage": false
+      },
+      "allow_auto_merge": null,
+      "allow_merge_commit": null,
+      "allow_rebase_merge": null,
+      "allow_squash_merge": null,
+      "allow_update_branch": null,
+      "clone_url": "https://github.com/twentyhq/twenty.git",
+      "size": 2663806,
+      "default_branch": "main",
+      "git_commits_url": "https://api.github.com/repos/twentyhq/twenty/git/commits{/sha}",
+      "git_refs_url": "https://api.github.com/repos/twentyhq/twenty/git/refs{/sha}",
+      "git_url": "git://github.com/twentyhq/twenty.git",
+      "master_branch": null,
+      "visibility": "public",
+      "archived": false,
+      "is_code_search_indexed": null
+    }
+  },
+  {
+    "requested": "vale-cli/vale",
+    "response": {
+      "id": "81020247",
+      "name": "vale",
+      "owner": {
+        "login": "vale-cli",
+        "id": 32996943,
+        "type": "Organization",
+        "avatar_url": "https://avatars.githubusercontent.com/u/32996943?v=4",
+        "url": "https://api.github.com/users/vale-cli"
+      },
+      "repository_full_name": "vale-cli/vale",
+      "permissions": {
+        "admin": false,
+        "maintain": false,
+        "pull": true,
+        "push": false,
+        "triage": false
+      },
+      "allow_auto_merge": null,
+      "allow_merge_commit": null,
+      "allow_rebase_merge": null,
+      "allow_squash_merge": null,
+      "allow_update_branch": null,
+      "clone_url": "https://github.com/vale-cli/vale.git",
+      "size": 79024,
+      "default_branch": "v3",
+      "git_commits_url": "https://api.github.com/repos/vale-cli/vale/git/commits{/sha}",
+      "git_refs_url": "https://api.github.com/repos/vale-cli/vale/git/refs{/sha}",
+      "git_url": "git://github.com/vale-cli/vale.git",
+      "master_branch": null,
+      "visibility": "public",
+      "archived": false,
+      "is_code_search_indexed": null
+    }
+  },
+  {
+    "requested": "tbhb/vale-ai-tells",
+    "response": {
+      "id": "1108720960",
+      "name": "vale-ai-tells",
+      "owner": {
+        "login": "tbhb",
+        "id": 17915374,
+        "type": "User",
+        "avatar_url": "https://avatars.githubusercontent.com/u/17915374?v=4",
+        "url": "https://api.github.com/users/tbhb"
+      },
+      "repository_full_name": "tbhb/vale-ai-tells",
+      "permissions": {
+        "admin": false,
+        "maintain": false,
+        "pull": true,
+        "push": false,
+        "triage": false
+      },
+      "allow_auto_merge": null,
+      "allow_merge_commit": null,
+      "allow_rebase_merge": null,
+      "allow_squash_merge": null,
+      "allow_update_branch": null,
+      "clone_url": "https://github.com/tbhb/vale-ai-tells.git",
+      "size": 1664,
+      "default_branch": "main",
+      "git_commits_url": "https://api.github.com/repos/tbhb/vale-ai-tells/git/commits{/sha}",
+      "git_refs_url": "https://api.github.com/repos/tbhb/vale-ai-tells/git/refs{/sha}",
+      "git_url": "git://github.com/tbhb/vale-ai-tells.git",
+      "master_branch": null,
+      "visibility": "public",
+      "archived": false,
+      "is_code_search_indexed": null
+    }
+  },
+  {
+    "requested": "btford/write-good",
+    "response": {
+      "id": "19128505",
+      "name": "write-good",
+      "owner": {
+        "login": "btford",
+        "id": 474988,
+        "type": "User",
+        "avatar_url": "https://avatars.githubusercontent.com/u/474988?v=4",
+        "url": "https://api.github.com/users/btford"
+      },
+      "repository_full_name": "btford/write-good",
+      "permissions": {
+        "admin": false,
+        "maintain": false,
+        "pull": true,
+        "push": false,
+        "triage": false
+      },
+      "allow_auto_merge": null,
+      "allow_merge_commit": null,
+      "allow_rebase_merge": null,
+      "allow_squash_merge": null,
+      "allow_update_branch": null,
+      "clone_url": "https://github.com/btford/write-good.git",
+      "size": 190,
+      "default_branch": "master",
+      "git_commits_url": "https://api.github.com/repos/btford/write-good/git/commits{/sha}",
+      "git_refs_url": "https://api.github.com/repos/btford/write-good/git/refs{/sha}",
+      "git_url": "git://github.com/btford/write-good.git",
+      "master_branch": null,
+      "visibility": "public",
+      "archived": false,
+      "is_code_search_indexed": null
+    }
+  },
+  {
+    "requested": "get-alex/alex",
+    "response": {
+      "id": "40781628",
+      "name": "alex",
+      "owner": {
+        "login": "get-alex",
+        "id": 43586243,
+        "type": "Organization",
+        "avatar_url": "https://avatars.githubusercontent.com/u/43586243?v=4",
+        "url": "https://api.github.com/users/get-alex"
+      },
+      "repository_full_name": "get-alex/alex",
+      "permissions": {
+        "admin": false,
+        "maintain": false,
+        "pull": true,
+        "push": false,
+        "triage": false
+      },
+      "allow_auto_merge": null,
+      "allow_merge_commit": null,
+      "allow_rebase_merge": null,
+      "allow_squash_merge": null,
+      "allow_update_branch": null,
+      "clone_url": "https://github.com/get-alex/alex.git",
+      "size": 5913,
+      "default_branch": "main",
+      "git_commits_url": "https://api.github.com/repos/get-alex/alex/git/commits{/sha}",
+      "git_refs_url": "https://api.github.com/repos/get-alex/alex/git/refs{/sha}",
+      "git_url": "git://github.com/get-alex/alex.git",
+      "master_branch": null,
+      "visibility": "public",
+      "archived": false,
+      "is_code_search_indexed": null
+    }
+  },
+  {
+    "requested": "textlint/textlint",
+    "response": {
+      "id": "28478929",
+      "name": "textlint",
+      "owner": {
+        "login": "textlint",
+        "id": 15377024,
+        "type": "Organization",
+        "avatar_url": "https://avatars.githubusercontent.com/u/15377024?v=4",
+        "url": "https://api.github.com/users/textlint"
+      },
+      "repository_full_name": "textlint/textlint",
+      "permissions": {
+        "admin": false,
+        "maintain": false,
+        "pull": true,
+        "push": false,
+        "triage": false
+      },
+      "allow_auto_merge": null,
+      "allow_merge_commit": null,
+      "allow_rebase_merge": null,
+      "allow_squash_merge": null,
+      "allow_update_branch": null,
+      "clone_url": "https://github.com/textlint/textlint.git",
+      "size": 54907,
+      "default_branch": "master",
+      "git_commits_url": "https://api.github.com/repos/textlint/textlint/git/commits{/sha}",
+      "git_refs_url": "https://api.github.com/repos/textlint/textlint/git/refs{/sha}",
+      "git_url": "git://github.com/textlint/textlint.git",
+      "master_branch": null,
+      "visibility": "public",
+      "archived": false,
+      "is_code_search_indexed": null
+    }
+  },
+  {
+    "requested": "textlint-ja/textlint-rule-preset-ai-writing",
+    "response": {
+      "id": "1002670757",
+      "name": "textlint-rule-preset-ai-writing",
+      "owner": {
+        "login": "textlint-ja",
+        "id": 19858336,
+        "type": "Organization",
+        "avatar_url": "https://avatars.githubusercontent.com/u/19858336?v=4",
+        "url": "https://api.github.com/users/textlint-ja"
+      },
+      "repository_full_name": "textlint-ja/textlint-rule-preset-ai-writing",
+      "permissions": {
+        "admin": false,
+        "maintain": false,
+        "pull": true,
+        "push": false,
+        "triage": false
+      },
+      "allow_auto_merge": null,
+      "allow_merge_commit": null,
+      "allow_rebase_merge": null,
+      "allow_squash_merge": null,
+      "allow_update_branch": null,
+      "clone_url": "https://github.com/textlint-ja/textlint-rule-preset-ai-writing.git",
+      "size": 708,
+      "default_branch": "main",
+      "git_commits_url": "https://api.github.com/repos/textlint-ja/textlint-rule-preset-ai-writing/git/commits{/sha}",
+      "git_refs_url": "https://api.github.com/repos/textlint-ja/textlint-rule-preset-ai-writing/git/refs{/sha}",
+      "git_url": "git://github.com/textlint-ja/textlint-rule-preset-ai-writing.git",
+      "master_branch": null,
+      "visibility": "public",
+      "archived": false,
+      "is_code_search_indexed": null
+    }
+  },
+  {
+    "requested": "Automattic/harper",
+    "response": {
+      "id": "708266011",
+      "name": "harper",
+      "owner": {
+        "login": "Automattic",
+        "id": 887802,
+        "type": "Organization",
+        "avatar_url": "https://avatars.githubusercontent.com/u/887802?v=4",
+        "url": "https://api.github.com/users/Automattic"
+      },
+      "repository_full_name": "Automattic/harper",
+      "permissions": {
+        "admin": false,
+        "maintain": false,
+        "pull": true,
+        "push": false,
+        "triage": false
+      },
+      "allow_auto_merge": null,
+      "allow_merge_commit": null,
+      "allow_rebase_merge": null,
+      "allow_squash_merge": null,
+      "allow_update_branch": null,
+      "clone_url": "https://github.com/Automattic/harper.git",
+      "size": 45828,
+      "default_branch": "master",
+      "git_commits_url": "https://api.github.com/repos/Automattic/harper/git/commits{/sha}",
+      "git_refs_url": "https://api.github.com/repos/Automattic/harper/git/refs{/sha}",
+      "git_url": "git://github.com/Automattic/harper.git",
+      "master_branch": null,
+      "visibility": "public",
+      "archived": false,
+      "is_code_search_indexed": null
+    }
+  },
+  {
+    "requested": "languagetool-org/languagetool",
+    "response": {
+      "id": "11981144",
+      "name": "languagetool",
+      "owner": {
+        "login": "languagetool-org",
+        "id": 5187764,
+        "type": "Organization",
+        "avatar_url": "https://avatars.githubusercontent.com/u/5187764?v=4",
+        "url": "https://api.github.com/users/languagetool-org"
+      },
+      "repository_full_name": "languagetool-org/languagetool",
+      "permissions": {
+        "admin": false,
+        "maintain": false,
+        "pull": true,
+        "push": false,
+        "triage": false
+      },
+      "allow_auto_merge": null,
+      "allow_merge_commit": null,
+      "allow_rebase_merge": null,
+      "allow_squash_merge": null,
+      "allow_update_branch": null,
+      "clone_url": "https://github.com/languagetool-org/languagetool.git",
+      "size": 6325009,
+      "default_branch": "master",
+      "git_commits_url": "https://api.github.com/repos/languagetool-org/languagetool/git/commits{/sha}",
+      "git_refs_url": "https://api.github.com/repos/languagetool-org/languagetool/git/refs{/sha}",
+      "git_url": "git://github.com/languagetool-org/languagetool.git",
+      "master_branch": null,
+      "visibility": "public",
+      "archived": false,
+      "is_code_search_indexed": null
+    }
+  },
+  {
+    "requested": "amperser/proselint",
+    "response": {
+      "id": "29220809",
+      "name": "proselint",
+      "owner": {
+        "login": "amperser",
+        "id": 13326312,
+        "type": "Organization",
+        "avatar_url": "https://avatars.githubusercontent.com/u/13326312?v=4",
+        "url": "https://api.github.com/users/amperser"
+      },
+      "repository_full_name": "amperser/proselint",
+      "permissions": {
+        "admin": false,
+        "maintain": false,
+        "pull": true,
+        "push": false,
+        "triage": false
+      },
+      "allow_auto_merge": null,
+      "allow_merge_commit": null,
+      "allow_rebase_merge": null,
+      "allow_squash_merge": null,
+      "allow_update_branch": null,
+      "clone_url": "https://github.com/amperser/proselint.git",
+      "size": 5374,
+      "default_branch": "main",
+      "git_commits_url": "https://api.github.com/repos/amperser/proselint/git/commits{/sha}",
+      "git_refs_url": "https://api.github.com/repos/amperser/proselint/git/refs{/sha}",
+      "git_url": "git://github.com/amperser/proselint.git",
+      "master_branch": null,
+      "visibility": "public",
+      "archived": false,
+      "is_code_search_indexed": null
+    }
+  },
+  {
+    "requested": "blader/humanizer",
+    "response": {
+      "id": "1136666433",
+      "name": "humanizer",
+      "owner": {
+        "login": "blader",
+        "id": 1672,
+        "type": "User",
+        "avatar_url": "https://avatars.githubusercontent.com/u/1672?v=4",
+        "url": "https://api.github.com/users/blader"
+      },
+      "repository_full_name": "blader/humanizer",
+      "permissions": {
+        "admin": false,
+        "maintain": false,
+        "pull": true,
+        "push": false,
+        "triage": false
+      },
+      "allow_auto_merge": null,
+      "allow_merge_commit": null,
+      "allow_rebase_merge": null,
+      "allow_squash_merge": null,
+      "allow_update_branch": null,
+      "clone_url": "https://github.com/blader/humanizer.git",
+      "size": 214,
+      "default_branch": "main",
+      "git_commits_url": "https://api.github.com/repos/blader/humanizer/git/commits{/sha}",
+      "git_refs_url": "https://api.github.com/repos/blader/humanizer/git/refs{/sha}",
+      "git_url": "git://github.com/blader/humanizer.git",
+      "master_branch": null,
+      "visibility": "public",
+      "archived": false,
+      "is_code_search_indexed": null
+    }
+  },
+  {
+    "requested": "Anbeeld/WRITING.md",
+    "response": {
+      "id": "1219962340",
+      "name": "WRITING.md",
+      "owner": {
+        "login": "Anbeeld",
+        "id": 95904103,
+        "type": "User",
+        "avatar_url": "https://avatars.githubusercontent.com/u/95904103?v=4",
+        "url": "https://api.github.com/users/Anbeeld"
+      },
+      "repository_full_name": "Anbeeld/WRITING.md",
+      "permissions": {
+        "admin": false,
+        "maintain": false,
+        "pull": true,
+        "push": false,
+        "triage": false
+      },
+      "allow_auto_merge": null,
+      "allow_merge_commit": null,
+      "allow_rebase_merge": null,
+      "allow_squash_merge": null,
+      "allow_update_branch": null,
+      "clone_url": "https://github.com/Anbeeld/WRITING.md.git",
+      "size": 184,
+      "default_branch": "main",
+      "git_commits_url": "https://api.github.com/repos/Anbeeld/WRITING.md/git/commits{/sha}",
+      "git_refs_url": "https://api.github.com/repos/Anbeeld/WRITING.md/git/refs{/sha}",
+      "git_url": "git://github.com/Anbeeld/WRITING.md.git",
+      "master_branch": null,
+      "visibility": "public",
+      "archived": false,
+      "is_code_search_indexed": null
+    }
+  },
+  {
+    "requested": "Aboudjem/humanizer-skill",
+    "response": {
+      "id": "1174023844",
+      "name": "humanizer-skill",
+      "owner": {
+        "login": "Aboudjem",
+        "id": 22845388,
+        "type": "User",
+        "avatar_url": "https://avatars.githubusercontent.com/u/22845388?v=4",
+        "url": "https://api.github.com/users/Aboudjem"
+      },
+      "repository_full_name": "Aboudjem/humanizer-skill",
+      "permissions": {
+        "admin": false,
+        "maintain": false,
+        "pull": true,
+        "push": false,
+        "triage": false
+      },
+      "allow_auto_merge": null,
+      "allow_merge_commit": null,
+      "allow_rebase_merge": null,
+      "allow_squash_merge": null,
+      "allow_update_branch": null,
+      "clone_url": "https://github.com/Aboudjem/humanizer-skill.git",
+      "size": 5553,
+      "default_branch": "main",
+      "git_commits_url": "https://api.github.com/repos/Aboudjem/humanizer-skill/git/commits{/sha}",
+      "git_refs_url": "https://api.github.com/repos/Aboudjem/humanizer-skill/git/refs{/sha}",
+      "git_url": "git://github.com/Aboudjem/humanizer-skill.git",
+      "master_branch": null,
+      "visibility": "public",
+      "archived": false,
+      "is_code_search_indexed": null
+    }
+  },
+  {
+    "requested": "milock/humanizer",
+    "response": {
+      "id": "1225127188",
+      "name": "humanizer",
+      "owner": {
+        "login": "milock",
+        "id": 30240899,
+        "type": "User",
+        "avatar_url": "https://avatars.githubusercontent.com/u/30240899?v=4",
+        "url": "https://api.github.com/users/milock"
+      },
+      "repository_full_name": "milock/humanizer",
+      "permissions": {
+        "admin": false,
+        "maintain": false,
+        "pull": true,
+        "push": false,
+        "triage": false
+      },
+      "allow_auto_merge": null,
+      "allow_merge_commit": null,
+      "allow_rebase_merge": null,
+      "allow_squash_merge": null,
+      "allow_update_branch": null,
+      "clone_url": "https://github.com/milock/humanizer.git",
+      "size": 99,
+      "default_branch": "main",
+      "git_commits_url": "https://api.github.com/repos/milock/humanizer/git/commits{/sha}",
+      "git_refs_url": "https://api.github.com/repos/milock/humanizer/git/refs{/sha}",
+      "git_url": "git://github.com/milock/humanizer.git",
+      "master_branch": null,
+      "visibility": "public",
+      "archived": false,
+      "is_code_search_indexed": null
+    }
+  },
+  {
+    "requested": "microsoft/playwright",
+    "response": {
+      "id": "221981891",
+      "name": "playwright",
+      "owner": {
+        "login": "microsoft",
+        "id": 6154722,
+        "type": "Organization",
+        "avatar_url": "https://avatars.githubusercontent.com/u/6154722?v=4",
+        "url": "https://api.github.com/users/microsoft"
+      },
+      "repository_full_name": "microsoft/playwright",
+      "permissions": {
+        "admin": false,
+        "maintain": false,
+        "pull": true,
+        "push": false,
+        "triage": false
+      },
+      "allow_auto_merge": null,
+      "allow_merge_commit": null,
+      "allow_rebase_merge": null,
+      "allow_squash_merge": null,
+      "allow_update_branch": null,
+      "clone_url": "https://github.com/microsoft/playwright.git",
+      "size": 247418,
+      "default_branch": "main",
+      "git_commits_url": "https://api.github.com/repos/microsoft/playwright/git/commits{/sha}",
+      "git_refs_url": "https://api.github.com/repos/microsoft/playwright/git/refs{/sha}",
+      "git_url": "git://github.com/microsoft/playwright.git",
+      "master_branch": null,
+      "visibility": "public",
+      "archived": false,
+      "is_code_search_indexed": null
+    }
+  },
+  {
+    "requested": "browser-use/browser-use",
+    "response": {
+      "id": "881458615",
+      "name": "browser-use",
+      "owner": {
+        "login": "browser-use",
+        "id": 192012301,
+        "type": "Organization",
+        "avatar_url": "https://avatars.githubusercontent.com/u/192012301?v=4",
+        "url": "https://api.github.com/users/browser-use"
+      },
+      "repository_full_name": "browser-use/browser-use",
+      "permissions": {
+        "admin": false,
+        "maintain": false,
+        "pull": true,
+        "push": false,
+        "triage": false
+      },
+      "allow_auto_merge": null,
+      "allow_merge_commit": null,
+      "allow_rebase_merge": null,
+      "allow_squash_merge": null,
+      "allow_update_branch": null,
+      "clone_url": "https://github.com/browser-use/browser-use.git",
+      "size": 39942,
+      "default_branch": "main",
+      "git_commits_url": "https://api.github.com/repos/browser-use/browser-use/git/commits{/sha}",
+      "git_refs_url": "https://api.github.com/repos/browser-use/browser-use/git/refs{/sha}",
+      "git_url": "git://github.com/browser-use/browser-use.git",
+      "master_branch": null,
+      "visibility": "public",
+      "archived": false,
+      "is_code_search_indexed": null
+    }
+  },
+  {
+    "requested": "Skyvern-AI/skyvern",
+    "response": {
+      "id": "764723738",
+      "name": "skyvern",
+      "owner": {
+        "login": "Skyvern-AI",
+        "id": 141457985,
+        "type": "Organization",
+        "avatar_url": "https://avatars.githubusercontent.com/u/141457985?v=4",
+        "url": "https://api.github.com/users/Skyvern-AI"
+      },
+      "repository_full_name": "Skyvern-AI/skyvern",
+      "permissions": {
+        "admin": false,
+        "maintain": false,
+        "pull": true,
+        "push": false,
+        "triage": false
+      },
+      "allow_auto_merge": null,
+      "allow_merge_commit": null,
+      "allow_rebase_merge": null,
+      "allow_squash_merge": null,
+      "allow_update_branch": null,
+      "clone_url": "https://github.com/Skyvern-AI/skyvern.git",
+      "size": 671884,
+      "default_branch": "main",
+      "git_commits_url": "https://api.github.com/repos/Skyvern-AI/skyvern/git/commits{/sha}",
+      "git_refs_url": "https://api.github.com/repos/Skyvern-AI/skyvern/git/refs{/sha}",
+      "git_url": "git://github.com/Skyvern-AI/skyvern.git",
+      "master_branch": null,
+      "visibility": "public",
+      "archived": false,
+      "is_code_search_indexed": null
+    }
+  },
+  {
+    "requested": "browserbase/stagehand",
+    "response": {
+      "id": "776908852",
+      "name": "stagehand",
+      "owner": {
+        "login": "browserbase",
+        "id": 158221360,
+        "type": "Organization",
+        "avatar_url": "https://avatars.githubusercontent.com/u/158221360?v=4",
+        "url": "https://api.github.com/users/browserbase"
+      },
+      "repository_full_name": "browserbase/stagehand",
+      "permissions": {
+        "admin": false,
+        "maintain": false,
+        "pull": true,
+        "push": false,
+        "triage": false
+      },
+      "allow_auto_merge": null,
+      "allow_merge_commit": null,
+      "allow_rebase_merge": null,
+      "allow_squash_merge": null,
+      "allow_update_branch": null,
+      "clone_url": "https://github.com/browserbase/stagehand.git",
+      "size": 206543,
+      "default_branch": "main",
+      "git_commits_url": "https://api.github.com/repos/browserbase/stagehand/git/commits{/sha}",
+      "git_refs_url": "https://api.github.com/repos/browserbase/stagehand/git/refs{/sha}",
+      "git_url": "git://github.com/browserbase/stagehand.git",
+      "master_branch": null,
+      "visibility": "public",
+      "archived": false,
+      "is_code_search_indexed": null
+    }
+  },
+  {
+    "requested": "borgius/jobspy-mcp-server",
+    "response": {
+      "id": "966297114",
+      "name": "jobspy-mcp-server",
+      "owner": {
+        "login": "borgius",
+        "id": 868919,
+        "type": "User",
+        "avatar_url": "https://avatars.githubusercontent.com/u/868919?v=4",
+        "url": "https://api.github.com/users/borgius"
+      },
+      "repository_full_name": "borgius/jobspy-mcp-server",
+      "permissions": {
+        "admin": false,
+        "maintain": false,
+        "pull": true,
+        "push": false,
+        "triage": false
+      },
+      "allow_auto_merge": null,
+      "allow_merge_commit": null,
+      "allow_rebase_merge": null,
+      "allow_squash_merge": null,
+      "allow_update_branch": null,
+      "clone_url": "https://github.com/borgius/jobspy-mcp-server.git",
+      "size": 113,
+      "default_branch": "main",
+      "git_commits_url": "https://api.github.com/repos/borgius/jobspy-mcp-server/git/commits{/sha}",
+      "git_refs_url": "https://api.github.com/repos/borgius/jobspy-mcp-server/git/refs{/sha}",
+      "git_url": "git://github.com/borgius/jobspy-mcp-server.git",
+      "master_branch": null,
+      "visibility": "public",
+      "archived": false,
+      "is_code_search_indexed": null
+    }
+  },
+  {
+    "requested": "eliasbiondo/linkedin-mcp-server",
+    "response": {
+      "id": "1175508017",
+      "name": "linkedin-mcp-server",
+      "owner": {
+        "login": "eliasbiondo",
+        "id": 64558682,
+        "type": "User",
+        "avatar_url": "https://avatars.githubusercontent.com/u/64558682?v=4",
+        "url": "https://api.github.com/users/eliasbiondo"
+      },
+      "repository_full_name": "eliasbiondo/linkedin-mcp-server",
+      "permissions": {
+        "admin": false,
+        "maintain": false,
+        "pull": true,
+        "push": false,
+        "triage": false
+      },
+      "allow_auto_merge": null,
+      "allow_merge_commit": null,
+      "allow_rebase_merge": null,
+      "allow_squash_merge": null,
+      "allow_update_branch": null,
+      "clone_url": "https://github.com/eliasbiondo/linkedin-mcp-server.git",
+      "size": 95,
+      "default_branch": "main",
+      "git_commits_url": "https://api.github.com/repos/eliasbiondo/linkedin-mcp-server/git/commits{/sha}",
+      "git_refs_url": "https://api.github.com/repos/eliasbiondo/linkedin-mcp-server/git/refs{/sha}",
+      "git_url": "git://github.com/eliasbiondo/linkedin-mcp-server.git",
+      "master_branch": null,
+      "visibility": "public",
+      "archived": false,
+      "is_code_search_indexed": null
+    }
+  },
+  {
+    "requested": "SimplifyJobs/New-Grad-Positions",
+    "response": {
+      "id": "375111441",
+      "name": "New-Grad-Positions",
+      "owner": {
+        "login": "SimplifyJobs",
+        "id": 63759855,
+        "type": "Organization",
+        "avatar_url": "https://avatars.githubusercontent.com/u/63759855?v=4",
+        "url": "https://api.github.com/users/SimplifyJobs"
+      },
+      "repository_full_name": "SimplifyJobs/New-Grad-Positions",
+      "permissions": {
+        "admin": false,
+        "maintain": false,
+        "pull": true,
+        "push": false,
+        "triage": false
+      },
+      "allow_auto_merge": null,
+      "allow_merge_commit": null,
+      "allow_rebase_merge": null,
+      "allow_squash_merge": null,
+      "allow_update_branch": null,
+      "clone_url": "https://github.com/SimplifyJobs/New-Grad-Positions.git",
+      "size": 2228186,
+      "default_branch": "dev",
+      "git_commits_url": "https://api.github.com/repos/SimplifyJobs/New-Grad-Positions/git/commits{/sha}",
+      "git_refs_url": "https://api.github.com/repos/SimplifyJobs/New-Grad-Positions/git/refs{/sha}",
+      "git_url": "git://github.com/SimplifyJobs/New-Grad-Positions.git",
+      "master_branch": null,
+      "visibility": "public",
+      "archived": false,
+      "is_code_search_indexed": null
+    }
+  }
+]

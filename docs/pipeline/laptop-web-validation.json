@@ -1,0 +1,77 @@
+{
+  "validatedOn": "2026-11-12T22:33:56.210021+00:00",
+  "url": "https://your-relay.your-subdomain.workers.dev/web/",
+  "workerVersion": "af03267b-6011-4ee5-8d2c-36e6b4779318",
+  "tests": {
+    "packet": {
+      "passed": 121,
+      "failed": 0
+    },
+    "macCompanion": {
+      "passed": 126,
+      "failed": 0
+    },
+    "relay": {
+      "passed": 15,
+      "failed": 0
+    }
+  },
+  "liveBrowser": {
+    "publicHttpsEncryptedPairing": true,
+    "tabCounts": [
+      7,
+      0,
+      0,
+      0,
+      0
+    ],
+    "resumeDownloadBytes": 19914,
+    "letterDownloadBytes": 39826,
+    "pdfSignaturesAndNamedDownloads": true,
+    "rememberedBrowserReload": true,
+    "narrow390pxNoHorizontalOverflow": true,
+    "disconnectClearsDisplayedRecords": true,
+    "realOwnerTrackingMutated": false,
+    "paidSearchStarted": false,
+    "latestPipelineCheck": {
+      "tabCounts": [
+        10,
+        0,
+        0,
+        0,
+        0
+      ],
+      "newLetterPages": 1,
+      "closingAndSignOffVerified": true,
+      "runShowsDocumentFailuresAndSourceWarningsSeparately": true
+    }
+  },
+  "limits": [
+    "One active web browser; separate phone room remains independent.",
+    "Mac must be on and logged in; FileVault cold unlock remains required.",
+    "No separate physical laptop/network test; public HTTPS actual browser/Mac transfer verified."
+  ],
+  "sourceSha256": {
+    "web/app.mjs": "a504be93f96944696244c44e25231ecd74a92dfb4439822ec14f610bda01ecba",
+    "web/transport.mjs": "6b366b701903fb1dec00e7e9e435b9b39dc4aa865213fa296e8fa165b9015263",
+    "web/crypto.mjs": "8db4a345b77a2c5c933fdc3e7b1dc43dd5b2f97f7410d89f9bd9e4fe32a7f2d2",
+    "web/index.html": "49e6bb55330cfb4f8d584877d52898ab97854f2d3c0ff04688e6a85294f53bde",
+    "web/style.css": "33a2ddebb9afb3f06d03b2e435191d7baede138c0053d34fde84ec7de770b71f",
+    "jobs/lib/packets/web-bridge.mjs": "6ce0da8eaf0e70ca81f32a8ccc4674dee732bc5f47ac27e4c98a59962711db34",
+    "jobs/lib/packets/web-assets.mjs": "09cd48fd346775c02e604a008b6f5605380d948c3bad0d87c7bdb470287a187f",
+    "jobs/lib/packets/mobile-server.mjs": "2db47f61fddd7187b0f99c1bc14d5699846beded41e9f3475a3f90206508e672",
+    "mac/relay/src/web.js": "946766b22b2428199e5813a2658485c87ced91c495b49fd6f30993b5eb1583df",
+    "mac/relay/src/index.js": "a31e6635bb2f1957dd892dfb114aa52f92df09a1bb9caf4d8bb31d883f5391c5",
+    "mac/companion/packet_bridge.py": "c77817f9a04495d9a9490e539e8d37444d4aacac09ab272a321298dc71963f9b"
+  },
+  "syncVerification": {
+    "realPhoneBridgeAndWebApiWithIsolatedStore": true,
+    "websiteToPhone": true,
+    "phoneToWebsite": true,
+    "staleWritesDoNotOverwriteNewerNotes": true,
+    "phonePushContainsWebsiteChange": true,
+    "reconnectKeepsSavedState": true,
+    "browserFocusCatchUpWithoutIntervalPolling": true,
+    "realOwnerTrackingMutated": false
+  }
+}

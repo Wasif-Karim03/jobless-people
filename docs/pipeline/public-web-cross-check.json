@@ -1,0 +1,77 @@
+{
+  "validatedAt": "2026-11-13T00:25:56.295479+00:00",
+  "tests": {
+    "jobs": {
+      "passed": 2379,
+      "failed": 0
+    },
+    "mac": {
+      "passed": 126,
+      "failed": 0
+    },
+    "iphoneSimulator": {
+      "passed": 33,
+      "failed": 0
+    },
+    "relay": {
+      "passed": 16,
+      "failed": 0
+    },
+    "browserTransportRegression": {
+      "passed": 3,
+      "failed": 0,
+      "includedInJobsTotal": true
+    }
+  },
+  "publicBrowser": {
+    "url": "https://your-relay.your-subdomain.workers.dev/web/",
+    "cards": 10,
+    "tabs": [
+      "10",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "pdfs": [
+      {
+        "kind": "R\u00e9sum\u00e9",
+        "bytes": 19898,
+        "validHeader": true
+      },
+      {
+        "kind": "Cover letter",
+        "bytes": 77588,
+        "validHeader": true
+      }
+    ],
+    "rememberedReload": true,
+    "horizontalOverflow": false,
+    "expiredSessionPrompts": "Your saved session needs renewal. Paste the private connection code from your Mac.",
+    "disconnectClearsCards": true,
+    "remainsDisconnected": true,
+    "employerActions": 0
+  },
+  "canonicalStore": {
+    "reviewedPackets": 10,
+    "verifiedManifests": 20,
+    "verifiedPdfHashes": 20,
+    "pendingSelectedRepairs": 0,
+    "activeRuns": 0,
+    "latestRunStatus": "completed"
+  },
+  "workerVersion": "c43d9135-d120-4c28-87a7-704231feb329",
+  "sourceSha256": {
+    "web/app.mjs": "fd6d52012d7c090b2436371d35a127b51d4b2b344875d39a2b09848e40a1fc68",
+    "web/transport.mjs": "3409039a95704a77a01c79d8d7a8490bc02218d311a410d34d393c9555836fc0",
+    "mac/relay/src/web.js": "cdf36d4983697e473a12efccc7bca23833825f3c885c4477f126587ad89c1b79",
+    "mac/relay/test/web.test.mjs": "0cf1ee8d73780d30a502b63051316243f09b420e48c83f891cbc568ec146869d",
+    "jobs/tests/packet-web-transport.test.mjs": "97a0446a5b7bc08f41bbfc8ef60be037fe2f984d36800325b44167ca2906e63f"
+  },
+  "limits": [
+    "No separate physical laptop/network used for public HTTPS test.",
+    "No employer actions, owner tracking mutations or paid search initiated by this audit.",
+    "Existing compiler and Python resource warnings remain; suites passed.",
+    "Mac must be online and logged in; FileVault cold restart needs unlock."
+  ]
+}

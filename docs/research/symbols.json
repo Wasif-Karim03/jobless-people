@@ -1,0 +1,3559 @@
+[
+  {
+    "repo": "speedyapply/JobSpy",
+    "path": "jobspy/__init__.py",
+    "ref": "68b88d6909a2342ad75fbb945c4204a3a7ed6665",
+    "symbols": [
+      {
+        "name": "scrape_jobs",
+        "line": 61,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "scrape_site",
+        "line": 115,
+        "kind": "FunctionDef"
+      }
+    ]
+  },
+  {
+    "repo": "speedyapply/JobSpy",
+    "path": "jobspy/model.py",
+    "ref": "68b88d6909a2342ad75fbb945c4204a3a7ed6665",
+    "symbols": [
+      {
+        "name": "JobType",
+        "line": 19,
+        "kind": "ClassDef"
+      },
+      {
+        "name": "Country",
+        "line": 30,
+        "kind": "ClassDef"
+      },
+      {
+        "name": "Location",
+        "line": 111,
+        "kind": "ClassDef"
+      },
+      {
+        "name": "CompensationInterval",
+        "line": 131,
+        "kind": "ClassDef"
+      },
+      {
+        "name": "Compensation",
+        "line": 142,
+        "kind": "ClassDef"
+      },
+      {
+        "name": "DescriptionFormat",
+        "line": 149,
+        "kind": "ClassDef"
+      },
+      {
+        "name": "JobPost",
+        "line": 155,
+        "kind": "ClassDef"
+      },
+      {
+        "name": "Site",
+        "line": 231,
+        "kind": "ClassDef"
+      },
+      {
+        "name": "ScraperInput",
+        "line": 243,
+        "kind": "ClassDef"
+      },
+      {
+        "name": "Scraper",
+        "line": 283,
+        "kind": "ClassDef"
+      },
+      {
+        "name": "_missing_",
+        "line": 95,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "display_location",
+        "line": 116,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "_row",
+        "line": 194,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "annualised",
+        "line": 214,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "_one_or_several",
+        "line": 273,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "_merge_linkedin_fetch_description",
+        "line": 277,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "__init__",
+        "line": 284,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "fail",
+        "line": 289,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "warn",
+        "line": 293,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "scrape",
+        "line": 298,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "text",
+        "line": 195,
+        "kind": "FunctionDef"
+      }
+    ]
+  },
+  {
+    "repo": "speedyapply/JobSpy",
+    "path": "jobspy/indeed/__init__.py",
+    "ref": "68b88d6909a2342ad75fbb945c4204a3a7ed6665",
+    "symbols": [
+      {
+        "name": "Indeed",
+        "line": 39,
+        "kind": "ClassDef"
+      },
+      {
+        "name": "scrape",
+        "line": 42,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "_build_query",
+        "line": 105,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "_build_filters",
+        "line": 127,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "_process_job",
+        "line": 163,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "attribute",
+        "line": 128,
+        "kind": "FunctionDef"
+      }
+    ]
+  },
+  {
+    "repo": "speedyapply/JobSpy",
+    "path": "jobspy/linkedin/__init__.py",
+    "ref": "68b88d6909a2342ad75fbb945c4204a3a7ed6665",
+    "symbols": [
+      {
+        "name": "LinkedIn",
+        "line": 45,
+        "kind": "ClassDef"
+      },
+      {
+        "name": "scrape",
+        "line": 49,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "_search_params",
+        "line": 114,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "_process_job",
+        "line": 129,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "_parse_salary",
+        "line": 168,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "_guess_salary",
+        "line": 185,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "_fetch_details",
+        "line": 210,
+        "kind": "FunctionDef"
+      }
+    ]
+  },
+  {
+    "repo": "speedyapply/JobSpy",
+    "path": "jobspy/records.py",
+    "ref": "68b88d6909a2342ad75fbb945c4204a3a7ed6665",
+    "symbols": [
+      {
+        "name": "records",
+        "line": 20,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "dumps",
+        "line": 27,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "lines",
+        "line": 31,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "save_path",
+        "line": 35,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "save",
+        "line": 41,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "commas",
+        "line": 53,
+        "kind": "FunctionDef"
+      }
+    ]
+  },
+  {
+    "repo": "DaKheera47/job-ops",
+    "path": "LICENSE",
+    "ref": "7fac74fc709aa64ba7b590042757101e39c5ec60",
+    "symbols": [
+      {
+        "name": "of",
+        "line": 312,
+        "kind": "lexical candidate"
+      }
+    ]
+  },
+  {
+    "repo": "DaKheera47/job-ops",
+    "path": "orchestrator/src/server/pipeline/orchestrator.ts",
+    "ref": "7fac74fc709aa64ba7b590042757101e39c5ec60",
+    "symbols": [
+      {
+        "name": "parseProjectIdsCsv",
+        "line": 79,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "getPipelineScopeKey",
+        "line": 114,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "getPipelineState",
+        "line": 118,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "parseWorkplaceTypes",
+        "line": 137,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "resolveLocationIntent",
+        "line": 153,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "hiringCafeSearchState",
+        "line": 187,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "getPendingChallenges",
+        "line": 204,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "beginPipelineChallengeSolve",
+        "line": 211,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "skipPipelineChallengeSearch",
+        "line": 233,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "resolvePipelineChallenge",
+        "line": 261,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "resumePipelineScoring",
+        "line": 289,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "PipelineCancelledError",
+        "line": 299,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "ensureNotCancelled",
+        "line": 306,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "mergeRetriedJobs",
+        "line": 312,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "runPipeline",
+        "line": 345,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "summarizeJob",
+        "line": 735,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "reserveTailoringUsage",
+        "line": 747,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "settleTailoringUsage",
+        "line": 752,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "refundTailoringUsage",
+        "line": 760,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "generateFinalPdf",
+        "line": 914,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "reservePdfUsage",
+        "line": 928,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "settlePdfUsage",
+        "line": 933,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "refundPdfUsage",
+        "line": 941,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "processJob",
+        "line": 1114,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "getPipelineStatus",
+        "line": 1138,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "requestPipelineCancel",
+        "line": 1142,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "isPipelineCancelRequested",
+        "line": 1186,
+        "kind": "lexical candidate"
+      }
+    ]
+  },
+  {
+    "repo": "DaKheera47/job-ops",
+    "path": "orchestrator/src/server/pipeline/steps/score-jobs.ts",
+    "ref": "7fac74fc709aa64ba7b590042757101e39c5ec60",
+    "symbols": [
+      {
+        "name": "scoreJobsStep",
+        "line": 27,
+        "kind": "lexical candidate"
+      }
+    ]
+  },
+  {
+    "repo": "DaKheera47/job-ops",
+    "path": "orchestrator/src/server/services/scorer.ts",
+    "ref": "7fac74fc709aa64ba7b590042757101e39c5ec60",
+    "symbols": [
+      {
+        "name": "LlmNotConfiguredError",
+        "line": 23,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "ScoringUnavailableError",
+        "line": 35,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "isSalaryMissing",
+        "line": 221,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "applySalaryPenalty",
+        "line": 233,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "scoreJobSuitability",
+        "line": 266,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "parseJsonFromContent",
+        "line": 390,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "buildScoringPrompt",
+        "line": 484,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "sanitizeProfileForPrompt",
+        "line": 514,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "sanitizeBasics",
+        "line": 599,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "sanitizeItems",
+        "line": 604,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "collectSectionItems",
+        "line": 615,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "sanitizeCvItem",
+        "line": 641,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "pickDefined",
+        "line": 659,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "isVisibleCvItem",
+        "line": 670,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "isRecord",
+        "line": 676,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "scoreAndRankJobs",
+        "line": 683,
+        "kind": "lexical candidate"
+      }
+    ]
+  },
+  {
+    "repo": "DaKheera47/job-ops",
+    "path": "orchestrator/src/server/services/ghostwriter.ts",
+    "ref": "7fac74fc709aa64ba7b590042757101e39c5ec60",
+    "symbols": [
+      {
+        "name": "getPositiveIntEnv",
+        "line": 56,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "getCapabilityTimeoutMs",
+        "line": 64,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "estimateTokenCount",
+        "line": 88,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "chunkText",
+        "line": 93,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "isRunningRunUniqueConstraintError",
+        "line": 104,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "resolveLlmRuntimeSettings",
+        "line": 112,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "buildConversationMessages",
+        "line": 116,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "reserveGhostwriterUsageForThread",
+        "line": 183,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "settleGhostwriterUsage",
+        "line": 195,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "refundGhostwriterUsage",
+        "line": 207,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "resolveOpenRouterModelsUrl",
+        "line": 215,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "buildOpenRouterCapabilityCacheKey",
+        "line": 221,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "getOpenRouterImageCapabilityReason",
+        "line": 229,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "imageInputCapabilityReason",
+        "line": 292,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "buildUserPromptContent",
+        "line": 383,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "resolveAndValidateImageInput",
+        "line": 406,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "ensureJobThread",
+        "line": 422,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "validateSelectedContextIdsForJob",
+        "line": 434,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "validateSelectedNoteIdsForJob",
+        "line": 476,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "validateSelectedEmailIdsForJob",
+        "line": 493,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "validateSelectedDocumentIdsForJob",
+        "line": 510,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "updateThreadContext",
+        "line": 559,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "createThread",
+        "line": 596,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "listThreads",
+        "line": 603,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "updateContextForJob",
+        "line": 608,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "buildBranchInfoForPath",
+        "line": 630,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "listMessages",
+        "line": 649,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "listMessagesForJob",
+        "line": 665,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "runAssistantReply",
+        "line": 688,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "sendMessage",
+        "line": 967,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "sendMessageForJob",
+        "line": 1057,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "regenerateMessage",
+        "line": 1079,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "regenerateMessageForJob",
+        "line": 1181,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "editMessage",
+        "line": 1201,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "editMessageForJob",
+        "line": 1305,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "switchBranch",
+        "line": 1329,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "switchBranchForJob",
+        "line": 1363,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "cancelRun",
+        "line": 1375,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "resetConversationForJob",
+        "line": 1416,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "cancelRunForJob",
+        "line": 1449,
+        "kind": "lexical candidate"
+      }
+    ]
+  },
+  {
+    "repo": "DaKheera47/job-ops",
+    "path": "docs-site/docs/features/ghostwriter.md",
+    "ref": "7fac74fc709aa64ba7b590042757101e39c5ec60",
+    "symbols": []
+  },
+  {
+    "repo": "feder-cr/Jobs_Applier_AI_Agent",
+    "path": "src/aihawk/apply.py",
+    "ref": "1488dcd824694123a194aa18d6b81a6c556d66c4",
+    "symbols": [
+      {
+        "name": "verify_system",
+        "line": 164,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "Browser",
+        "line": 170,
+        "kind": "ClassDef"
+      },
+      {
+        "name": "tool_text",
+        "line": 174,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "Outcome",
+        "line": 179,
+        "kind": "ClassDef"
+      },
+      {
+        "name": "instructions",
+        "line": 189,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "_images",
+        "line": 197,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "_page",
+        "line": 209,
+        "kind": "AsyncFunctionDef"
+      },
+      {
+        "name": "_keep_latest_picture",
+        "line": 219,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "_blocked",
+        "line": 227,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "_Call",
+        "line": 233,
+        "kind": "ClassDef"
+      },
+      {
+        "name": "_Watch",
+        "line": 239,
+        "kind": "ClassDef"
+      },
+      {
+        "name": "_not_one",
+        "line": 305,
+        "kind": "AsyncFunctionDef"
+      },
+      {
+        "name": "fill_form",
+        "line": 320,
+        "kind": "AsyncFunctionDef"
+      },
+      {
+        "name": "_where",
+        "line": 371,
+        "kind": "AsyncFunctionDef"
+      },
+      {
+        "name": "_settled",
+        "line": 384,
+        "kind": "AsyncFunctionDef"
+      },
+      {
+        "name": "_address_now",
+        "line": 397,
+        "kind": "AsyncFunctionDef"
+      },
+      {
+        "name": "_judge",
+        "line": 404,
+        "kind": "AsyncFunctionDef"
+      },
+      {
+        "name": "submit_and_verify",
+        "line": 410,
+        "kind": "AsyncFunctionDef"
+      },
+      {
+        "name": "_Traced",
+        "line": 457,
+        "kind": "ClassDef"
+      },
+      {
+        "name": "_secrets_in",
+        "line": 481,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "run_on_page",
+        "line": 486,
+        "kind": "AsyncFunctionDef"
+      },
+      {
+        "name": "_open_browser",
+        "line": 527,
+        "kind": "AsyncFunctionDef"
+      },
+      {
+        "name": "server_parameters",
+        "line": 544,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "_server",
+        "line": 558,
+        "kind": "AsyncFunctionDef"
+      },
+      {
+        "name": "apply_to_job",
+        "line": 575,
+        "kind": "AsyncFunctionDef"
+      },
+      {
+        "name": "site_of",
+        "line": 606,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "_account_line",
+        "line": 611,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "_is_mailbox",
+        "line": 620,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "mail_provider",
+        "line": 625,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "signed_in",
+        "line": 630,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "sign_in",
+        "line": 635,
+        "kind": "AsyncFunctionDef"
+      },
+      {
+        "name": "call_tool",
+        "line": 171,
+        "kind": "AsyncFunctionDef"
+      },
+      {
+        "name": "__init__",
+        "line": 243,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "talked",
+        "line": 248,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "turn",
+        "line": 253,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "one_visit_too_many",
+        "line": 257,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "saw",
+        "line": 266,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "_repeats",
+        "line": 270,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "after",
+        "line": 280,
+        "kind": "AsyncFunctionDef"
+      },
+      {
+        "name": "_stuck",
+        "line": 295,
+        "kind": "AsyncFunctionDef"
+      },
+      {
+        "name": "__init__",
+        "line": 460,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "_hide",
+        "line": 464,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "note",
+        "line": 469,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "call_tool",
+        "line": 473,
+        "kind": "AsyncFunctionDef"
+      }
+    ]
+  },
+  {
+    "repo": "feder-cr/Jobs_Applier_AI_Agent",
+    "path": "src/aihawk/shortlist.py",
+    "ref": "1488dcd824694123a194aa18d6b81a6c556d66c4",
+    "symbols": [
+      {
+        "name": "question",
+        "line": 27,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "score",
+        "line": 35,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "fits",
+        "line": 40,
+        "kind": "AsyncFunctionDef"
+      },
+      {
+        "name": "groups",
+        "line": 58,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "too_large",
+        "line": 76,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "_read",
+        "line": 83,
+        "kind": "AsyncFunctionDef"
+      },
+      {
+        "name": "request_body",
+        "line": 104,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "_question",
+        "line": 111,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "_name",
+        "line": 115,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "_posting",
+        "line": 119,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "_verdict",
+        "line": 123,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "read",
+        "line": 47,
+        "kind": "AsyncFunctionDef"
+      }
+    ]
+  },
+  {
+    "repo": "feder-cr/Jobs_Applier_AI_Agent",
+    "path": "src/aihawk/store.py",
+    "ref": "1488dcd824694123a194aa18d6b81a6c556d66c4",
+    "symbols": [
+      {
+        "name": "Proof",
+        "line": 94,
+        "kind": "ClassDef"
+      },
+      {
+        "name": "Sent",
+        "line": 106,
+        "kind": "ClassDef"
+      },
+      {
+        "name": "Stored",
+        "line": 118,
+        "kind": "ClassDef"
+      },
+      {
+        "name": "_now",
+        "line": 127,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "safe_name",
+        "line": 131,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "sent_word",
+        "line": 136,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "said",
+        "line": 140,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "inert",
+        "line": 145,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "write_applied",
+        "line": 149,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "Store",
+        "line": 161,
+        "kind": "ClassDef"
+      },
+      {
+        "name": "__init__",
+        "line": 162,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "_by_address",
+        "line": 189,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "_rekey",
+        "line": 206,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "close",
+        "line": 225,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "add",
+        "line": 228,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "add_all",
+        "line": 232,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "_job",
+        "line": 252,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "_stored",
+        "line": 256,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "sent",
+        "line": 260,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "_proof",
+        "line": 267,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "get",
+        "line": 270,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "with_status",
+        "line": 274,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "all",
+        "line": 279,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "account",
+        "line": 290,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "set_account",
+        "line": 295,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "accounts",
+        "line": 302,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "answers",
+        "line": 306,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "_at_rest",
+        "line": 315,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "answers_text",
+        "line": 319,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "add_answers",
+        "line": 323,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "set_answer",
+        "line": 329,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "set_evidence",
+        "line": 341,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "set_score",
+        "line": 345,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "set_statuses",
+        "line": 352,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "set_description",
+        "line": 356,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "set_status",
+        "line": 360,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "set_cost",
+        "line": 364,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "set_proof",
+        "line": 368,
+        "kind": "FunctionDef"
+      }
+    ]
+  },
+  {
+    "repo": "feder-cr/Jobs_Applier_AI_Agent",
+    "path": "src/aihawk/secret.py",
+    "ref": "1488dcd824694123a194aa18d6b81a6c556d66c4",
+    "symbols": [
+      {
+        "name": "SecretError",
+        "line": 17,
+        "kind": "ClassDef"
+      },
+      {
+        "name": "_key",
+        "line": 21,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "is_sealed",
+        "line": 33,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "seal",
+        "line": 37,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "unseal",
+        "line": 41,
+        "kind": "FunctionDef"
+      }
+    ]
+  },
+  {
+    "repo": "feder-cr/Jobs_Applier_AI_Agent",
+    "path": "src/aihawk/plugins.py",
+    "ref": "1488dcd824694123a194aa18d6b81a6c556d66c4",
+    "symbols": [
+      {
+        "name": "PluginError",
+        "line": 24,
+        "kind": "ClassDef"
+      },
+      {
+        "name": "Plugin",
+        "line": 29,
+        "kind": "ClassDef"
+      },
+      {
+        "name": "parse_plugin",
+        "line": 51,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "_files",
+        "line": 73,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "load_plugins",
+        "line": 84,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "plugin_for",
+        "line": 93,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "always_plugins",
+        "line": 97,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "matches",
+        "line": 36,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "form_url",
+        "line": 40,
+        "kind": "FunctionDef"
+      }
+    ]
+  },
+  {
+    "repo": "GodsScion/Auto_job_applier_linkedIn",
+    "path": "runAiBot.py",
+    "ref": "e0b2401a7a7b333eab0b518e80be5285c3ee85c5",
+    "symbols": [
+      {
+        "name": "StoppedBeforeSubmit",
+        "line": 90,
+        "kind": "ClassDef"
+      },
+      {
+        "name": "UnansweredQuestions",
+        "line": 98,
+        "kind": "ClassDef"
+      },
+      {
+        "name": "fill_visible_input",
+        "line": 152,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "is_logged_in_LN",
+        "line": 164,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "login_LN",
+        "line": 179,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "get_applied_job_ids",
+        "line": 225,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "set_search_location",
+        "line": 242,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "recommended_filter_wait",
+        "line": 264,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "apply_filters",
+        "line": 269,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "get_page_info",
+        "line": 330,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "get_job_main_details",
+        "line": 348,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "find_bad_word",
+        "line": 403,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "label_has",
+        "line": 420,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "work_authorization_answer",
+        "line": 472,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "match_answer_to_option",
+        "line": 489,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "check_blacklist",
+        "line": 527,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "extract_years_of_experience",
+        "line": 552,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "get_job_description",
+        "line": 562,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "upload_resume",
+        "line": 653,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "answer_common_questions",
+        "line": 660,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "answer_questions",
+        "line": 666,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "external_apply",
+        "line": 980,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "follow_company",
+        "line": 1040,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "failed_job",
+        "line": 1054,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "screenshot",
+        "line": 1076,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "submitted_jobs",
+        "line": 1091,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "easy_apply_modal_is_open",
+        "line": 1123,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "discard_job",
+        "line": 1129,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "questions_are_stalled",
+        "line": 1148,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "apply_to_jobs",
+        "line": 1163,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "run",
+        "line": 1472,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "main",
+        "line": 1495,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "_suppressed_dialog",
+        "line": 73,
+        "kind": "FunctionDef"
+      }
+    ]
+  },
+  {
+    "repo": "GodsScion/Auto_job_applier_linkedIn",
+    "path": "modules/ai/prompts.py",
+    "ref": "e0b2401a7a7b333eab0b518e80be5285c3ee85c5",
+    "symbols": []
+  },
+  {
+    "repo": "GodsScion/Auto_job_applier_linkedIn",
+    "path": "config/settings.py",
+    "ref": "e0b2401a7a7b333eab0b518e80be5285c3ee85c5",
+    "symbols": []
+  },
+  {
+    "repo": "AienTech/dossier",
+    "path": "src/lib/ai/fact-guard.ts",
+    "ref": "6773f4886415b0600ec1f40b5367a816a2a74593",
+    "symbols": [
+      {
+        "name": "numberValue",
+        "line": 35,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "numbersIn",
+        "line": 42,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "factSources",
+        "line": 54,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "sourcesFor",
+        "line": 64,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "trimEnd",
+        "line": 99,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "sentenceStarts",
+        "line": 106,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "unverifiedFacts",
+        "line": 117,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "flag",
+        "line": 119,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "guardUnits",
+        "line": 156,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "guardSources",
+        "line": 166,
+        "kind": "lexical candidate"
+      }
+    ]
+  },
+  {
+    "repo": "AienTech/dossier",
+    "path": "src/lib/ai/tasks/tailor-resume.ts",
+    "ref": "6773f4886415b0600ec1f40b5367a816a2a74593",
+    "symbols": [
+      {
+        "name": "resumeUnits",
+        "line": 104,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "bullets",
+        "line": 114,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "bullets",
+        "line": 118,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "profileUnits",
+        "line": 149,
+        "kind": "lexical candidate"
+      }
+    ]
+  },
+  {
+    "repo": "AienTech/dossier",
+    "path": "src/lib/ai/tasks/write-cover-letter.ts",
+    "ref": "6773f4886415b0600ec1f40b5367a816a2a74593",
+    "symbols": [
+      {
+        "name": "normalized",
+        "line": 113,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "recipientFromJob",
+        "line": 121,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "tidyLines",
+        "line": 131,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "withoutFrame",
+        "line": 145,
+        "kind": "lexical candidate"
+      }
+    ]
+  },
+  {
+    "repo": "AienTech/dossier",
+    "path": "src/lib/scoring/jev.ts",
+    "ref": "6773f4886415b0600ec1f40b5367a816a2a74593",
+    "symbols": [
+      {
+        "name": "jevState",
+        "line": 97,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "jevQuestions",
+        "line": 105,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "clamp",
+        "line": 133,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "jevParts",
+        "line": 136,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "level",
+        "line": 142,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "yes",
+        "line": 143,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "jevScore",
+        "line": 177,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "quote",
+        "line": 187,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "jevFit",
+        "line": 207,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "scoreWithJev",
+        "line": 235,
+        "kind": "lexical candidate"
+      }
+    ]
+  },
+  {
+    "repo": "AienTech/dossier",
+    "path": "src/lib/scoring/scorers.ts",
+    "ref": "6773f4886415b0600ec1f40b5367a816a2a74593",
+    "symbols": []
+  },
+  {
+    "repo": "srbhr/Resume-Matcher",
+    "path": "apps/backend/app/services/ats.py",
+    "ref": "950b700b3cc84ba8543e954d4212d7c375b09a27",
+    "symbols": [
+      {
+        "name": "_extract_all_text",
+        "line": 74,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "_title_tokens",
+        "line": 92,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "_is_section_visible",
+        "line": 101,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "_rendered_content",
+        "line": 109,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "_compute_skills_coverage",
+        "line": 139,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "compute_title_match",
+        "line": 174,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "_collect_date_strings",
+        "line": 208,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "compute_date_consistency",
+        "line": 224,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "compute_section_completeness",
+        "line": 243,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "_in_posting_order",
+        "line": 277,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "_generate_recommendations",
+        "line": 291,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "compute_ats_score",
+        "line": 349,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "_walk",
+        "line": 78,
+        "kind": "FunctionDef"
+      }
+    ]
+  },
+  {
+    "repo": "srbhr/Resume-Matcher",
+    "path": "apps/backend/app/services/resume_preservation.py",
+    "ref": "950b700b3cc84ba8543e954d4212d7c375b09a27",
+    "symbols": [
+      {
+        "name": "_normalized",
+        "line": 62,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "_identity",
+        "line": 66,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "_field_identity",
+        "line": 76,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "_matching_source_index",
+        "line": 81,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "_tokens",
+        "line": 127,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "_similarity",
+        "line": 135,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "_is_date_like_number",
+        "line": 153,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "_novel_numbers",
+        "line": 173,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "_normalized_candidate_rows",
+        "line": 219,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "_best_source_row",
+        "line": 245,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "_merge_description_rows",
+        "line": 259,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "_description_contract_preserved",
+        "line": 331,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "_merge_entries",
+        "line": 374,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "_merge_additional",
+        "line": 453,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "_merge_custom_sections",
+        "line": 502,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "finalize_ai_resume",
+        "line": 537,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "_entry_map",
+        "line": 591,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "_protected_field_changed",
+        "line": 602,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "_entry_bucket_violation",
+        "line": 612,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "validate_confirmed_resume",
+        "line": 643,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "_grounding_warning",
+        "line": 752,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "_entry_grounding_warnings",
+        "line": 756,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "grounding_review_warnings",
+        "line": 847,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "numeric_claims",
+        "line": 174,
+        "kind": "FunctionDef"
+      }
+    ]
+  },
+  {
+    "repo": "srbhr/Resume-Matcher",
+    "path": "apps/backend/app/services/writing_loop.py",
+    "ref": "950b700b3cc84ba8543e954d4212d7c375b09a27",
+    "symbols": [
+      {
+        "name": "WritingLoopResult",
+        "line": 46,
+        "kind": "ClassDef"
+      },
+      {
+        "name": "_validate_critique",
+        "line": 51,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "_validate_rewrite",
+        "line": 69,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "critique_writing",
+        "line": 77,
+        "kind": "AsyncFunctionDef"
+      },
+      {
+        "name": "rewrite_writing",
+        "line": 109,
+        "kind": "AsyncFunctionDef"
+      },
+      {
+        "name": "_known_terms",
+        "line": 149,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "_problems",
+        "line": 156,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "run_writing_loop",
+        "line": 169,
+        "kind": "AsyncFunctionDef"
+      },
+      {
+        "name": "finalized_writing_report",
+        "line": 276,
+        "kind": "FunctionDef"
+      }
+    ]
+  },
+  {
+    "repo": "srbhr/Resume-Matcher",
+    "path": "apps/backend/app/services/writing_quality.py",
+    "ref": "950b700b3cc84ba8543e954d4212d7c375b09a27",
+    "symbols": [
+      {
+        "name": "_is_bullet",
+        "line": 58,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "iter_writing_units",
+        "line": 64,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "path_for_original",
+        "line": 85,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "_excerpt",
+        "line": 102,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "_first_word",
+        "line": 107,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "_entry_key",
+        "line": 112,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "check_writing",
+        "line": 116,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "writing_score",
+        "line": 168,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "writing_report",
+        "line": 187,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "hard_paths",
+        "line": 193,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "_starts_sentence",
+        "line": 198,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "_fact_tokens",
+        "line": 213,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "_word_set",
+        "line": 227,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "fact_violations",
+        "line": 231,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "scrub_em_dashes",
+        "line": 281,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "add",
+        "line": 124,
+        "kind": "FunctionDef"
+      }
+    ]
+  },
+  {
+    "repo": "srbhr/Resume-Matcher",
+    "path": "apps/backend/app/services/keyword_forcing.py",
+    "ref": "950b700b3cc84ba8543e954d4212d7c375b09a27",
+    "symbols": [
+      {
+        "name": "_validate_placement",
+        "line": 37,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "_propose",
+        "line": 45,
+        "kind": "AsyncFunctionDef"
+      },
+      {
+        "name": "_skills",
+        "line": 76,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "_verified_changes",
+        "line": 82,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "keyword_placements",
+        "line": 136,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "force_keywords",
+        "line": 158,
+        "kind": "AsyncFunctionDef"
+      }
+    ]
+  },
+  {
+    "repo": "xitanggg/open-resume",
+    "path": "src/app/lib/parse-resume-from-pdf/index.ts",
+    "ref": "4f8255a2c763479837f69f1dccf2a3338730cd79",
+    "symbols": [
+      {
+        "name": "parseResumeFromPdf",
+        "line": 11,
+        "kind": "lexical candidate"
+      }
+    ]
+  },
+  {
+    "repo": "xitanggg/open-resume",
+    "path": "src/app/lib/parse-resume-from-pdf/group-text-items-into-lines.ts",
+    "ref": "4f8255a2c763479837f69f1dccf2a3338730cd79",
+    "symbols": [
+      {
+        "name": "shouldAddSpaceBetweenText",
+        "line": 61,
+        "kind": "lexical candidate"
+      }
+    ]
+  },
+  {
+    "repo": "xitanggg/open-resume",
+    "path": "src/app/lib/parse-resume-from-pdf/extract-resume-from-sections/lib/feature-scoring-system.ts",
+    "ref": "4f8255a2c763479837f69f1dccf2a3338730cd79",
+    "symbols": []
+  },
+  {
+    "repo": "xitanggg/open-resume",
+    "path": "src/app/components/Resume/ResumePDF/index.tsx",
+    "ref": "4f8255a2c763479837f69f1dccf2a3338730cd79",
+    "symbols": []
+  },
+  {
+    "repo": "rendercv/rendercv",
+    "path": "src/rendercv/renderer/__init__.py",
+    "ref": "1d4b87bc427e4cf61c0ef49623c971b0e2224708",
+    "symbols": []
+  },
+  {
+    "repo": "rendercv/rendercv",
+    "path": "src/rendercv/renderer/pdf_png.py",
+    "ref": "1d4b87bc427e4cf61c0ef49623c971b0e2224708",
+    "symbols": [
+      {
+        "name": "generate_pdf",
+        "line": 17,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "generate_png",
+        "line": 48,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "copy_photo_next_to_typst_file",
+        "line": 95,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "read_version_from_typst_toml",
+        "line": 116,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "install_bundled_typst_package",
+        "line": 137,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "get_package_path",
+        "line": 165,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "get_typst_compiler",
+        "line": 206,
+        "kind": "FunctionDef"
+      }
+    ]
+  },
+  {
+    "repo": "rendercv/rendercv",
+    "path": "src/rendercv/renderer/typst.py",
+    "ref": "1d4b87bc427e4cf61c0ef49623c971b0e2224708",
+    "symbols": [
+      {
+        "name": "generate_typst",
+        "line": 9,
+        "kind": "FunctionDef"
+      }
+    ]
+  },
+  {
+    "repo": "rendercv/rendercv",
+    "path": "src/rendercv/schema/models/cv/cv.py",
+    "ref": "1d4b87bc427e4cf61c0ef49623c971b0e2224708",
+    "symbols": [
+      {
+        "name": "Cv",
+        "line": 31,
+        "kind": "ClassDef"
+      },
+      {
+        "name": "rendercv_sections",
+        "line": 129,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "capture_input_order",
+        "line": 144,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "validate_list_or_scalar_fields",
+        "line": 179,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "serialize_phone",
+        "line": 232,
+        "kind": "FunctionDef"
+      }
+    ]
+  },
+  {
+    "repo": "rendercv/rendercv",
+    "path": "docs/ats_compatibility.md",
+    "ref": "1d4b87bc427e4cf61c0ef49623c971b0e2224708",
+    "symbols": []
+  },
+  {
+    "repo": "reactive-resume/reactive-resume",
+    "path": "packages/schema/src/resume/data.ts",
+    "ref": "fed8ab5aa02248b6d2198757d4608cf6a700aedf",
+    "symbols": []
+  },
+  {
+    "repo": "reactive-resume/reactive-resume",
+    "path": "packages/resume/src/ats-pdf/score.ts",
+    "ref": "fed8ab5aa02248b6d2198757d4608cf6a700aedf",
+    "symbols": [
+      {
+        "name": "clamp",
+        "line": 19,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "scoreChecks",
+        "line": 41,
+        "kind": "lexical candidate"
+      }
+    ]
+  },
+  {
+    "repo": "reactive-resume/reactive-resume",
+    "path": "packages/ai/src/resume/extraction-template.ts",
+    "ref": "fed8ab5aa02248b6d2198757d4608cf6a700aedf",
+    "symbols": [
+      {
+        "name": "buildAiExtractionTemplate",
+        "line": 92,
+        "kind": "lexical candidate"
+      }
+    ]
+  },
+  {
+    "repo": "reactive-resume/reactive-resume",
+    "path": "packages/resume/src/cover-letter.ts",
+    "ref": "fed8ab5aa02248b6d2198757d4608cf6a700aedf",
+    "symbols": [
+      {
+        "name": "copyCoverLetterStyle",
+        "line": 6,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "initialCoverLetterLocale",
+        "line": 16,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "createCoverLetterResumeData",
+        "line": 28,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "detachEmbeddedLetters",
+        "line": 71,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "coverLetterTextToHtml",
+        "line": 96,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "greetingName",
+        "line": 112,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "defaultCoverLetterSignOff",
+        "line": 142,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "composeCoverLetter",
+        "line": 150,
+        "kind": "lexical candidate"
+      }
+    ]
+  },
+  {
+    "repo": "mcmespinaa/job-application-toolkit",
+    "path": "plugins/job-application/skills/job-application/SKILL.md",
+    "ref": "6de21fa6273af75c62916dda8194a6f061069c8f",
+    "symbols": []
+  },
+  {
+    "repo": "mcmespinaa/job-application-toolkit",
+    "path": "plugins/job-application/skills/slop-proof/SKILL.md",
+    "ref": "6de21fa6273af75c62916dda8194a6f061069c8f",
+    "symbols": []
+  },
+  {
+    "repo": "mcmespinaa/job-application-toolkit",
+    "path": "plugins/job-application/templates/00_master/experience-bank.md",
+    "ref": "6de21fa6273af75c62916dda8194a6f061069c8f",
+    "symbols": []
+  },
+  {
+    "repo": "mcmespinaa/job-application-toolkit",
+    "path": "plugins/job-application/templates/00_master/voice.md",
+    "ref": "6de21fa6273af75c62916dda8194a6f061069c8f",
+    "symbols": []
+  },
+  {
+    "repo": "Waaangjl/resume-tailor",
+    "path": "tailor.py",
+    "ref": "975f7229e1cbc7c3ea8cee92e1e15a173f3ddf74",
+    "symbols": [
+      {
+        "name": "_load_yaml",
+        "line": 45,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "load_config",
+        "line": 50,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "load_profile",
+        "line": 54,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "_resolve_path",
+        "line": 62,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "get_style_guide",
+        "line": 89,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "tailor_resume",
+        "line": 110,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "_expand_info",
+        "line": 125,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "_classify_fit",
+        "line": 135,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "_refit_call",
+        "line": 167,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "tailor_with_fit",
+        "line": 175,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "load_stories",
+        "line": 219,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "pick_story",
+        "line": 226,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "draft_stories",
+        "line": 242,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "generate_cover_letter",
+        "line": 273,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "_build_diffs",
+        "line": 313,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "_build_cover_letter",
+        "line": 329,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "main",
+        "line": 340,
+        "kind": "FunctionDef"
+      }
+    ]
+  },
+  {
+    "repo": "Waaangjl/resume-tailor",
+    "path": "prompts.py",
+    "ref": "975f7229e1cbc7c3ea8cee92e1e15a173f3ddf74",
+    "symbols": []
+  },
+  {
+    "repo": "Waaangjl/resume-tailor",
+    "path": "build.py",
+    "ref": "975f7229e1cbc7c3ea8cee92e1e15a173f3ddf74",
+    "symbols": [
+      {
+        "name": "JDMeta",
+        "line": 20,
+        "kind": "ClassDef"
+      },
+      {
+        "name": "extract_jd_meta",
+        "line": 25,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "output_folder",
+        "line": 39,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "_slugify",
+        "line": 49,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "_find_latex",
+        "line": 56,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "_compile_tex",
+        "line": 77,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "compile_pdf",
+        "line": 108,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "pdf_metrics",
+        "line": 124,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "compile_and_measure",
+        "line": 146,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "strip_tex_fence",
+        "line": 161,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "make_diff",
+        "line": 179,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "_tex_to_plain",
+        "line": 193,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "_inline_word_diff",
+        "line": 293,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "_classify",
+        "line": 310,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "_wrap_line",
+        "line": 327,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "_render_body",
+        "line": 336,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "make_html_diff",
+        "line": 386,
+        "kind": "FunctionDef"
+      }
+    ]
+  },
+  {
+    "repo": "Waaangjl/resume-tailor",
+    "path": "llm.py",
+    "ref": "975f7229e1cbc7c3ea8cee92e1e15a173f3ddf74",
+    "symbols": [
+      {
+        "name": "LLMError",
+        "line": 12,
+        "kind": "ClassDef"
+      },
+      {
+        "name": "call",
+        "line": 16,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "_claude_cli",
+        "line": 23,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "_litellm",
+        "line": 34,
+        "kind": "FunctionDef"
+      }
+    ]
+  },
+  {
+    "repo": "Waaangjl/resume-tailor",
+    "path": "story_bank.example.yaml",
+    "ref": "975f7229e1cbc7c3ea8cee92e1e15a173f3ddf74",
+    "symbols": []
+  },
+  {
+    "repo": "firecrawl/fire-enrich",
+    "path": "app/api/enrich/route.ts",
+    "ref": "4ce8ba2fcf8a65578208e2caa729b47bca0ab5ac",
+    "symbols": [
+      {
+        "name": "POST",
+        "line": 13,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "processRow",
+        "line": 110,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "DELETE",
+        "line": 307,
+        "kind": "lexical candidate"
+      }
+    ]
+  },
+  {
+    "repo": "firecrawl/fire-enrich",
+    "path": "lib/agent-architecture/orchestrator.ts",
+    "ref": "4ce8ba2fcf8a65578208e2caa729b47bca0ab5ac",
+    "symbols": [
+      {
+        "name": "AgentOrchestrator",
+        "line": 7,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "matchesDomain",
+        "line": 1868,
+        "kind": "lexical candidate"
+      }
+    ]
+  },
+  {
+    "repo": "firecrawl/fire-enrich",
+    "path": "lib/strategies/agent-enrichment-strategy.ts",
+    "ref": "4ce8ba2fcf8a65578208e2caa729b47bca0ab5ac",
+    "symbols": [
+      {
+        "name": "AgentEnrichmentStrategy",
+        "line": 5,
+        "kind": "lexical candidate"
+      }
+    ]
+  },
+  {
+    "repo": "firecrawl/fire-enrich",
+    "path": "lib/config/enrichment.ts",
+    "ref": "4ce8ba2fcf8a65578208e2caa729b47bca0ab5ac",
+    "symbols": []
+  },
+  {
+    "repo": "romit-23/jobapply",
+    "path": "jobapply/graph.py",
+    "ref": "de37ea55b566d076433d41d84f4f1f186b8c724c",
+    "symbols": [
+      {
+        "name": "route_start",
+        "line": 16,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "route_after_dedupe",
+        "line": 20,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "route_after_process",
+        "line": 24,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "build_workflow",
+        "line": 28,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "compile_app",
+        "line": 48,
+        "kind": "FunctionDef"
+      }
+    ]
+  },
+  {
+    "repo": "romit-23/jobapply",
+    "path": "jobapply/agents/resume_tailor.py",
+    "ref": "de37ea55b566d076433d41d84f4f1f186b8c724c",
+    "symbols": [
+      {
+        "name": "_format_profile_dates",
+        "line": 62,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "_contact_from_profile",
+        "line": 76,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "_contact_line_from_profile",
+        "line": 95,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "_education_from_profile",
+        "line": 119,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "_experience_from_profile",
+        "line": 143,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "_projects_from_profile",
+        "line": 164,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "_non_blank_experience",
+        "line": 177,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "_non_blank_projects",
+        "line": 193,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "_pair_experience",
+        "line": 203,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "_pair_projects",
+        "line": 235,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "_TailoredBullets",
+        "line": 263,
+        "kind": "ClassDef"
+      },
+      {
+        "name": "tailor_resume",
+        "line": 311,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "_tailor_with_profile",
+        "line": 351,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "_request_tailored_bullets",
+        "line": 392,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "_legacy_tailor_via_llm",
+        "line": 477,
+        "kind": "FunctionDef"
+      }
+    ]
+  },
+  {
+    "repo": "romit-23/jobapply",
+    "path": "jobapply/agents/cover_letter.py",
+    "ref": "de37ea55b566d076433d41d84f4f1f186b8c724c",
+    "symbols": [
+      {
+        "name": "write_cover_letter",
+        "line": 12,
+        "kind": "FunctionDef"
+      }
+    ]
+  },
+  {
+    "repo": "romit-23/jobapply",
+    "path": "jobapply/profile_validation.py",
+    "ref": "de37ea55b566d076433d41d84f4f1f186b8c724c",
+    "symbols": [
+      {
+        "name": "ProfileIssue",
+        "line": 23,
+        "kind": "ClassDef"
+      },
+      {
+        "name": "_has_any_link",
+        "line": 35,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "_experience_has_content",
+        "line": 44,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "_education_has_content",
+        "line": 54,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "validate_profile",
+        "line": 58,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "validate_profile_path",
+        "line": 179,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "merge_skills_preserving_order",
+        "line": 201,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "is_required",
+        "line": 31,
+        "kind": "FunctionDef"
+      }
+    ]
+  },
+  {
+    "repo": "romit-23/jobapply",
+    "path": "jobapply/ledger.py",
+    "ref": "de37ea55b566d076433d41d84f4f1f186b8c724c",
+    "symbols": [
+      {
+        "name": "JobLedgerEntry",
+        "line": 17,
+        "kind": "ClassDef"
+      },
+      {
+        "name": "default_ledger_path",
+        "line": 35,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "get_engine",
+        "line": 49,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "init_db",
+        "line": 55,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "should_skip",
+        "line": 59,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "upsert_pending",
+        "line": 78,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "update_status",
+        "line": 124,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "list_recent",
+        "line": 147,
+        "kind": "FunctionDef"
+      }
+    ]
+  },
+  {
+    "repo": "tbhb/vale-ai-tells",
+    "path": "styles/ai-tells/ContrastiveFormulas.yml",
+    "ref": "51f646e366ba7c9dcb078ebeae345b7ff353eb3b",
+    "symbols": []
+  },
+  {
+    "repo": "tbhb/vale-ai-tells",
+    "path": "styles/ai-tells/EmptyPadding.yml",
+    "ref": "51f646e366ba7c9dcb078ebeae345b7ff353eb3b",
+    "symbols": []
+  },
+  {
+    "repo": "tbhb/vale-ai-tells",
+    "path": "styles/ai-tells/EmDashUsage.yml",
+    "ref": "51f646e366ba7c9dcb078ebeae345b7ff353eb3b",
+    "symbols": []
+  },
+  {
+    "repo": "tbhb/vale-ai-tells",
+    "path": "EXPERIMENTAL.md",
+    "ref": "51f646e366ba7c9dcb078ebeae345b7ff353eb3b",
+    "symbols": []
+  },
+  {
+    "repo": "btford/write-good",
+    "path": "write-good.js",
+    "ref": "6940b034c6f5a7e101c01a24d651a778fc3fe435",
+    "symbols": [
+      {
+        "name": "filter",
+        "line": 29,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "dedup",
+        "line": 60,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "reasonable",
+        "line": 75,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "reasonableSuggestion",
+        "line": 76,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "writeGood",
+        "line": 85,
+        "kind": "lexical candidate"
+      }
+    ]
+  },
+  {
+    "repo": "btford/write-good",
+    "path": "package.json",
+    "ref": "6940b034c6f5a7e101c01a24d651a778fc3fe435",
+    "symbols": []
+  },
+  {
+    "repo": "blader/humanizer",
+    "path": "SKILL.md",
+    "ref": "0ef9fe5bc3572734fd3ae6c448fe00a30cd5dcf0",
+    "symbols": [
+      {
+        "name": "household",
+        "line": 335,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "was",
+        "line": 358,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "uses",
+        "line": 360,
+        "kind": "lexical candidate"
+      }
+    ]
+  },
+  {
+    "repo": "blader/humanizer",
+    "path": "scripts/validate-package.py",
+    "ref": "0ef9fe5bc3572734fd3ae6c448fe00a30cd5dcf0",
+    "symbols": [
+      {
+        "name": "read_package_file",
+        "line": 14,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "require_match",
+        "line": 37,
+        "kind": "FunctionDef"
+      }
+    ]
+  },
+  {
+    "repo": "Aboudjem/humanizer-skill",
+    "path": "cli/lib/facts.js",
+    "ref": "a58df065367550b6ce40ff3f648335018d8e0589",
+    "symbols": [
+      {
+        "name": "blank",
+        "line": 59,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "harvest",
+        "line": 64,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "trimUrl",
+        "line": 76,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "normalizeDate",
+        "line": 88,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "extractFacts",
+        "line": 108,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "unique",
+        "line": 155,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "factsInUrls",
+        "line": 164,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "diffFacts",
+        "line": 180,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "countAll",
+        "line": 204,
+        "kind": "lexical candidate"
+      }
+    ]
+  },
+  {
+    "repo": "Aboudjem/humanizer-skill",
+    "path": "cli/lib/metrics.js",
+    "ref": "a58df065367550b6ce40ff3f648335018d8e0589",
+    "symbols": [
+      {
+        "name": "mean",
+        "line": 6,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "stdev",
+        "line": 11,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "typeTokenRatio",
+        "line": 19,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "mattr",
+        "line": 28,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "trigramRepetition",
+        "line": 40,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "burstinessGB",
+        "line": 51,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "clamp",
+        "line": 58,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "analyze",
+        "line": 66,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "round",
+        "line": 108,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "scoreSignals",
+        "line": 133,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "aiTellScoreRaw",
+        "line": 177,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "aiTellScore",
+        "line": 186,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "verdict",
+        "line": 190,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "scoreText",
+        "line": 198,
+        "kind": "lexical candidate"
+      }
+    ]
+  },
+  {
+    "repo": "Aboudjem/humanizer-skill",
+    "path": "cli/lib/scan.js",
+    "ref": "a58df065367550b6ce40ff3f648335018d8e0589",
+    "symbols": [
+      {
+        "name": "collectFiles",
+        "line": 20,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "expand",
+        "line": 49,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "scanPaths",
+        "line": 61,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "scanPath",
+        "line": 86,
+        "kind": "lexical candidate"
+      }
+    ]
+  },
+  {
+    "repo": "Aboudjem/humanizer-skill",
+    "path": "skills/humanizer/SKILL.md",
+    "ref": "a58df065367550b6ce40ff3f648335018d8e0589",
+    "symbols": []
+  },
+  {
+    "repo": "Anbeeld/WRITING.md",
+    "path": "WRITING.md",
+    "ref": "0c127ca4a4e51debec5adf4816f2bf464d83438b",
+    "symbols": []
+  },
+  {
+    "repo": "Anbeeld/WRITING.md",
+    "path": "WRITING-mini.md",
+    "ref": "0c127ca4a4e51debec5adf4816f2bf464d83438b",
+    "symbols": []
+  },
+  {
+    "repo": "textlint-ja/textlint-rule-preset-ai-writing",
+    "path": "src/index.ts",
+    "ref": "45bb6485062b96a8578c5fa6ae37a41de01d9b80",
+    "symbols": []
+  },
+  {
+    "repo": "textlint-ja/textlint-rule-preset-ai-writing",
+    "path": "src/rules/no-ai-hype-expressions.ts",
+    "ref": "45bb6485062b96a8578c5fa6ae37a41de01d9b80",
+    "symbols": []
+  },
+  {
+    "repo": "textlint-ja/textlint-rule-preset-ai-writing",
+    "path": "src/rules/no-ai-colon-continuation.ts",
+    "ref": "45bb6485062b96a8578c5fa6ae37a41de01d9b80",
+    "symbols": [
+      {
+        "name": "checkColonContinuation",
+        "line": 38,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "shouldReport",
+        "line": 126,
+        "kind": "lexical candidate"
+      }
+    ]
+  },
+  {
+    "repo": "eliasbiondo/linkedin-mcp-server",
+    "path": "src/linkedin_mcp_server/application/search_people.py",
+    "ref": "042fd22c20c447b7da9c7a31eef77a50c8bd24bb",
+    "symbols": [
+      {
+        "name": "SearchPeopleUseCase",
+        "line": 19,
+        "kind": "ClassDef"
+      },
+      {
+        "name": "__init__",
+        "line": 22,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "execute",
+        "line": 27,
+        "kind": "AsyncFunctionDef"
+      }
+    ]
+  },
+  {
+    "repo": "eliasbiondo/linkedin-mcp-server",
+    "path": "src/linkedin_mcp_server/adapters/driven/profile_auth.py",
+    "ref": "042fd22c20c447b7da9c7a31eef77a50c8bd24bb",
+    "symbols": [
+      {
+        "name": "ProfileAuthAdapter",
+        "line": 73,
+        "kind": "ClassDef"
+      },
+      {
+        "name": "__init__",
+        "line": 82,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "is_authenticated",
+        "line": 89,
+        "kind": "AsyncFunctionDef"
+      },
+      {
+        "name": "ensure_authenticated",
+        "line": 124,
+        "kind": "AsyncFunctionDef"
+      },
+      {
+        "name": "has_credentials",
+        "line": 131,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "login_interactive",
+        "line": 143,
+        "kind": "AsyncFunctionDef"
+      },
+      {
+        "name": "_login_interactive",
+        "line": 157,
+        "kind": "AsyncFunctionDef"
+      },
+      {
+        "name": "export_cookies",
+        "line": 201,
+        "kind": "AsyncFunctionDef"
+      },
+      {
+        "name": "import_cookies",
+        "line": 233,
+        "kind": "AsyncFunctionDef"
+      },
+      {
+        "name": "clear_credentials",
+        "line": 264,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "get_profile_path",
+        "line": 278,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "_update_cache",
+        "line": 284,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "_invalidate_cache",
+        "line": 293,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "_check_session_cookie",
+        "line": 299,
+        "kind": "AsyncFunctionDef"
+      },
+      {
+        "name": "_check_via_navigation",
+        "line": 323,
+        "kind": "AsyncFunctionDef"
+      },
+      {
+        "name": "_warm_up",
+        "line": 342,
+        "kind": "AsyncFunctionDef"
+      },
+      {
+        "name": "_poll_for_login",
+        "line": 356,
+        "kind": "AsyncFunctionDef"
+      },
+      {
+        "name": "_sanitize_cookies_for_import",
+        "line": 378,
+        "kind": "FunctionDef"
+      }
+    ]
+  },
+  {
+    "repo": "eliasbiondo/linkedin-mcp-server",
+    "path": "src/linkedin_mcp_server/adapters/driving/mcp_tools/person.py",
+    "ref": "042fd22c20c447b7da9c7a31eef77a50c8bd24bb",
+    "symbols": [
+      {
+        "name": "register_person_tools",
+        "line": 15,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "get_person_profile",
+        "line": 35,
+        "kind": "AsyncFunctionDef"
+      },
+      {
+        "name": "search_people",
+        "line": 55,
+        "kind": "AsyncFunctionDef"
+      }
+    ]
+  },
+  {
+    "repo": "Josue87/EmailFinder",
+    "path": "emailfinder/core.py",
+    "ref": "0676bc0343f7b66b59e051138499be9fd21d89e0",
+    "symbols": [
+      {
+        "name": "_search",
+        "line": 17,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "_get_emails",
+        "line": 27,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "processing",
+        "line": 41,
+        "kind": "FunctionDef"
+      }
+    ]
+  },
+  {
+    "repo": "Josue87/EmailFinder",
+    "path": "emailfinder/extractor.py",
+    "ref": "0676bc0343f7b66b59e051138499be9fd21d89e0",
+    "symbols": []
+  },
+  {
+    "repo": "hardikpandya/stop-slop",
+    "path": "SKILL.md",
+    "ref": "8da1f030185bdfe8471220585162991eaeb970e9",
+    "symbols": []
+  },
+  {
+    "repo": "dripips/plain-prose",
+    "path": "check.js",
+    "ref": "046e2bf65a5da3b299fe3cd51f306276af30e66d",
+    "symbols": [
+      {
+        "name": "mask",
+        "line": 151,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "blank",
+        "line": 153,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "lineIndex",
+        "line": 184,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "detectLang",
+        "line": 197,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "escapeRe",
+        "line": 213,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "phraseRe",
+        "line": 215,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "paragraphs",
+        "line": 221,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "sentences",
+        "line": 227,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "wordsIn",
+        "line": 231,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "spread",
+        "line": 233,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "analyse",
+        "line": 243,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "add",
+        "line": 253,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "scan",
+        "line": 258,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "per1k",
+        "line": 414,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "band",
+        "line": 415,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "count",
+        "line": 419,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "report",
+        "line": 437,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "parseArgs",
+        "line": 456,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "main",
+        "line": 487,
+        "kind": "lexical candidate"
+      }
+    ]
+  },
+  {
+    "repo": "dripips/plain-prose",
+    "path": "SKILL.md",
+    "ref": "046e2bf65a5da3b299fe3cd51f306276af30e66d",
+    "symbols": []
+  },
+  {
+    "repo": "yashvardhancs/opportunity-hunter",
+    "path": "scripts/import_leads.py",
+    "ref": "ea70faa8963b6bf6e35aa9f6b4bca103bb4b434e",
+    "symbols": [
+      {
+        "name": "canon",
+        "line": 23,
+        "kind": "FunctionDef"
+      }
+    ]
+  },
+  {
+    "repo": "yashvardhancs/opportunity-hunter",
+    "path": "server/agent.mjs",
+    "ref": "ea70faa8963b6bf6e35aa9f6b4bca103bb4b434e",
+    "symbols": [
+      {
+        "name": "cap",
+        "line": 9,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "parseIntent",
+        "line": 12,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "planSearches",
+        "line": 45,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "norm",
+        "line": 65,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "discover",
+        "line": 67,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "researchCompany",
+        "line": 103,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "scoreCompany",
+        "line": 127,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "word",
+        "line": 130,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "runAgent",
+        "line": 159,
+        "kind": "lexical candidate"
+      }
+    ]
+  },
+  {
+    "repo": "menicosia/con.cli",
+    "path": "src/con/enrich.py",
+    "ref": "1e91d1b02092bad4efa75b3a62766fc334e8e84b",
+    "symbols": [
+      {
+        "name": "normalize_person_name",
+        "line": 20,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "_split_name",
+        "line": 36,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "_company_match_score",
+        "line": 44,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "_pick_person",
+        "line": 64,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "enrich_linkedin",
+        "line": 99,
+        "kind": "FunctionDef"
+      }
+    ]
+  },
+  {
+    "repo": "menicosia/con.cli",
+    "path": "src/con/pdl/client.py",
+    "ref": "1e91d1b02092bad4efa75b3a62766fc334e8e84b",
+    "symbols": [
+      {
+        "name": "PDLError",
+        "line": 17,
+        "kind": "ClassDef"
+      },
+      {
+        "name": "PDLCreditsExhausted",
+        "line": 23,
+        "kind": "ClassDef"
+      },
+      {
+        "name": "PDLAuthError",
+        "line": 27,
+        "kind": "ClassDef"
+      },
+      {
+        "name": "PDLRateLimited",
+        "line": 31,
+        "kind": "ClassDef"
+      },
+      {
+        "name": "PDLClient",
+        "line": 39,
+        "kind": "ClassDef"
+      },
+      {
+        "name": "__init__",
+        "line": 18,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "__init__",
+        "line": 34,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "__init__",
+        "line": 40,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "_headers",
+        "line": 50,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "_handle",
+        "line": 57,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "request",
+        "line": 106,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "company_search",
+        "line": 124,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "enrich_person",
+        "line": 158,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "search_persons",
+        "line": 193,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "identify_person",
+        "line": 246,
+        "kind": "FunctionDef"
+      }
+    ]
+  },
+  {
+    "repo": "conorbronsdon/avoid-ai-writing",
+    "path": "SKILL.md",
+    "ref": "30971f1c50c6412a0c414e8c7b15032a32b21939",
+    "symbols": []
+  },
+  {
+    "repo": "conorbronsdon/avoid-ai-writing",
+    "path": "bin/avoid-ai-writing-gate.js",
+    "ref": "30971f1c50c6412a0c414e8c7b15032a32b21939",
+    "symbols": [
+      {
+        "name": "parseArgs",
+        "line": 31,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "filesFromGlob",
+        "line": 70,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "readUtf8",
+        "line": 79,
+        "kind": "lexical candidate"
+      },
+      {
+        "name": "main",
+        "line": 87,
+        "kind": "lexical candidate"
+      }
+    ]
+  }
+]

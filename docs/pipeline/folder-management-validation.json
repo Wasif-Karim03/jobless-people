@@ -1,0 +1,32 @@
+{
+  "date": "2026-11-12",
+  "layoutVersion": 3,
+  "tests": {
+    "jobsPassed": 2287,
+    "jobsFailed": 0,
+    "focusedExporterPassed": 21,
+    "migrationPassed": 3
+  },
+  "actualFolders": {
+    "ok": true,
+    "jobs": 3,
+    "fullPackets": 2,
+    "held": 1,
+    "postingShortcuts": 3,
+    "jobDetailsPages": 3,
+    "pdfCopies": "exact source hashes",
+    "externalRequests": 0,
+    "priorLayoutArchived": true
+  },
+  "currentLayoutIdempotent": true,
+  "trackingPreservation": "browser regression passed at unchanged tracker URL",
+  "previousLayout": "entire previous directories preserved under Archive",
+  "pdfContentsChanged": false,
+  "employerActions": false,
+  "limits": [
+    "Browser notes require JSON backup for portability",
+    "Folder assignments persist by job ID; labels in Job Details are current",
+    "Per-file export and migration locks are not OS isolation",
+    "Manual folder moves do not rewrite managed links"
+  ]
+}

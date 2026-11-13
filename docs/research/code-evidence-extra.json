@@ -1,0 +1,74 @@
+[
+  {
+    "repo": "hardikpandya/stop-slop",
+    "path": "SKILL.md",
+    "ref": "8da1f030185bdfe8471220585162991eaeb970e9",
+    "url": "https://github.com/hardikpandya/stop-slop/blob/8da1f030185bdfe8471220585162991eaeb970e9/SKILL.md",
+    "sha": "83f2032fde406e97492ec48ee05ebe46f6403109",
+    "characters": 2629
+  },
+  {
+    "repo": "dripips/plain-prose",
+    "path": "check.js",
+    "ref": "046e2bf65a5da3b299fe3cd51f306276af30e66d",
+    "url": "https://github.com/dripips/plain-prose/blob/046e2bf65a5da3b299fe3cd51f306276af30e66d/check.js",
+    "sha": "8b0d24cc5a8c65e4c2ff34c4cc0e9aeb2c0d5e8e",
+    "characters": 24211
+  },
+  {
+    "repo": "dripips/plain-prose",
+    "path": "SKILL.md",
+    "ref": "046e2bf65a5da3b299fe3cd51f306276af30e66d",
+    "url": "https://github.com/dripips/plain-prose/blob/046e2bf65a5da3b299fe3cd51f306276af30e66d/SKILL.md",
+    "sha": "2e32b309db3d4d6fe98af44cc96344fa147a4ae4",
+    "characters": 10725
+  },
+  {
+    "repo": "yashvardhancs/opportunity-hunter",
+    "path": "scripts/import_leads.py",
+    "ref": "ea70faa8963b6bf6e35aa9f6b4bca103bb4b434e",
+    "url": "https://github.com/yashvardhancs/opportunity-hunter/blob/ea70faa8963b6bf6e35aa9f6b4bca103bb4b434e/scripts/import_leads.py",
+    "sha": "2c726e22e9019b14f29e6a4f6a19fb827e709bcb",
+    "characters": 3469
+  },
+  {
+    "repo": "yashvardhancs/opportunity-hunter",
+    "path": "server/agent.mjs",
+    "ref": "ea70faa8963b6bf6e35aa9f6b4bca103bb4b434e",
+    "url": "https://github.com/yashvardhancs/opportunity-hunter/blob/ea70faa8963b6bf6e35aa9f6b4bca103bb4b434e/server/agent.mjs",
+    "sha": "82c9db53c985b17e04c1d9ab658fa6a4e2273ab3",
+    "characters": 11666
+  },
+  {
+    "repo": "menicosia/con.cli",
+    "path": "src/con/enrich.py",
+    "ref": "1e91d1b02092bad4efa75b3a62766fc334e8e84b",
+    "url": "https://github.com/menicosia/con.cli/blob/1e91d1b02092bad4efa75b3a62766fc334e8e84b/src/con/enrich.py",
+    "sha": "df7eeaaf0f0854399fc0d937e42f4bb6be35b6c2",
+    "characters": 9961
+  },
+  {
+    "repo": "menicosia/con.cli",
+    "path": "src/con/pdl/client.py",
+    "ref": "1e91d1b02092bad4efa75b3a62766fc334e8e84b",
+    "url": "https://github.com/menicosia/con.cli/blob/1e91d1b02092bad4efa75b3a62766fc334e8e84b/src/con/pdl/client.py",
+    "sha": "3b9d9e60cb8a2657be2c84f26a6f2dc9317b0139",
+    "characters": 9490
+  },
+  {
+    "repo": "conorbronsdon/avoid-ai-writing",
+    "path": "SKILL.md",
+    "ref": "30971f1c50c6412a0c414e8c7b15032a32b21939",
+    "url": "https://github.com/conorbronsdon/avoid-ai-writing/blob/30971f1c50c6412a0c414e8c7b15032a32b21939/SKILL.md",
+    "sha": "edd7dab00aad83333430741806a7862bdfe839a4",
+    "characters": 33195
+  },
+  {
+    "repo": "conorbronsdon/avoid-ai-writing",
+    "path": "bin/avoid-ai-writing-gate.js",
+    "ref": "30971f1c50c6412a0c414e8c7b15032a32b21939",
+    "url": "https://github.com/conorbronsdon/avoid-ai-writing/blob/30971f1c50c6412a0c414e8c7b15032a32b21939/bin/avoid-ai-writing-gate.js",
+    "sha": "2e87fdea9a7aa0d5dc83f3e9c17e2363ae7325dc",
+    "characters": 7032
+  }
+]

@@ -1,0 +1,8 @@
+{
+  "jobs": [
+    {"id":"example-1","site":"indeed","title":"Platform Engineer","company":"Fictional Example Ltd","job_url":"https://example.com/jobs/1?utm_source=demo","location":"Remote","date_posted":"2026-11-08","min_amount":100000,"max_amount":130000,"currency":"usd","interval":"yearly","description":"Python and SQL platform work."},
+    {"site":"linkedin","title":"Data Engineer","company":"Fictional Example Ltd","job_url":"https://example.com/jobs/2","min_amount":65,"max_amount":80,"currency":"USD","interval":"hourly"}
+  ],
+  "errors":{"glassdoor":"Synthetic timeout; demonstrates partial results"},
+  "warnings":{"indeed":["Synthetic warning"]}
+}

@@ -1,0 +1,7 @@
+{
+  "source": "docs/pipeline",
+  "snapshot": "research/snapshots/pipeline-2026-11-09.tar.gz",
+  "sha256": "54159e4618c308d86308403b422ecdb4b12fdcc7270a1c9701537e99a374bc37",
+  "saved_on": "2026-11-09",
+  "note": "Existing notebook preserved before external-repository research."
+}

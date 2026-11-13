@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "stories": [
+    {
+      "id": "replace-with-approved-story-id",
+      "text": "Replace this fictional template with the applicant's approved account.",
+      "tags": ["replace-with-role-or-theme"],
+      "sourceIds": ["cv.md#replace-with-real-evidence"],
+      "approval": { "by": null, "at": null }
+    }
+  ]
+}

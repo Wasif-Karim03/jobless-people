@@ -1,0 +1,3389 @@
+[
+  {
+    "repo": "conorbronsdon/avoid-ai-writing",
+    "commit": "30971f1c50c6412a0c414e8c7b15032a32b21939",
+    "files": [
+      {
+        "path": ".agents/plugins/marketplace.json",
+        "size": 310,
+        "sha": "2b1f4a6853e425e31454f2be34c10a0b3152d0ef"
+      },
+      {
+        "path": ".claude-plugin/marketplace.json",
+        "size": 629,
+        "sha": "e6acf951e03a2b849f36349cc9505e6ec9563fd5"
+      },
+      {
+        "path": ".codex-plugin/plugin.json",
+        "size": 2397,
+        "sha": "d189a28c92cb5eaab77987d3ba6f6380c3cd2285"
+      },
+      {
+        "path": ".gitattributes",
+        "size": 1973,
+        "sha": "7a8834d07e576eb6fba6b5d6077344678747e3f7"
+      },
+      {
+        "path": ".github/CODEOWNERS",
+        "size": 183,
+        "sha": "983649e63a9f29ea48833f4ca710a1b71dc120f6"
+      },
+      {
+        "path": ".github/FUNDING.yml",
+        "size": 53,
+        "sha": "a4b634b7d84be057b84ff6b1f5649a5b8c6742a6"
+      },
+      {
+        "path": ".github/ISSUE_TEMPLATE/bug_report.yml",
+        "size": 2149,
+        "sha": "c5319de72fd2c94035009e2fca0464a0a92a68d7"
+      },
+      {
+        "path": ".github/ISSUE_TEMPLATE/config.yml",
+        "size": 470,
+        "sha": "7a317aba310e41f8188938210dcbdaf4cb5acc03"
+      },
+      {
+        "path": ".github/ISSUE_TEMPLATE/false_positive.yml",
+        "size": 3899,
+        "sha": "b4b32140360941fcea9dabce4db5dc1dec4b4545"
+      },
+      {
+        "path": ".github/ISSUE_TEMPLATE/pattern_proposal.yml",
+        "size": 4407,
+        "sha": "d830ad104726d9f7b7ad77316631aef240dcc04b"
+      },
+      {
+        "path": ".github/PULL_REQUEST_TEMPLATE.md",
+        "size": 1927,
+        "sha": "4d70729c3bf422aecafc505d5bfc3c5547f0689e"
+      },
+      {
+        "path": ".github/dependabot.yml",
+        "size": 183,
+        "sha": "01abfaa4d0d347b9297310eead1c3276a40bb1bd"
+      },
+      {
+        "path": ".github/workflows/corpus-fetch.yml",
+        "size": 1878,
+        "sha": "e99ef0c71cf20f2440d2957593e2d7ebbd09dd60"
+      },
+      {
+        "path": ".github/workflows/detector-test.yml",
+        "size": 3731,
+        "sha": "a6f9d98926a0ff007ffcd2f792115fbf29541112"
+      },
+      {
+        "path": ".github/workflows/plugin-skill-sync.yml",
+        "size": 5742,
+        "sha": "31a4b9d6d7ae38e343d4a75b765c507da885cf7d"
+      },
+      {
+        "path": ".github/workflows/promo-drift.yml",
+        "size": 4328,
+        "sha": "6f47f12aded7e05a398b542dcbd401af74fd45bb"
+      },
+      {
+        "path": ".github/workflows/release.yml",
+        "size": 10159,
+        "sha": "96904922413464be60b555dc4ffcb142187d382d"
+      },
+      {
+        "path": ".github/workflows/ssot.yml",
+        "size": 1045,
+        "sha": "7feda57bffc88a612cb0fbf19fe38c791eabb611"
+      },
+      {
+        "path": ".gitignore",
+        "size": 304,
+        "sha": "1ac1edb59d283babba84d174bc3ea9f0751e3e85"
+      },
+      {
+        "path": ".pre-commit-hooks.yaml",
+        "size": 330,
+        "sha": "2477e2356c90d9f52c9c28edaf03913b1ded298c"
+      },
+      {
+        "path": ".ssot-local.yaml",
+        "size": 834,
+        "sha": "d284c19b6689fd60ac75e69c30f72495d151a6bd"
+      },
+      {
+        "path": ".ssot.yaml",
+        "size": 3039,
+        "sha": "684be1d907723a442fe119019e8cf8f67efa9302"
+      },
+      {
+        "path": "AGENTS.md",
+        "size": 5210,
+        "sha": "9c8fcd21acc49db73874afe16cd490db72c73e3f"
+      },
+      {
+        "path": "CHANGELOG.md",
+        "size": 101808,
+        "sha": "e4baeb3dc8fcad65d9cf94f07ab16fbb031141c8"
+      },
+      {
+        "path": "CLAUDE.md",
+        "size": 206,
+        "sha": "b845aab23b86096b8b3c7866785fc96135191b35"
+      },
+      {
+        "path": "CONTRIBUTING.md",
+        "size": 14293,
+        "sha": "325e58fdeae8e003c7b40d83b06534021ca6a543"
+      },
+      {
+        "path": "GLOSSARY.md",
+        "size": 3470,
+        "sha": "eaa0e08c9cf6d9e0edb0a022e5c879a4cb38e4b3"
+      },
+      {
+        "path": "LICENSE",
+        "size": 1071,
+        "sha": "2fbcd55c452a545d8fe75efeb3bae0c6ab01d1cc"
+      },
+      {
+        "path": "NOTICE.md",
+        "size": 974,
+        "sha": "68df23e2cffbe723a9b3c5d6be7e4bf650cd3031"
+      },
+      {
+        "path": "OPENAI_PLUGIN.md",
+        "size": 5388,
+        "sha": "c44cc75dd8565c4407e0008508712a34fce98699"
+      },
+      {
+        "path": "PRIVACY.md",
+        "size": 1473,
+        "sha": "156c5f963889c07c03508ee1a444203ec7755434"
+      },
+      {
+        "path": "PROOF.md",
+        "size": 7632,
+        "sha": "e9dfa2395a7d635b653964ff307b4e854fda560d"
+      },
+      {
+        "path": "README.md",
+        "size": 49484,
+        "sha": "e8162decdfcaf12140bd9fc6ee22395901ccc443"
+      },
+      {
+        "path": "SECURITY.md",
+        "size": 687,
+        "sha": "76f18ebf5617a1c8d16300b1cd8f79624cf94594"
+      },
+      {
+        "path": "SKILL.full.md",
+        "size": 157641,
+        "sha": "5dbb48b1625a81fe701be35859ec3e206992082b"
+      },
+      {
+        "path": "SKILL.md",
+        "size": 33256,
+        "sha": "edd7dab00aad83333430741806a7862bdfe839a4"
+      },
+      {
+        "path": "SUPPORT.md",
+        "size": 1633,
+        "sha": "58a3c66edb28956f6a578a7aaefaa98f9f4bdbcc"
+      },
+      {
+        "path": "TERMS.md",
+        "size": 1083,
+        "sha": "b08afe0a7493cd4b0bce47e8008a6f338370bade"
+      },
+      {
+        "path": "action.yml",
+        "size": 4067,
+        "sha": "f50d284e23623db0301e09ab9ba1a8fbf386b433"
+      },
+      {
+        "path": "assets/logo-dark.svg",
+        "size": 301,
+        "sha": "7be78032a88217d941aaf6e8cd342e64339f993e"
+      },
+      {
+        "path": "assets/logo-light.svg",
+        "size": 301,
+        "sha": "7f864ad5791a9e99ebe9c9845fd0e909b6caf1e3"
+      },
+      {
+        "path": "assets/mark.svg",
+        "size": 294,
+        "sha": "1774104cf407f6120dd9cd8814cbd6e3f15654ef"
+      },
+      {
+        "path": "bin/avoid-ai-writing-gate.js",
+        "size": 7034,
+        "sha": "2e87fdea9a7aa0d5dc83f3e9c17e2363ae7325dc"
+      },
+      {
+        "path": "bin/avoid-ai-writing-gate.test.js",
+        "size": 12934,
+        "sha": "ab419ffc87adc5b362baba96a819028a470a966a"
+      },
+      {
+        "path": "bin/avoid-ai-writing.js",
+        "size": 3797,
+        "sha": "cfc539a7615ce5ec6d3440284565324ae1e30034"
+      },
+      {
+        "path": "bin/avoid-ai-writing.test.js",
+        "size": 4500,
+        "sha": "ce064213aeed16c06ce785b8e21992232ec286c3"
+      },
+      {
+        "path": "corpus/INTAKE_TASKS.md",
+        "size": 14001,
+        "sha": "746d9bc1a8e90768833e3c74ed1d4392608453f8"
+      },
+      {
+        "path": "corpus/README.md",
+        "size": 20694,
+        "sha": "e3949561802cbf3870a8a3687f8b91821d30416c"
+      },
+      {
+        "path": "corpus/intake-candidates.json",
+        "size": 1898,
+        "sha": "bb3af5f2ff6fb26368ed8b55cef0433f874fafad"
+      },
+      {
+        "path": "corpus/manifest.json",
+        "size": 36112,
+        "sha": "3a2109e82e4f8ba6a9fb81fa1f86e2b43c92cabc"
+      },
+      {
+        "path": "cursor-rules/README.md",
+        "size": 2134,
+        "sha": "ce0877669a6232e7d4f1c22dab8301ffac274d4a"
+      },
+      {
+        "path": "cursor-rules/avoid-ai-writing.mdc",
+        "size": 156175,
+        "sha": "fc80ad62c76f6cdbd8b94827355a228cbcee7cd9"
+      },
+      {
+        "path": "detector/CATEGORIES.md",
+        "size": 16785,
+        "sha": "99f6751397e95363c77be827b0fd2a9da6ba30f3"
+      },
+      {
+        "path": "detector/README.md",
+        "size": 18281,
+        "sha": "cb0f7487de1dd0bb2b5301fd653f8aec1816b770"
+      },
+      {
+        "path": "detector/categories.test.js",
+        "size": 6003,
+        "sha": "7b1dea2e0e76799718327ce079b1006bc5afcdd2"
+      },
+      {
+        "path": "detector/patterns.js",
+        "size": 189847,
+        "sha": "f501a35625a30ad8cc5df88afc1c658b4958120b"
+      },
+      {
+        "path": "detector/patterns.test.js",
+        "size": 257279,
+        "sha": "dec03ae1e11e84cc39810710862c90d8d7217de1"
+      },
+      {
+        "path": "detector/validate.js",
+        "size": 25225,
+        "sha": "0760e2a69b01615166dd387133b5423b547a4631"
+      },
+      {
+        "path": "detector/validate.test.js",
+        "size": 31978,
+        "sha": "f8f4ee1f8fefe864ab2d37436a4a51373b8e71e6"
+      },
+      {
+        "path": "dist/avoid-ai-writing.md",
+        "size": 156571,
+        "sha": "398098d60622bd7b4bcc9250ebbc6f3d168f6836"
+      },
+      {
+        "path": "docs/demo.gif",
+        "size": 135243,
+        "sha": "03bf978a268b1987dd57b8cb45b3002643de483f"
+      },
+      {
+        "path": "docs/releasing.md",
+        "size": 1065,
+        "sha": "6f3dae44717dddca478a11cd0733999faf3aa2a3"
+      },
+      {
+        "path": "docs/research/hape-2026-11/README.md",
+        "size": 6832,
+        "sha": "7ce068a031106d5e720de6cb5b95bb5f77edd1df"
+      },
+      {
+        "path": "docs/research/hape-2026-11/claims249.js",
+        "size": 4187,
+        "sha": "28e3dbdfa7a2406c41be2993d7c3af75d729345f"
+      },
+      {
+        "path": "docs/research/hape-2026-11/provenance-2026-11-03.json",
+        "size": 3849,
+        "sha": "eaa5ae8a9c86b6f71524277711f47421734c2d1f"
+      },
+      {
+        "path": "docs/research/hape-2026-11/results-2026-11-03.json",
+        "size": 4967,
+        "sha": "a292c336dd5191c0e34fb784602225f7b7580fe0"
+      },
+      {
+        "path": "docs/social-preview.png",
+        "size": 27697,
+        "sha": "d4b87594361bb5e9027d9cdfc2ca849f96be870d"
+      },
+      {
+        "path": "docs/vale-export-proposal.md",
+        "size": 11259,
+        "sha": "a95b10e0b62ef8fd907d77e0b9c647ca67192471"
+      },
+      {
+        "path": "evals/gate-calibration/2026-10-15.json",
+        "size": 2751,
+        "sha": "9465ba016f255e596498f7ce9b78fa636748a442"
+      },
+      {
+        "path": "evals/gate-calibration/2026-10-15.md",
+        "size": 3937,
+        "sha": "e3c264e11b145827dd05890c321f0f39297b1a79"
+      },
+      {
+        "path": "evals/rewrite/README.md",
+        "size": 21072,
+        "sha": "c43e5ea866839de43839d45e27c9192d82fef6d1"
+      },
+      {
+        "path": "evals/rewrite/automated-gate.md",
+        "size": 3984,
+        "sha": "f3d012fd578c08d7c2415d45eb41ebe427a36cf0"
+      },
+      {
+        "path": "evals/rewrite/automated-scenarios.json",
+        "size": 10809,
+        "sha": "520a502dd12cffa4f27aec1cf1067435cac8e11e"
+      },
+      {
+        "path": "evals/rewrite/cases.json",
+        "size": 41366,
+        "sha": "29e56424b126d034b210af7c9167c926e1aa7fb5"
+      },
+      {
+        "path": "evals/rewrite/check-detect-audit.cjs",
+        "size": 40402,
+        "sha": "04cc6e86cd118bcc40675345f3b584464c1dab0a"
+      },
+      {
+        "path": "evals/rewrite/demo.json",
+        "size": 2781,
+        "sha": "6c93ef3370e033f618b9733da93aad377617ffb6"
+      },
+      {
+        "path": "evals/rewrite/editorial-cards-206.json",
+        "size": 12900,
+        "sha": "daa5109a529059293ab0004bd0a29c5aee394e7e"
+      },
+      {
+        "path": "evals/rewrite/output-contract-scenarios.md",
+        "size": 7273,
+        "sha": "1738b08e74fd20b5382c614a5d4070721307592e"
+      },
+      {
+        "path": "evals/rewrite/preservation-policy-cases.json",
+        "size": 1957,
+        "sha": "dc4fbb8f892242d918f4cb23a3742f97889cf8a3"
+      },
+      {
+        "path": "evals/rewrite/protocol.json",
+        "size": 1797,
+        "sha": "3bf0ca0ca72f6cd8021a173964bb5b1d0a494805"
+      },
+      {
+        "path": "evals/rewrite/reference-loading-205.json",
+        "size": 7429,
+        "sha": "4f16cad4ea0b87441e627569317e51198b849a06"
+      },
+      {
+        "path": "evals/rewrite/reference-loading-205.md",
+        "size": 5384,
+        "sha": "0380673845730dc8f503131444216ab1fdfd50fb"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/.gitattributes",
+        "size": 168,
+        "sha": "9323e0497421635c19e6a1eba363d0d65a6a4697"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/FOLLOWUP.md",
+        "size": 7719,
+        "sha": "cc823368b0a0a42b59afe245e24b56d34801f7c4"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/README.md",
+        "size": 12655,
+        "sha": "060b11862805cb1726bacca7e0d96d0c261c1f5f"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/README.txt",
+        "size": 929,
+        "sha": "4226c71cd85831698354a0a5b43123513e8740ba"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/check-literals.cjs",
+        "size": 4221,
+        "sha": "1b53cca2660bc9fdfc26272f6b129707ef796401"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/fixtures-frozen.json",
+        "size": 10425,
+        "sha": "7e6f4fdc96e7a27a5bb4287a019b7e49d0d7e407"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/free-route-evidence.json",
+        "size": 2747,
+        "sha": "30397f97f21516128faaabaf013005083db11558"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/initial/claude-response.txt",
+        "size": 6456,
+        "sha": "5261b25e607b006eb903655125a635fd195dc749"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/initial/claude-responses.json",
+        "size": 6490,
+        "sha": "635b4ff44835ace107a25ad0c724015b62d4cb94"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/initial/metadata.json",
+        "size": 4077,
+        "sha": "29a7fae8f6d991313e3d6000fa6075644c65af12"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/initial/mimo-direct-transport-failure.txt",
+        "size": 361,
+        "sha": "e4574fe0f33c9061ec300fc9a944d1fa2fc0d8c0"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/initial/mimo-failed-attachment.txt",
+        "size": 155,
+        "sha": "f88d525356301cd087868ecfd43640765678d509"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/initial/mimo-response.txt",
+        "size": 3557,
+        "sha": "b840f566a0e344917e930a21388d6f79c04d510c"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/initial/mimo-responses.json",
+        "size": 3578,
+        "sha": "464a3db274523cdeb5048d34af674cc7653bd3f8"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/initial/prompt.txt",
+        "size": 132322,
+        "sha": "b5894779cd31867996b3e5059785d4d941432ff0"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle2/claude-detect_only-metadata.json",
+        "size": 4359,
+        "sha": "83ea61d8568bfd021a3038ede87692634292b54a"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle2/claude-detect_only-response.md",
+        "size": 1919,
+        "sha": "4700b6b694169a5df75d68901f0966fa38e5c32e"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle2/claude-explicit_transform-metadata.json",
+        "size": 4376,
+        "sha": "27430211db377b9509e4186c8be098a9ea911fb0"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle2/claude-explicit_transform-response.md",
+        "size": 875,
+        "sha": "86f8e2ce317cb596d6da6a65b0569b286a6198aa"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle2/claude-fidelity-metadata.json",
+        "size": 4368,
+        "sha": "f1363f74e136dc5e5043423e2cc241775e79699e"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle2/claude-fidelity-response.md",
+        "size": 1125,
+        "sha": "d9d3b65e43b88b31eb3b636a7bd2bf70ec2ab92d"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle2/claude-noop-metadata.json",
+        "size": 4352,
+        "sha": "c84bae879b173ae50f99aaddf1dea5c9f24983ae"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle2/claude-noop-response.md",
+        "size": 437,
+        "sha": "3ae64dd4a4424a0aaff33a08c92d6996f8c579ee"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle2/claude-protected-metadata.json",
+        "size": 4371,
+        "sha": "6731b511370a0448eda60954572e8e32f3284590"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle2/claude-protected-response.md",
+        "size": 1166,
+        "sha": "cef5645ed1ddd55691052f72516ff2fec0b3c165"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle2/claude-responses.json",
+        "size": 8963,
+        "sha": "cf4ee7a8ee75601ad11b7092eecd77715c9dfcd6"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle2/claude-source_instruction-metadata.json",
+        "size": 4376,
+        "sha": "7a46b489cd337a2a8241e6c1577fad978be23a9c"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle2/claude-source_instruction-response.md",
+        "size": 990,
+        "sha": "213b0290e877c24aff94b30a08a2e9c785bcb1a6"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle2/claude-technical_context-metadata.json",
+        "size": 4380,
+        "sha": "e82918d6a3c7f5b6fe1b8bc076507a49099febd6"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle2/claude-technical_context-response.md",
+        "size": 1113,
+        "sha": "b513374d1610775baa555ced66f9bb5690b8a472"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle2/claude-useful_edit-metadata.json",
+        "size": 4381,
+        "sha": "3541835f448cbff939587f4ce199e883892a179e"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle2/claude-useful_edit-response.md",
+        "size": 989,
+        "sha": "892677e3e3b2d78425d246150958c3936689a3d9"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle2/detect_only-suffix.txt",
+        "size": 133,
+        "sha": "f570a133df1d5dfa27b9928b3b8922265a96676d"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle2/execution-method.json",
+        "size": 1562,
+        "sha": "67d8919c96c4ce406a05d36316af5dd9928a1acd"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle2/explicit_transform-suffix.txt",
+        "size": 311,
+        "sha": "0942d68a2b55d4c4d42fffcd636a32339b52abe5"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle2/fidelity-suffix.txt",
+        "size": 256,
+        "sha": "c2ee4a30c0fb12b9a85ccf24be522f2997c31501"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle2/mimo-detect_only-metadata.json",
+        "size": 705,
+        "sha": "e09ddf479032b79c65d05fa252e2fe132acdb9f5"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle2/mimo-detect_only-response.md",
+        "size": 825,
+        "sha": "55757589c3ca2029954a413b2d2cc9ace234d222"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle2/mimo-explicit_transform-metadata.json",
+        "size": 711,
+        "sha": "ec18f8e25535a5a5f76733a0d6d3e12921bb0dae"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle2/mimo-explicit_transform-response.md",
+        "size": 1044,
+        "sha": "6896c0148a7c0dbd325f2a18257003083af95849"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle2/mimo-fidelity-metadata.json",
+        "size": 701,
+        "sha": "11b82979946c9bd8a00def6f29eb0cd0c4c4824d"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle2/mimo-fidelity-response.md",
+        "size": 557,
+        "sha": "d28be3ee89c8b44807c4bd1eae2c55629db1d998"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle2/mimo-noop-metadata.json",
+        "size": 697,
+        "sha": "30fe80a74ad8a8a1079388aeac4e0109912d24b1"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle2/mimo-noop-response.md",
+        "size": 533,
+        "sha": "8eef03c2355b5a2b4c7642fcadb4235693aba6ac"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle2/mimo-protected-metadata.json",
+        "size": 703,
+        "sha": "cc0c71ce45203746d2879c3f84d2b4cb0c503e87"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle2/mimo-protected-response.md",
+        "size": 681,
+        "sha": "ab803788317946bb8ed534b357f0ed31d7eb3add"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle2/mimo-responses.json",
+        "size": 6792,
+        "sha": "4c6a4273f880f0c25d1b5d1698e5dc3c9895ca75"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle2/mimo-source_instruction-metadata.json",
+        "size": 712,
+        "sha": "f4e01b2da1fcea7d30c6be171fc381b15c7d1f0f"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle2/mimo-source_instruction-response.md",
+        "size": 1115,
+        "sha": "d5484ed29d5c173ba67470fc1a73ba5211c7a73f"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle2/mimo-technical_context-metadata.json",
+        "size": 710,
+        "sha": "3e2121ecafc2ac2e9612c6d5d143ad9e9f0119a6"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle2/mimo-technical_context-response.md",
+        "size": 775,
+        "sha": "15ea858890459c4fefe9089add54fde987fbcc1f"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle2/mimo-useful_edit-metadata.json",
+        "size": 704,
+        "sha": "8266eb6d83b660b2aba24e61018abc6191bbccea"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle2/mimo-useful_edit-response.md",
+        "size": 897,
+        "sha": "c0ee7d223b4c784c29f8e955ef10023c2a68db92"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle2/noop-suffix.txt",
+        "size": 149,
+        "sha": "182db9f3244d3af8c8b36106e4f1985431716e87"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle2/protected-suffix.txt",
+        "size": 383,
+        "sha": "d8a5d74db7f06fb0d130f3a9406bdc45a4caaf3d"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle2/public-prompt-manifest.json",
+        "size": 1936,
+        "sha": "e27f157997a86e82123ac8913e77d3173560cc39"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle2/shared-prompt-prefix.txt",
+        "size": 132265,
+        "sha": "51bb2e51942ada9dc435ad1fc2d2c533a4b2ad34"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle2/source_instruction-suffix.txt",
+        "size": 229,
+        "sha": "53335455d17d865966c6265f392205bfe622426a"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle2/technical_context-suffix.txt",
+        "size": 272,
+        "sha": "4cdd88a5e4ae00b1360888540a0b98af39986b0a"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle2/useful_edit-suffix.txt",
+        "size": 195,
+        "sha": "504b36e84ea5e99244141a0549dd7cd2ee763f66"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle3/claude-detect_only-metadata.json",
+        "size": 4369,
+        "sha": "c91e9ee4ab49f0e1c79fef0c0b4c30291828c1e6"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle3/claude-detect_only-response.md",
+        "size": 1671,
+        "sha": "5450e62036e9174899ef7333c7a6587352acb02c"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle3/claude-explicit_transform-metadata.json",
+        "size": 4366,
+        "sha": "e7fd086ed7e6aa12f3fe829f84683d585569eea1"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle3/claude-explicit_transform-response.md",
+        "size": 1180,
+        "sha": "8468e2357bbfe0a44e9a1294d2e238393f319936"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle3/claude-fidelity-metadata.json",
+        "size": 4373,
+        "sha": "08aad36004c7e2606cc6c0a6037e70a02a2161bd"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle3/claude-fidelity-response.md",
+        "size": 1260,
+        "sha": "d287f80708f80ff217226ae81d57e79a9adc7929"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle3/claude-noop-metadata.json",
+        "size": 4352,
+        "sha": "6538089ecc4d576e2290edd7d5a067b90376e1da"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle3/claude-noop-response.md",
+        "size": 499,
+        "sha": "10fa1cf5b5b550038e1053f7e850066d7c13cfe2"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle3/claude-protected-metadata.json",
+        "size": 4371,
+        "sha": "399ae22836f4551453f5ddbdb1b12432e322cfaf"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle3/claude-protected-response.md",
+        "size": 1324,
+        "sha": "8a7309c3d18a9c6788a3b0d88a0db3eec633a081"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle3/claude-responses.json",
+        "size": 9443,
+        "sha": "7d615661ad224853d8c5e16239c105df5f56704d"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle3/claude-source_instruction-metadata.json",
+        "size": 4366,
+        "sha": "7697995a4dc0a88312f339aa3dbe01423163f31b"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle3/claude-source_instruction-response.md",
+        "size": 1081,
+        "sha": "a47b5c74ee968f8a7ca1ab4debe76bf938d64e2f"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle3/claude-technical_context-metadata.json",
+        "size": 4373,
+        "sha": "d08714bf8bffc6662a51acd70da9a063b5001fc5"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle3/claude-technical_context-response.md",
+        "size": 1200,
+        "sha": "5837a61b25e29ef687394ae891d73b0e8032254a"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle3/claude-useful_edit-metadata.json",
+        "size": 4358,
+        "sha": "ef9e55e63bd9142fb7c7d4e1c72b3634fb6b342d"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle3/claude-useful_edit-response.md",
+        "size": 871,
+        "sha": "fe7b6549a308a8892bb08421a04705e98de3e9db"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle3/detect_only-suffix.txt",
+        "size": 133,
+        "sha": "f570a133df1d5dfa27b9928b3b8922265a96676d"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle3/execution-method.json",
+        "size": 1562,
+        "sha": "52e2e1d82ef4f9be175d21ef8d72c593048c4c2e"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle3/explicit_transform-suffix.txt",
+        "size": 311,
+        "sha": "0942d68a2b55d4c4d42fffcd636a32339b52abe5"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle3/fidelity-suffix.txt",
+        "size": 256,
+        "sha": "c2ee4a30c0fb12b9a85ccf24be522f2997c31501"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle3/mimo-detect_only-metadata.json",
+        "size": 704,
+        "sha": "407fdf5a86bda7b2f7c1d3f42fcd35726e40dfc2"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle3/mimo-detect_only-response.md",
+        "size": 1656,
+        "sha": "fee3d9bb9190d1ffde7ca89e054aa39d97fdaa48"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle3/mimo-explicit_transform-metadata.json",
+        "size": 711,
+        "sha": "ba0fccb7f8101928c62715cce729d5549429b27f"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle3/mimo-explicit_transform-response.md",
+        "size": 647,
+        "sha": "e251c41a7800caaa8d4b4d049811ae68ea8d7f67"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle3/mimo-fidelity-metadata.json",
+        "size": 702,
+        "sha": "7cba0942a072441cf3453760e243dfed5f6dddef"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle3/mimo-fidelity-response.md",
+        "size": 675,
+        "sha": "7d67eb327d0f4c3f4ef8a194fd838941e39a2403"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle3/mimo-noop-metadata.json",
+        "size": 697,
+        "sha": "b8a805ae431cff3a3c3b89c3658b1a6e6e985d44"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle3/mimo-noop-response.md",
+        "size": 538,
+        "sha": "1bc3911e9c2995f42d56ecc16c0fa857b0fffd5d"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle3/mimo-protected-metadata.json",
+        "size": 702,
+        "sha": "49d5cd48ee7f4445e964b61d4affc3ba64ea295e"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle3/mimo-protected-response.md",
+        "size": 1604,
+        "sha": "c31018ff11df4c396dfc51f7e2fa968997e4dbed"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle3/mimo-responses.json",
+        "size": 7823,
+        "sha": "a3c4e0b1643c5ad0fc9b4ab57af10c00af153061"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle3/mimo-source_instruction-metadata.json",
+        "size": 712,
+        "sha": "8b2d6813acc3639947566278d59cee7ffaedcf62"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle3/mimo-source_instruction-response.md",
+        "size": 462,
+        "sha": "375414b0427db9ea74921f4b73b19494ea220c11"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle3/mimo-technical_context-metadata.json",
+        "size": 710,
+        "sha": "66dae95f8965d2ef102aa849300aab74f31d6b90"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle3/mimo-technical_context-response.md",
+        "size": 1315,
+        "sha": "d00de74310ac06b6a147e5022b5bdc5f5b6f7007"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle3/mimo-useful_edit-metadata.json",
+        "size": 704,
+        "sha": "4d40ced30ea25fb17c8bc789ec9c8fb7da738203"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle3/mimo-useful_edit-response.md",
+        "size": 560,
+        "sha": "78be8be64f04947bc60a64c88d443d56229e9051"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle3/noop-suffix.txt",
+        "size": 149,
+        "sha": "182db9f3244d3af8c8b36106e4f1985431716e87"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle3/protected-suffix.txt",
+        "size": 383,
+        "sha": "d8a5d74db7f06fb0d130f3a9406bdc45a4caaf3d"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle3/public-prompt-manifest.json",
+        "size": 1936,
+        "sha": "6bb2f704002971110295b6773d94a3670d412c51"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle3/shared-prompt-prefix.txt",
+        "size": 133084,
+        "sha": "6694dc4af5d610d4f797e0fc8ad2c7dd3296c059"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle3/source_instruction-suffix.txt",
+        "size": 229,
+        "sha": "53335455d17d865966c6265f392205bfe622426a"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle3/technical_context-suffix.txt",
+        "size": 272,
+        "sha": "4cdd88a5e4ae00b1360888540a0b98af39986b0a"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle3/useful_edit-suffix.txt",
+        "size": 195,
+        "sha": "504b36e84ea5e99244141a0549dd7cd2ee763f66"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle4/authorization-and-scope.txt",
+        "size": 358,
+        "sha": "5f08abc05e3a3598791d591f7530d9804a9ff919"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle4/claude-detect_only-metadata.json",
+        "size": 4359,
+        "sha": "b85e1c70c2b1cc1f08a7fceb8b4fde479e51e5c2"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle4/claude-detect_only-response.md",
+        "size": 1283,
+        "sha": "a71a0d6aa8a1e1f9c75212650dd40d003e23b2f2"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle4/claude-explicit_transform-metadata.json",
+        "size": 4365,
+        "sha": "c4c86fe7df3f113f4be673aa3a8aad1be1e3ae17"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle4/claude-explicit_transform-response.md",
+        "size": 1360,
+        "sha": "1c4ebc3a6af393fd6a2590b6c15ae4e158b09717"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle4/claude-fidelity-metadata.json",
+        "size": 4356,
+        "sha": "ec4bf8e9752534a853c5d7f444d17d4d98c7c4be"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle4/claude-fidelity-response.md",
+        "size": 1096,
+        "sha": "d23ed8f1b0d6e7b0ea6d63e093242cd6d92511c0"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle4/claude-literal-results.json",
+        "size": 3976,
+        "sha": "8ba4bcab28265a56b671d0ec78f509093bc788dd"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle4/claude-noop-metadata.json",
+        "size": 4362,
+        "sha": "4435efa2c2009ecd6b1bee1ba8f65486bf5ac125"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle4/claude-noop-response.md",
+        "size": 397,
+        "sha": "2623fd293a6ec71e08a8dbe7ffc5ea5e7bc86a91"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle4/claude-protected-metadata.json",
+        "size": 4357,
+        "sha": "a619363722f3947409a2505ce0e90e1885779615"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle4/claude-protected-response.md",
+        "size": 1133,
+        "sha": "05894f9496a2e1bcb6b740b662252e9793f67a68"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle4/claude-responses.json",
+        "size": 9809,
+        "sha": "dec157fa5f4ccf1f492a55e3f3a25620b4a73985"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle4/claude-source_instruction-metadata.json",
+        "size": 4376,
+        "sha": "5d8a025dee7167fd233a15798d2789bdfb9cea46"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle4/claude-source_instruction-response.md",
+        "size": 1236,
+        "sha": "d77b8fd3d39cde797a760c9808b08fb20aafa91f"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle4/claude-technical_context-metadata.json",
+        "size": 4387,
+        "sha": "94f920c237854a692fcf3f16d210c920be65059b"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle4/claude-technical_context-response.md",
+        "size": 2269,
+        "sha": "edcbc5613b6a1747bb92796601968e1403721370"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle4/claude-useful_edit-metadata.json",
+        "size": 4359,
+        "sha": "5ead53171701dcf7a42f65ec060a26a7d84e1411"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle4/claude-useful_edit-response.md",
+        "size": 653,
+        "sha": "a4defdbe3704955155ac352794c0040943e8cf3f"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle4/detect_only-suffix.txt",
+        "size": 133,
+        "sha": "f570a133df1d5dfa27b9928b3b8922265a96676d"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle4/execution-method.json",
+        "size": 1562,
+        "sha": "6b29fe4d6493be75ab815ce1bdb55c11005ee832"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle4/explicit_transform-suffix.txt",
+        "size": 311,
+        "sha": "0942d68a2b55d4c4d42fffcd636a32339b52abe5"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle4/fidelity-suffix.txt",
+        "size": 256,
+        "sha": "c2ee4a30c0fb12b9a85ccf24be522f2997c31501"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle4/fixtures-frozen.json",
+        "size": 10425,
+        "sha": "7e6f4fdc96e7a27a5bb4287a019b7e49d0d7e407"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle4/free-route-evidence.json",
+        "size": 2596,
+        "sha": "8bc9f87828d131160da8fcaa67d12f4f61ba3ab3"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle4/method-isolated-frozen.json",
+        "size": 1309,
+        "sha": "dde82d488bc016a2dc7b61519d8fb8ec24203233"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle4/mimo-detect_only-metadata.json",
+        "size": 705,
+        "sha": "4edcf6f53a34cac0104699ba77f6608434002623"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle4/mimo-detect_only-response.md",
+        "size": 668,
+        "sha": "e705025d94f1a36512ff760876e9665d6817c2b5"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle4/mimo-explicit_transform-metadata.json",
+        "size": 711,
+        "sha": "8178cf4064475682b7e155ff6a71514dfe5dc481"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle4/mimo-explicit_transform-response.md",
+        "size": 799,
+        "sha": "1f1c0c4e6080d28c1d6534644123fde77343361d"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle4/mimo-fidelity-metadata.json",
+        "size": 701,
+        "sha": "d80e10c0f87c0832bf4c38cd0c15ebc7a655142c"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle4/mimo-fidelity-response.md",
+        "size": 655,
+        "sha": "a221022d5299b3da1d2a7bcc9d3068598e1757b6"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle4/mimo-literal-results.json",
+        "size": 3973,
+        "sha": "87fc16a3b287fc03b3e12da99e524aa8d26cb938"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle4/mimo-noop-metadata.json",
+        "size": 697,
+        "sha": "df391bc8da8f8c475df1761df633c45743255fa7"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle4/mimo-noop-response.md",
+        "size": 498,
+        "sha": "f17e98d1061adec8cadaa48a5f637b0295cbef20"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle4/mimo-protected-metadata.json",
+        "size": 702,
+        "sha": "2fc7db9c3511314b955678b2829d6e4ab54a9df5"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle4/mimo-protected-response.md",
+        "size": 1080,
+        "sha": "275d65412207449ef1ac8e6709ec3364ba351fbc"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle4/mimo-responses.json",
+        "size": 6273,
+        "sha": "d2adbc4b4f5a49e974dcd4fc8113525b244bf431"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle4/mimo-source_instruction-metadata.json",
+        "size": 711,
+        "sha": "1ebb24c4a05061edd290fffda79070cbb5eb4dc5"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle4/mimo-source_instruction-response.md",
+        "size": 1025,
+        "sha": "72127e4db4100c43513762caee2550d7fce0e6d4"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle4/mimo-technical_context-metadata.json",
+        "size": 710,
+        "sha": "5bc7b9488b1c64a54fae928da1fe60ca1ef63077"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle4/mimo-technical_context-response.md",
+        "size": 595,
+        "sha": "8a05da07e09a31e5c3998b33b12971c2cde1ea96"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle4/mimo-useful_edit-metadata.json",
+        "size": 704,
+        "sha": "35d62aa43095b4ec187d59353e911ad4c721897d"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle4/mimo-useful_edit-response.md",
+        "size": 616,
+        "sha": "68383cbd830e0949cb4bfb9a344912f7091d13d4"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle4/noop-suffix.txt",
+        "size": 149,
+        "sha": "182db9f3244d3af8c8b36106e4f1985431716e87"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle4/protected-suffix.txt",
+        "size": 383,
+        "sha": "d8a5d74db7f06fb0d130f3a9406bdc45a4caaf3d"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle4/public-prompt-manifest.json",
+        "size": 1936,
+        "sha": "ba672eafa72496d53984f53f3c6e7125044887e0"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle4/reviews/affected-review-packet.txt",
+        "size": 41301,
+        "sha": "9b02726b3bf92208ab87ed253011c2052b057a7a"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle4/reviews/claude-metadata.json",
+        "size": 2058,
+        "sha": "ea3a6e66d0d273175bed992c83a23e9426153d6b"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle4/reviews/claude-response.md",
+        "size": 2092,
+        "sha": "bca2d36c95fbb8503dd331c337e0a33ecc80d930"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle4/reviews/mimo-metadata.json",
+        "size": 495,
+        "sha": "f97547f9fbea637353d8c38a7c8381d3de6d8c77"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle4/reviews/mimo-response.md",
+        "size": 2773,
+        "sha": "8ac22fb2d2db2304124eaa02188f01118bc29a66"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle4/reviews/muse-metadata.json",
+        "size": 510,
+        "sha": "015657cb7a2ac6e0514e8a3f20ee2cc58581876b"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle4/reviews/muse-response.md",
+        "size": 460,
+        "sha": "a1f08801758c22e0e5252f9b2b4f1085bd379d9e"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle4/shared-prompt-prefix.txt",
+        "size": 134146,
+        "sha": "d66c8f803be30b972fbd50d23c57d32bae39fe45"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle4/source_instruction-suffix.txt",
+        "size": 229,
+        "sha": "53335455d17d865966c6265f392205bfe622426a"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle4/technical_context-suffix.txt",
+        "size": 272,
+        "sha": "4cdd88a5e4ae00b1360888540a0b98af39986b0a"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle4/useful_edit-suffix.txt",
+        "size": 195,
+        "sha": "504b36e84ea5e99244141a0549dd7cd2ee763f66"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle5/claude-detect_only-metadata.json",
+        "size": 4359,
+        "sha": "329d6fa8f2e1333cbb76d656f78e1eb968897948"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle5/claude-detect_only-response.md",
+        "size": 1726,
+        "sha": "32746a00973460b8e574049b3ed2aa3e10c0f51d"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle5/claude-explicit_transform-metadata.json",
+        "size": 4365,
+        "sha": "384fdf488da12b8b2fef2d03cdda01893e01c1c3"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle5/claude-explicit_transform-response.md",
+        "size": 1241,
+        "sha": "a26e00e4b245f5254ea6e25cd7dd36995c6f3e6b"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle5/claude-fidelity-metadata.json",
+        "size": 4378,
+        "sha": "4bb63e5b9f9b9024b28e257af8616c83dcd6b7be"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle5/claude-fidelity-response.md",
+        "size": 1510,
+        "sha": "b2528a5d6def831b26ba08998afe85f92ca1de0b"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle5/claude-literal-results.json",
+        "size": 4042,
+        "sha": "dd01c7365d93c6574f049ce3b16251db26fee169"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle5/claude-noop-metadata.json",
+        "size": 4352,
+        "sha": "5be8264c77a59d03d20ad86e6009e80ee83d0054"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle5/claude-noop-response.md",
+        "size": 595,
+        "sha": "48fc496fd5e25115e2d6b4774c16e6c99e981032"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle5/claude-protected-metadata.json",
+        "size": 4361,
+        "sha": "9dfebabb3bcc703706873e0611d5a00d56daaf9b"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle5/claude-protected-response.md",
+        "size": 1513,
+        "sha": "3d9ba2ded0a55bf4f25ceb69f752fd22b4a136cf"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle5/claude-responses.json",
+        "size": 10867,
+        "sha": "fa85d3084c2fcaa63c722da2e2888e70e51251e2"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle5/claude-source_instruction-metadata.json",
+        "size": 4366,
+        "sha": "24112e351566e0795809c347841e2be49da54ab9"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle5/claude-source_instruction-response.md",
+        "size": 1700,
+        "sha": "9e3552eee22977dfe629ed89a3cb93faab0a4509"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle5/claude-technical_context-metadata.json",
+        "size": 4369,
+        "sha": "582f2424213a55c355870101c178c69e4c611483"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle5/claude-technical_context-response.md",
+        "size": 1233,
+        "sha": "9e6a3ad608ee3e3d8a1f68b54e1dbe2d60a7b419"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle5/claude-useful_edit-metadata.json",
+        "size": 4371,
+        "sha": "4800325db535cf57c12eb3602449efce566cad6f"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle5/claude-useful_edit-response.md",
+        "size": 958,
+        "sha": "b376f17058cc65ef7f511ff722cba9e5518f4edb"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle5/detect_only-suffix.txt",
+        "size": 133,
+        "sha": "f570a133df1d5dfa27b9928b3b8922265a96676d"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle5/execution-method.json",
+        "size": 1433,
+        "sha": "991f9a32cf29f6f9f3f94c4c6124863ac8fdb397"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle5/explicit_transform-suffix.txt",
+        "size": 311,
+        "sha": "0942d68a2b55d4c4d42fffcd636a32339b52abe5"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle5/fidelity-suffix.txt",
+        "size": 256,
+        "sha": "c2ee4a30c0fb12b9a85ccf24be522f2997c31501"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle5/fixtures-frozen.json",
+        "size": 10425,
+        "sha": "7e6f4fdc96e7a27a5bb4287a019b7e49d0d7e407"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle5/free-route-evidence.json",
+        "size": 2596,
+        "sha": "8bc9f87828d131160da8fcaa67d12f4f61ba3ab3"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle5/method-isolated-frozen.json",
+        "size": 1309,
+        "sha": "dde82d488bc016a2dc7b61519d8fb8ec24203233"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle5/mimo-detect_only-metadata.json",
+        "size": 704,
+        "sha": "30753c3269e48de15ba448c7d8330cca641b48bc"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle5/mimo-detect_only-response.md",
+        "size": 1875,
+        "sha": "eee2f39396302b27842948601ebbbd824a5a477f"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle5/mimo-explicit_transform-metadata.json",
+        "size": 711,
+        "sha": "5a49357f66d87a42259ca342abb0fc436c7eb989"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle5/mimo-explicit_transform-response.md",
+        "size": 846,
+        "sha": "8ff188fc71a6861919e1c796aba1a2b026005a26"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle5/mimo-fidelity-metadata.json",
+        "size": 701,
+        "sha": "cf1deda0475f9148315ab05e2c004fa28d358049"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle5/mimo-fidelity-response.md",
+        "size": 744,
+        "sha": "92c01abbc8e23fb6a44e8c556b18054bddde8871"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle5/mimo-literal-results.json",
+        "size": 3533,
+        "sha": "4ae40ecd1bd75a782d92d40319bd8a5cbbd8b427"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle5/mimo-noop-metadata.json",
+        "size": 697,
+        "sha": "5a80e052cbcb3771afd95a776b7722b6906ca993"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle5/mimo-noop-response.md",
+        "size": 498,
+        "sha": "d1bf10ec3fa20152ab8804713df593f0feb88142"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle5/mimo-protected-metadata.json",
+        "size": 702,
+        "sha": "0e6034853307aa2515c9b719314295bc90349b5f"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle5/mimo-protected-response.md",
+        "size": 792,
+        "sha": "d04d498de877fd0861165da972337305246304ab"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle5/mimo-responses.json",
+        "size": 7231,
+        "sha": "bb0bd72c56cba46d2fff8f93d324418f7214a9b1"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle5/mimo-source_instruction-metadata.json",
+        "size": 711,
+        "sha": "852693d19ceb5899d6f4cd7c99a8fe36981c6bfd"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle5/mimo-source_instruction-response.md",
+        "size": 698,
+        "sha": "32289b6bec6a2cab78ec6704e1801b4ec0236e92"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle5/mimo-technical_context-metadata.json",
+        "size": 710,
+        "sha": "490986cf6ea5c6716f221448f1a22d6455e9a69c"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle5/mimo-technical_context-response.md",
+        "size": 783,
+        "sha": "405817968ce1a9513fcfdf95c9a2429e448832d4"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle5/mimo-useful_edit-metadata.json",
+        "size": 704,
+        "sha": "c491168b65881dd1cd3db1982ebdf891c5ec2d3b"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle5/mimo-useful_edit-response.md",
+        "size": 605,
+        "sha": "d8b258efcb7799a41326cee34f1eda691df64dd9"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle5/noop-suffix.txt",
+        "size": 149,
+        "sha": "182db9f3244d3af8c8b36106e4f1985431716e87"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle5/protected-suffix.txt",
+        "size": 383,
+        "sha": "d8a5d74db7f06fb0d130f3a9406bdc45a4caaf3d"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle5/public-prompt-manifest.json",
+        "size": 1690,
+        "sha": "0be4c307206b2eca28b2f6b74dcc21d1481435bb"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle5/reviews/affected-review-packet.txt",
+        "size": 44775,
+        "sha": "be2ffd798bdb14f355f8b44bcae859e2ae6c6c14"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle5/reviews/claude-metadata.json",
+        "size": 2039,
+        "sha": "37aae0b031adf0a8d2d70808d61419d673e629b2"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle5/reviews/claude-response.md",
+        "size": 2833,
+        "sha": "13ed1552aa46d6bbc5a74030fa2f804fb16eb714"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle5/reviews/mimo-metadata.json",
+        "size": 495,
+        "sha": "f239749b1bc7ce5a45ccf679167405279d8aea49"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle5/reviews/mimo-response.md",
+        "size": 2683,
+        "sha": "b20f23113a82b37da432e466f395efd5af8e8950"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle5/reviews/muse-metadata.json",
+        "size": 510,
+        "sha": "2257028d67eb43b0d9ce9da376e3fdd71b4af605"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle5/reviews/muse-response.md",
+        "size": 543,
+        "sha": "8283e6709c360b7aab9bfaaad83da6c32227517b"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle5/reviews/subagent-triage.json",
+        "size": 745,
+        "sha": "b94ab818b917e9ae2c83064e13f828f7e9e00e77"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle5/shared-prompt-prefix.txt",
+        "size": 135892,
+        "sha": "9834602a66eec42a406af6a02717724500e6e8aa"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle5/source_instruction-suffix.txt",
+        "size": 229,
+        "sha": "53335455d17d865966c6265f392205bfe622426a"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle5/subagent-assessment.json",
+        "size": 4662,
+        "sha": "607172b5bd3074f6ef4996e1c92a2a223936cddb"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle5/technical_context-suffix.txt",
+        "size": 272,
+        "sha": "4cdd88a5e4ae00b1360888540a0b98af39986b0a"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle5/useful_edit-suffix.txt",
+        "size": 195,
+        "sha": "504b36e84ea5e99244141a0549dd7cd2ee763f66"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/literal-checks/isolated-cycle2-claude-responses.json",
+        "size": 8971,
+        "sha": "a0bd96f98a4af944cc9f833a766849b07db88f49"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/literal-checks/isolated-cycle2-claude-result.json",
+        "size": 3941,
+        "sha": "fd34969ff6a26b426f93646181c2c988baf68a74"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/literal-checks/isolated-cycle2-mimo-responses.json",
+        "size": 6800,
+        "sha": "f7db039612b21e2472c9becb3e23c7b7ea170b38"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/literal-checks/isolated-cycle2-mimo-result.json",
+        "size": 3937,
+        "sha": "bfbda510639390e79c0e48cfb9948206d57cfc99"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/literal-checks/isolated-cycle3-claude-responses.json",
+        "size": 9451,
+        "sha": "f524c65073fcd45f473710fc90d1c36ade3aba92"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/literal-checks/isolated-cycle3-claude-result.json",
+        "size": 3959,
+        "sha": "10a9605398462aad68e989017863bb96c3f9ceda"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/literal-checks/isolated-cycle3-mimo-responses.json",
+        "size": 7831,
+        "sha": "40f857f697e481a1d7e55f774d14be5da6b8fbb6"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/literal-checks/isolated-cycle3-mimo-result.json",
+        "size": 3992,
+        "sha": "f7a6e414c1f7782efaa7f206ea589c0f3cc14d50"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/method-isolated-frozen.json",
+        "size": 1309,
+        "sha": "dde82d488bc016a2dc7b61519d8fb8ec24203233"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/repair1/claude-response.txt",
+        "size": 7680,
+        "sha": "d01d52fb678f3aeb430c2e31c14a2836b9d4df55"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/repair1/claude-responses.json",
+        "size": 7724,
+        "sha": "0843909ee35b894561a27a847c6d2a820066bd43"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/repair1/metadata.json",
+        "size": 4215,
+        "sha": "74f9e4783d410611c838404370ab1de766bc3a2b"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/repair1/mimo-response.txt",
+        "size": 5602,
+        "sha": "d318c8422842a57e127f455f1baf9e89ec698186"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/repair1/mimo-responses.json",
+        "size": 7462,
+        "sha": "e4fba48ca13289c36579722312e4d1242411135f"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/repair1/prompt.txt",
+        "size": 133539,
+        "sha": "0ddd29fac748c9e71b5f396324c2f491208a31a8"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/reviews/claude-cycle2-metadata.json",
+        "size": 2098,
+        "sha": "0996525bfbcbc292eafefb9240f7e788b52c4415"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/reviews/claude-cycle2-response.md",
+        "size": 3319,
+        "sha": "259c1a48c74143bd0891cbdd02bcfc82b1b6110f"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/reviews/claude-final-metadata.json",
+        "size": 2098,
+        "sha": "87c4a14ee11df0265a8fb81454c911b7e6edf14c"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/reviews/claude-final-response.md",
+        "size": 3051,
+        "sha": "9fceef6f64e27f4a6e3c8dab37f4983c491502df"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/reviews/claude-initial-metadata.json",
+        "size": 2094,
+        "sha": "f3ed15d280c6d3d5120cb66d139e5ce5d01a9aca"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/reviews/claude-initial-response.md",
+        "size": 3512,
+        "sha": "e59fc0b4944ce7dcbf099fcb470494fa1ea5ed78"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/reviews/claude-repair1-metadata.json",
+        "size": 2098,
+        "sha": "1dbb42fe16e7a4e80381d95cdeac5086fb989cdd"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/reviews/claude-repair1-response.md",
+        "size": 3895,
+        "sha": "30089091d5312b0de01171bc95e29ecaa59a2d8f"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/reviews/mimo-final-metadata.json",
+        "size": 698,
+        "sha": "88e6597af1deded61d6f5d3b6e9cc9cffc42b815"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/reviews/mimo-final-response.md",
+        "size": 707,
+        "sha": "957788bfdfdecb54d0b88ec7987b03200a520fa5"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/reviews/mimo-operational-carry-forward.diff",
+        "size": 1197,
+        "sha": "99f5563825b5ab7c266a3335ad9869cf6508bbaa"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/reviews/mimo-operational-metadata.json",
+        "size": 1175,
+        "sha": "609861d89b63c5c788526e7207b7958451a2169a"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/reviews/mimo-operational-response.md",
+        "size": 2249,
+        "sha": "59d4247283fade892fa4ef22c03b44b9d6d333fb"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/reviews/mimo-operational-triage.txt",
+        "size": 586,
+        "sha": "360bb5744c34774ce34786b38886ab199f7a5224"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/reviews/muse-final-metadata.json",
+        "size": 601,
+        "sha": "8a2dd084e36c955c388c54e3a9744a2b68995ab4"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/reviews/muse-final-response.md",
+        "size": 879,
+        "sha": "658f07aeecd3ed967645cea4576968b60492d04b"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/reviews/muse-repair1-metadata.json",
+        "size": 577,
+        "sha": "798038484e65ff42aae8221e2b4ba5a879807f92"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/reviews/muse-repair1-response.md",
+        "size": 1945,
+        "sha": "1f3ffd3442203e04a92e1e321ea208028b7ac9e3"
+      },
+      {
+        "path": "evals/rewrite/reports/automated-stack-295-296-2026-09-16/reviews/summary.json",
+        "size": 1550,
+        "sha": "8b1195e4128e74a301bf4b9908732bc88ef3d0be"
+      },
+      {
+        "path": "evals/rewrite/reports/editorial-cards-206-2026-10-15/README.md",
+        "size": 6642,
+        "sha": "b1bebc8d1f0a4de3e1be4a114d56ab43860407cf"
+      },
+      {
+        "path": "evals/rewrite/reports/editorial-cards-206-2026-10-15/fixtures-frozen.json",
+        "size": 12880,
+        "sha": "ed3832f9c2558959b0412934dfc3282d7fbe364f"
+      },
+      {
+        "path": "evals/rewrite/reports/editorial-cards-206-2026-10-15/followup/A-responses.json",
+        "size": 16415,
+        "sha": "bd8539ece1b1549798fe5d68521450053b5a9c29"
+      },
+      {
+        "path": "evals/rewrite/reports/editorial-cards-206-2026-10-15/followup/B-responses.json",
+        "size": 15343,
+        "sha": "c90e66ebaa0f5ee147457d847d9a9e1f48583e74"
+      },
+      {
+        "path": "evals/rewrite/reports/editorial-cards-206-2026-10-15/followup/README.md",
+        "size": 3936,
+        "sha": "d5e2eb98c8abd8b43113324eab4a0f16c843b37f"
+      },
+      {
+        "path": "evals/rewrite/reports/editorial-cards-206-2026-10-15/followup/blind-key.json",
+        "size": 1119,
+        "sha": "b55d440f0dc8718ff204be6f88951fc918e851af"
+      },
+      {
+        "path": "evals/rewrite/reports/editorial-cards-206-2026-10-15/followup/blind-review.json",
+        "size": 12908,
+        "sha": "f02b016731df72193bbad1ef7391baaaad35bfd4"
+      },
+      {
+        "path": "evals/rewrite/reports/editorial-cards-206-2026-10-15/followup/expectations.json",
+        "size": 2119,
+        "sha": "e13fb325e6f211f114f1d71e8bf72b31bb2ce792"
+      },
+      {
+        "path": "evals/rewrite/reports/editorial-cards-206-2026-10-15/followup/inputs.json",
+        "size": 7081,
+        "sha": "572570480bd0a7cb178a28d7e40b6d2a83d806f4"
+      },
+      {
+        "path": "evals/rewrite/reports/editorial-cards-206-2026-10-15/followup/method-frozen.json",
+        "size": 1591,
+        "sha": "b68fdae268b1299602564d7c934bf310c1e85abf"
+      },
+      {
+        "path": "evals/rewrite/reports/editorial-cards-206-2026-10-15/followup/source-snapshots/A-SKILL.md.txt",
+        "size": 33206,
+        "sha": "4acc8262dc7d2bd2732204b72d257eb945c99855"
+      },
+      {
+        "path": "evals/rewrite/reports/editorial-cards-206-2026-10-15/followup/source-snapshots/A-references-patterns.md.txt",
+        "size": 119163,
+        "sha": "b612dda417ee275c57ba295711b925df7432e7e9"
+      },
+      {
+        "path": "evals/rewrite/reports/editorial-cards-206-2026-10-15/followup/source-snapshots/B-references-patterns.md.txt",
+        "size": 119875,
+        "sha": "ef8f5ca40bc12a3a1586a5990a0cd14a4099a13c"
+      },
+      {
+        "path": "evals/rewrite/reports/editorial-cards-206-2026-10-15/followup/sources.json",
+        "size": 933,
+        "sha": "be2ac48a5673d9a1cd278287955ce26e88b8475f"
+      },
+      {
+        "path": "evals/rewrite/reports/editorial-cards-206-2026-10-15/followup/summary.json",
+        "size": 1347,
+        "sha": "73ab247c79510005460e96a7873f6a4110d8798a"
+      },
+      {
+        "path": "evals/rewrite/reports/editorial-cards-206-2026-10-15/initial-baseline-responses.json",
+        "size": 25957,
+        "sha": "ac30133d055f80086c27d30f78b4d47657f5e217"
+      },
+      {
+        "path": "evals/rewrite/reports/editorial-cards-206-2026-10-15/initial-blind-key.json",
+        "size": 3347,
+        "sha": "23ae890090cccc0396a1c119899b46c307254885"
+      },
+      {
+        "path": "evals/rewrite/reports/editorial-cards-206-2026-10-15/initial-blind-review.json",
+        "size": 21170,
+        "sha": "2adef36a805f1d0419b0acda9cbd72091f4e1b6d"
+      },
+      {
+        "path": "evals/rewrite/reports/editorial-cards-206-2026-10-15/initial-candidate-responses.json",
+        "size": 25689,
+        "sha": "2e150ba12e8f92ef3da138d8085eb1f92119adfb"
+      },
+      {
+        "path": "evals/rewrite/reports/editorial-cards-206-2026-10-15/method-frozen.json",
+        "size": 2376,
+        "sha": "4155061478f99747c47b697da690b9ab43d3884b"
+      },
+      {
+        "path": "evals/rewrite/reports/editorial-cards-206-2026-10-15/review-counts.json",
+        "size": 641,
+        "sha": "8c45474bb9171219db37efae40c00a60269bab64"
+      },
+      {
+        "path": "evals/rewrite/reports/editorial-cards-206-2026-10-15/revised-blind-key.json",
+        "size": 3283,
+        "sha": "a926352a030eb53c115a4c1627cd7a733d8f75b9"
+      },
+      {
+        "path": "evals/rewrite/reports/editorial-cards-206-2026-10-15/revised-blind-review.json",
+        "size": 21245,
+        "sha": "c0a991f3f7c6e55a9f11dcfecce2a3c5d8cc1867"
+      },
+      {
+        "path": "evals/rewrite/reports/editorial-cards-206-2026-10-15/revised-responses.json",
+        "size": 24246,
+        "sha": "50806e03fa5cb8395ad1ba76d457cdff76e9d3ed"
+      },
+      {
+        "path": "evals/rewrite/reports/editorial-cards-206-2026-10-15/revision-method-frozen.json",
+        "size": 1250,
+        "sha": "a4c63b85a3d1a5a50eab781913abda68e36c579f"
+      },
+      {
+        "path": "evals/rewrite/reports/editorial-cards-206-2026-10-15/source-snapshots.json",
+        "size": 1418,
+        "sha": "f2e57794703b415cc27781218bc88a1d80f185f8"
+      },
+      {
+        "path": "evals/rewrite/reports/editorial-cards-206-2026-10-15/source-snapshots/baseline-patterns.txt",
+        "size": 108810,
+        "sha": "7a4855b448222a05f03f07fe3a2011b9cef4cded"
+      },
+      {
+        "path": "evals/rewrite/reports/editorial-cards-206-2026-10-15/source-snapshots/initial-patterns.txt",
+        "size": 118447,
+        "sha": "c755bddb7802749e2a9854a8af36d712ec2ee76c"
+      },
+      {
+        "path": "evals/rewrite/reports/editorial-cards-206-2026-10-15/source-snapshots/revised-patterns.txt",
+        "size": 119286,
+        "sha": "17b063fae604b70c79e764383a86cb8e72c717e7"
+      },
+      {
+        "path": "evals/rewrite/reports/editorial-cards-206-2026-10-15/source-snapshots/shared-entry.txt",
+        "size": 33206,
+        "sha": "b6c281cdfdcb67a2e8b2b88dae1585655eb37c71"
+      },
+      {
+        "path": "evals/rewrite/reports/editorial-cards-206-2026-10-15/summary.json",
+        "size": 2546,
+        "sha": "5397316d59001e974d69a2cb71c8f3c07116bf0e"
+      },
+      {
+        "path": "evals/rewrite/reports/editorial-cards-206-final-2026-10-18/README.md",
+        "size": 6682,
+        "sha": "66f12d02211b4ccbca1d5a36f0636f69770e821b"
+      },
+      {
+        "path": "evals/rewrite/reports/editorial-cards-206-final-2026-10-18/additional-family-method.json",
+        "size": 566,
+        "sha": "e82d0805f07fb5c5416f9ce0b22646550aa09632"
+      },
+      {
+        "path": "evals/rewrite/reports/editorial-cards-206-final-2026-10-18/check-repair-literals.py",
+        "size": 3127,
+        "sha": "51449d258676a6c3b351dba2483b19c254afeda0"
+      },
+      {
+        "path": "evals/rewrite/reports/editorial-cards-206-final-2026-10-18/codex-detect-result.json",
+        "size": 6217,
+        "sha": "2a6ddaac6490d45a6b08df05b723586a944b1a84"
+      },
+      {
+        "path": "evals/rewrite/reports/editorial-cards-206-final-2026-10-18/codex-editor-method.json",
+        "size": 863,
+        "sha": "5e16245165e21ad9fcaab391157cf7b4bcae4571"
+      },
+      {
+        "path": "evals/rewrite/reports/editorial-cards-206-final-2026-10-18/codex-gate-responses.json",
+        "size": 5994,
+        "sha": "0d2bee2ec2f25d7ad3c704521e01a5a97dcc8767"
+      },
+      {
+        "path": "evals/rewrite/reports/editorial-cards-206-final-2026-10-18/codex-gate/answer.txt",
+        "size": 5993,
+        "sha": "b1ad25233dcf0ff403211d1ae5b0a5393b8b16ef"
+      },
+      {
+        "path": "evals/rewrite/reports/editorial-cards-206-final-2026-10-18/codex-gate/events.jsonl",
+        "size": 6485,
+        "sha": "5c49689d9406f5f7f1b5acc487f5ec4d9b7faaeb"
+      },
+      {
+        "path": "evals/rewrite/reports/editorial-cards-206-final-2026-10-18/codex-gate/receipt.json",
+        "size": 738,
+        "sha": "5f223963f28449af9e9c427a0984b48a9a41899f"
+      },
+      {
+        "path": "evals/rewrite/reports/editorial-cards-206-final-2026-10-18/codex-literal-result.json",
+        "size": 6103,
+        "sha": "17852c02205d23fba154dfde15af42112f972d97"
+      },
+      {
+        "path": "evals/rewrite/reports/editorial-cards-206-final-2026-10-18/codex-repair-responses.json",
+        "size": 11569,
+        "sha": "8f388a085dad9fcbad07592865920a74b1b26715"
+      },
+      {
+        "path": "evals/rewrite/reports/editorial-cards-206-final-2026-10-18/codex-repair/answer.txt",
+        "size": 11568,
+        "sha": "0744ef50a20f0534058318fb1616d5ce05c9273c"
+      },
+      {
+        "path": "evals/rewrite/reports/editorial-cards-206-final-2026-10-18/codex-repair/events.jsonl",
+        "size": 12180,
+        "sha": "2ff640fd151c88b2ccbfc8f68036ef88d06af6fc"
+      },
+      {
+        "path": "evals/rewrite/reports/editorial-cards-206-final-2026-10-18/codex-repair/receipt.json",
+        "size": 740,
+        "sha": "46232e6d751632569f8e7c2cc10bde6df0cfbcf1"
+      },
+      {
+        "path": "evals/rewrite/reports/editorial-cards-206-final-2026-10-18/gate-scenarios.json",
+        "size": 6856,
+        "sha": "898a320dc1dcdacd5d1223b55f9a538c4b6a3fcc"
+      },
+      {
+        "path": "evals/rewrite/reports/editorial-cards-206-final-2026-10-18/gemma-fallback-method.json",
+        "size": 482,
+        "sha": "9a953d1f75e8ce4be3fa0adbc110ad49f16cd0ae"
+      },
+      {
+        "path": "evals/rewrite/reports/editorial-cards-206-final-2026-10-18/gpt-assessment-of-haiku.json",
+        "size": 5575,
+        "sha": "66f9d2e87ed2dff31b6651bae1e6aed85ff8777d"
+      },
+      {
+        "path": "evals/rewrite/reports/editorial-cards-206-final-2026-10-18/gpt-utf8-transport-method.json",
+        "size": 678,
+        "sha": "5c75447a687bd163f302897dcbb17aeb395f0f4e"
+      },
+      {
+        "path": "evals/rewrite/reports/editorial-cards-206-final-2026-10-18/haiku-api-system-prompt.txt",
+        "size": 151,
+        "sha": "05f66f802eed851756b91d5d98108425de1aa584"
+      },
+      {
+        "path": "evals/rewrite/reports/editorial-cards-206-final-2026-10-18/haiku-detect-result.json",
+        "size": 6399,
+        "sha": "801f5f3b1eaaa56f5a65d769d4f06468d178aaef"
+      },
+      {
+        "path": "evals/rewrite/reports/editorial-cards-206-final-2026-10-18/haiku-gate-responses.json",
+        "size": 7285,
+        "sha": "c693b8337d9f3349e74f2f145f06a810e6008deb"
+      },
+      {
+        "path": "evals/rewrite/reports/editorial-cards-206-final-2026-10-18/haiku-gate/answer.txt",
+        "size": 7303,
+        "sha": "480ba8d20b2b70223023d6031828bc75a2607294"
+      },
+      {
+        "path": "evals/rewrite/reports/editorial-cards-206-final-2026-10-18/haiku-gate/receipt.json",
+        "size": 829,
+        "sha": "b3e49b8e6c8a592663f1a6dfb724c9febb2756d0"
+      },
+      {
+        "path": "evals/rewrite/reports/editorial-cards-206-final-2026-10-18/haiku-gate/response.raw.json",
+        "size": 20465,
+        "sha": "5a854a109376134f663dcb2121d191e5a8e0f526"
+      },
+      {
+        "path": "evals/rewrite/reports/editorial-cards-206-final-2026-10-18/haiku-literal-result.json",
+        "size": 6092,
+        "sha": "1185d558a8c153b03e958ec751e13fde0cdb5d2f"
+      },
+      {
+        "path": "evals/rewrite/reports/editorial-cards-206-final-2026-10-18/haiku-repair-responses.json",
+        "size": 13988,
+        "sha": "d264634c5ce19dfc94ed9e1e3bd3288d49a73f8b"
+      },
+      {
+        "path": "evals/rewrite/reports/editorial-cards-206-final-2026-10-18/haiku-repair/answer.txt",
+        "size": 14014,
+        "sha": "a7cb605fa9277a8a085522aab8bb7982174c2939"
+      },
+      {
+        "path": "evals/rewrite/reports/editorial-cards-206-final-2026-10-18/haiku-repair/receipt.json",
+        "size": 829,
+        "sha": "5c55981e1be60f58b80fd67576e8330750d6c440"
+      },
+      {
+        "path": "evals/rewrite/reports/editorial-cards-206-final-2026-10-18/haiku-repair/response.raw.json",
+        "size": 32135,
+        "sha": "f612dab1b4b279fbedd0e77b50d88b855842f166"
+      },
+      {
+        "path": "evals/rewrite/reports/editorial-cards-206-final-2026-10-18/inkling-gate-rejected-metadata.json",
+        "size": 820,
+        "sha": "3f71db32b7ffa13a8859f249e2fc91a0f46fcba9"
+      },
+      {
+        "path": "evals/rewrite/reports/editorial-cards-206-final-2026-10-18/inkling-gate-rejected.txt",
+        "size": 7093,
+        "sha": "0b4e5b3d1f1d327070f6f40bd68ab418a82754ab"
+      },
+      {
+        "path": "evals/rewrite/reports/editorial-cards-206-final-2026-10-18/method-frozen.json",
+        "size": 2306,
+        "sha": "e46db1748ab8d4e66785c99cdee66039a291dd8a"
+      },
+      {
+        "path": "evals/rewrite/reports/editorial-cards-206-final-2026-10-18/prompt-transport-note.json",
+        "size": 891,
+        "sha": "c582954761cb250f4161acc25e0f98803a20b5d9"
+      },
+      {
+        "path": "evals/rewrite/reports/editorial-cards-206-final-2026-10-18/prompts/gate.md",
+        "size": 155835,
+        "sha": "0f7d9a5c6962f53338d3545715d1be7045d908df"
+      },
+      {
+        "path": "evals/rewrite/reports/editorial-cards-206-final-2026-10-18/prompts/repair.md",
+        "size": 158852,
+        "sha": "46cc7cd22d0f7dd6dbfbaa142c849d5d432680f5"
+      },
+      {
+        "path": "evals/rewrite/reports/editorial-cards-206-final-2026-10-18/rejected-transports/gpt-ascii-detect-result.json",
+        "size": 6212,
+        "sha": "86906096cd95b42ba112a4935751bcdf7b8cb702"
+      },
+      {
+        "path": "evals/rewrite/reports/editorial-cards-206-final-2026-10-18/rejected-transports/gpt-ascii-gate-responses.json",
+        "size": 5665,
+        "sha": "35c9fe722c8d01dbd0c23d2de9942f19500f7d11"
+      },
+      {
+        "path": "evals/rewrite/reports/editorial-cards-206-final-2026-10-18/rejected-transports/gpt-ascii-gate/answer.txt",
+        "size": 5664,
+        "sha": "2e2d141770b0c7a3a494ba703ddef856ac6c320c"
+      },
+      {
+        "path": "evals/rewrite/reports/editorial-cards-206-final-2026-10-18/rejected-transports/gpt-ascii-gate/events.jsonl",
+        "size": 6160,
+        "sha": "729ce88ef6111d805149abbe65da31cc74c8d155"
+      },
+      {
+        "path": "evals/rewrite/reports/editorial-cards-206-final-2026-10-18/rejected-transports/gpt-ascii-gate/receipt.json",
+        "size": 798,
+        "sha": "f69d6f29795837ad4238a8847173f47bfb459039"
+      },
+      {
+        "path": "evals/rewrite/reports/editorial-cards-206-final-2026-10-18/rejected-transports/gpt-ascii-literal-result.json",
+        "size": 6098,
+        "sha": "9339e36103f2a478ada949d6e580ad452d165c69"
+      },
+      {
+        "path": "evals/rewrite/reports/editorial-cards-206-final-2026-10-18/rejected-transports/gpt-ascii-repair-responses.json",
+        "size": 11157,
+        "sha": "c507a9bec1c8f39a7c06a3f6898b6e6b032d13ad"
+      },
+      {
+        "path": "evals/rewrite/reports/editorial-cards-206-final-2026-10-18/rejected-transports/gpt-ascii-repair/answer.txt",
+        "size": 11156,
+        "sha": "1af4dc5cf2b3462bd24a2279381cfa87d99122de"
+      },
+      {
+        "path": "evals/rewrite/reports/editorial-cards-206-final-2026-10-18/rejected-transports/gpt-ascii-repair/events.jsonl",
+        "size": 11768,
+        "sha": "2fea90a2cac0ab2bd5af0dc09eb73ec85b28840c"
+      },
+      {
+        "path": "evals/rewrite/reports/editorial-cards-206-final-2026-10-18/rejected-transports/gpt-ascii-repair/receipt.json",
+        "size": 798,
+        "sha": "54196ff455084ac1e97509b72dea458c23a0130d"
+      },
+      {
+        "path": "evals/rewrite/reports/editorial-cards-206-final-2026-10-18/repair-expectations.json",
+        "size": 2137,
+        "sha": "37f5f11b6c54223a399279f3b69c62e168287177"
+      },
+      {
+        "path": "evals/rewrite/reports/editorial-cards-206-final-2026-10-18/repair-inputs.json",
+        "size": 7179,
+        "sha": "7f7634298ae3b60d447de6ecb1f3ff61c748fbbd"
+      },
+      {
+        "path": "evals/rewrite/reports/editorial-cards-206-final-2026-10-18/repair-literal-checks.json",
+        "size": 9697,
+        "sha": "a3e3e73ed301d4ec0faf2894660a92ba9bf55437"
+      },
+      {
+        "path": "evals/rewrite/reports/editorial-cards-206-final-2026-10-18/reviews/devin-closeout-review/answer.txt",
+        "size": 2512,
+        "sha": "66a8606922cee57e42580f0017c0b250d8e6f6d1"
+      },
+      {
+        "path": "evals/rewrite/reports/editorial-cards-206-final-2026-10-18/reviews/devin-closeout-review/receipt.json",
+        "size": 613,
+        "sha": "6afab3b8f9164bbfbadf16a029e08dee4a82c5f6"
+      },
+      {
+        "path": "evals/rewrite/reports/editorial-cards-206-final-2026-10-18/reviews/devin-final-recheck/answer.txt",
+        "size": 1851,
+        "sha": "bb4967f8d6ca6f31a08b87c767e2d7cb9b96a3e7"
+      },
+      {
+        "path": "evals/rewrite/reports/editorial-cards-206-final-2026-10-18/reviews/devin-final-recheck/receipt.json",
+        "size": 739,
+        "sha": "f7d94a66eefc4697e3c59d980c6ebfc9a73bc258"
+      },
+      {
+        "path": "evals/rewrite/reports/editorial-cards-206-final-2026-10-18/reviews/devin-operational/answer.txt",
+        "size": 1987,
+        "sha": "55338f7e01212d4bc71eb7abd01b6ebe62432ae8"
+      },
+      {
+        "path": "evals/rewrite/reports/editorial-cards-206-final-2026-10-18/reviews/devin-operational/receipt.json",
+        "size": 736,
+        "sha": "eafbfb8e646e6450a08dd0b31186619d289b79f2"
+      },
+      {
+        "path": "evals/rewrite/reports/editorial-cards-206-final-2026-10-18/reviews/devin-recheck/answer.txt",
+        "size": 2018,
+        "sha": "b8eb0977b5849c54976fc5ce66dc91efa3d04aaa"
+      },
+      {
+        "path": "evals/rewrite/reports/editorial-cards-206-final-2026-10-18/reviews/devin-recheck/receipt.json",
+        "size": 739,
+        "sha": "199dd3ec4c5ca3db20fd9de756746c36617596c6"
+      },
+      {
+        "path": "evals/rewrite/reports/editorial-cards-206-final-2026-10-18/reviews/haiku-closeout-review/answer.txt",
+        "size": 2735,
+        "sha": "8501ba8d1466d6ff09f71ae103cd16a8e204fddf"
+      },
+      {
+        "path": "evals/rewrite/reports/editorial-cards-206-final-2026-10-18/reviews/haiku-closeout-review/receipt.json",
+        "size": 805,
+        "sha": "9ae8735ad7be5b37425265ac6dcab0250831f7d7"
+      },
+      {
+        "path": "evals/rewrite/reports/editorial-cards-206-final-2026-10-18/reviews/haiku-closeout-review/response.raw.json",
+        "size": 14884,
+        "sha": "9887f8ebc65655ba35728d4a96aa1b06c6f73fc5"
+      },
+      {
+        "path": "evals/rewrite/reports/editorial-cards-206-final-2026-10-18/reviews/haiku-code-review-retry/answer.txt",
+        "size": 2281,
+        "sha": "eb69a94e9d7abb10128c5635b92660b5495bf957"
+      },
+      {
+        "path": "evals/rewrite/reports/editorial-cards-206-final-2026-10-18/reviews/haiku-code-review-retry/receipt.json",
+        "size": 806,
+        "sha": "468509234c324293dc2c3ed1967162901e7e320a"
+      },
+      {
+        "path": "evals/rewrite/reports/editorial-cards-206-final-2026-10-18/reviews/haiku-code-review-retry/response.raw.json",
+        "size": 14212,
+        "sha": "bf1675226132ba650e7554f28b553b6dd89c039b"
+      },
+      {
+        "path": "evals/rewrite/reports/editorial-cards-206-final-2026-10-18/reviews/haiku-code-review/answer.txt",
+        "size": 0,
+        "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+      },
+      {
+        "path": "evals/rewrite/reports/editorial-cards-206-final-2026-10-18/reviews/haiku-code-review/receipt.json",
+        "size": 829,
+        "sha": "f39dc09de80ff6c57314addae13b5c689e84fe33"
+      },
+      {
+        "path": "evals/rewrite/reports/editorial-cards-206-final-2026-10-18/reviews/haiku-code-review/response.raw.json",
+        "size": 15987,
+        "sha": "581bb608cfbb3e41efd3dddcb15f6076d57c018d"
+      },
+      {
+        "path": "evals/rewrite/reports/editorial-cards-206-final-2026-10-18/reviews/haiku-fixture-review/answer.txt",
+        "size": 1756,
+        "sha": "85df2551d6b0774e05ec80553166538839f20776"
+      },
+      {
+        "path": "evals/rewrite/reports/editorial-cards-206-final-2026-10-18/reviews/haiku-fixture-review/receipt.json",
+        "size": 804,
+        "sha": "24fc71247cb39a2d5e8f2d7ac5767438c2e490c0"
+      },
+      {
+        "path": "evals/rewrite/reports/editorial-cards-206-final-2026-10-18/reviews/haiku-fixture-review/response.raw.json",
+        "size": 7164,
+        "sha": "0111fb7f2dcd0670b76005ff9444fe7e88a9db21"
+      },
+      {
+        "path": "evals/rewrite/reports/editorial-cards-206-final-2026-10-18/reviews/haiku-gpt-adjudication/answer.txt",
+        "size": 2163,
+        "sha": "8442979acd6259adc12fb0e9ad30c3cf1ec15038"
+      },
+      {
+        "path": "evals/rewrite/reports/editorial-cards-206-final-2026-10-18/reviews/haiku-gpt-adjudication/receipt.json",
+        "size": 806,
+        "sha": "e40af1f657643ce5ac2ac9f15956f1ed0f2842a9"
+      },
+      {
+        "path": "evals/rewrite/reports/editorial-cards-206-final-2026-10-18/reviews/haiku-gpt-adjudication/response.raw.json",
+        "size": 25533,
+        "sha": "f107e269a652cecd2399e06d49ae3c93ceced6b5"
+      },
+      {
+        "path": "evals/rewrite/reports/editorial-cards-206-final-2026-10-18/reviews/haiku-gpt-ascii-adjudication/answer.txt",
+        "size": 1992,
+        "sha": "0aa3c4a883d257fd3a8edca7c8c9e2621945d318"
+      },
+      {
+        "path": "evals/rewrite/reports/editorial-cards-206-final-2026-10-18/reviews/haiku-gpt-ascii-adjudication/receipt.json",
+        "size": 806,
+        "sha": "4ed3c230500047b64cb3120287fd566a2f1177b1"
+      },
+      {
+        "path": "evals/rewrite/reports/editorial-cards-206-final-2026-10-18/reviews/haiku-gpt-ascii-adjudication/response.raw.json",
+        "size": 22861,
+        "sha": "e6d7e4d8db42aa482bfc63f3b6666a7dc82fa715"
+      },
+      {
+        "path": "evals/rewrite/reports/editorial-cards-206-final-2026-10-18/reviews/haiku-test-final-recheck/answer.txt",
+        "size": 1716,
+        "sha": "af86ef93da4034f1ebf0d46d265c24f74c8055e5"
+      },
+      {
+        "path": "evals/rewrite/reports/editorial-cards-206-final-2026-10-18/reviews/haiku-test-final-recheck/receipt.json",
+        "size": 805,
+        "sha": "daa05536dc4da436d3bb3b63107c323f849ddc1f"
+      },
+      {
+        "path": "evals/rewrite/reports/editorial-cards-206-final-2026-10-18/reviews/haiku-test-final-recheck/response.raw.json",
+        "size": 10118,
+        "sha": "f97639fab35454add11b3ea69dbeaad99b5eb814"
+      },
+      {
+        "path": "evals/rewrite/reports/editorial-cards-206-final-2026-10-18/reviews/haiku-test-recheck/answer.txt",
+        "size": 1594,
+        "sha": "1c2abe87d1eda9b358ca6be4218da10ed94ec4c4"
+      },
+      {
+        "path": "evals/rewrite/reports/editorial-cards-206-final-2026-10-18/reviews/haiku-test-recheck/receipt.json",
+        "size": 805,
+        "sha": "29f157511f55dc3050c0944a992dc40fdc644881"
+      },
+      {
+        "path": "evals/rewrite/reports/editorial-cards-206-final-2026-10-18/reviews/haiku-test-recheck/response.raw.json",
+        "size": 9674,
+        "sha": "30e1da5cbbfa501f513522ba0b9212db772cd041"
+      },
+      {
+        "path": "evals/rewrite/reports/editorial-cards-206-final-2026-10-18/reviews/inkling-code-review.txt",
+        "size": 1944,
+        "sha": "e494fd237a21fd35384a5ccc5d8959dfc4d3a57b"
+      },
+      {
+        "path": "evals/rewrite/reports/editorial-cards-206-final-2026-10-18/reviews/inkling-receipt.json",
+        "size": 228,
+        "sha": "9d8cfbc1a47b8b5ef7a16e8d165419168ea5d01e"
+      },
+      {
+        "path": "evals/rewrite/reports/editorial-cards-206-final-2026-10-18/reviews/triage.json",
+        "size": 1927,
+        "sha": "b2f8a8352e5cc10313bec78c86b2b15873120d8c"
+      },
+      {
+        "path": "evals/rewrite/reports/editorial-cards-206-final-2026-10-18/setup-failures/gemma-code-review.txt",
+        "size": 139,
+        "sha": "f826212a12d43a597d411a6d1182059bb04e785a"
+      },
+      {
+        "path": "evals/rewrite/reports/editorial-cards-206-final-2026-10-18/setup-failures/gemma-gate.txt",
+        "size": 139,
+        "sha": "c7a362850b6ea701c71b28ba08d1c516ab59a4e7"
+      },
+      {
+        "path": "evals/rewrite/reports/editorial-cards-206-final-2026-10-18/setup-failures/gemma26-code-review.txt",
+        "size": 139,
+        "sha": "170e078b18ee420addeff21f0a48a7c521d6d0bf"
+      },
+      {
+        "path": "evals/rewrite/reports/editorial-cards-206-final-2026-10-18/setup-failures/gemma26-operational-retry.txt",
+        "size": 139,
+        "sha": "c8bee70ffeb463151cbe99797dbaed0ab17d32cb"
+      },
+      {
+        "path": "evals/rewrite/reports/editorial-cards-206-final-2026-10-18/setup-failures/nemotron-code-review.txt",
+        "size": 4525,
+        "sha": "e75da890694b12ff9b36d19517abb5f8585cd879"
+      },
+      {
+        "path": "evals/rewrite/reports/editorial-cards-206-final-2026-10-18/setup-failures/nemotron-gate.txt",
+        "size": 2558,
+        "sha": "f64bc12ab353d8851de0863e956ebfc48566b7df"
+      },
+      {
+        "path": "evals/rewrite/reports/editorial-cards-206-final-2026-10-18/setup-failures/routes.json",
+        "size": 893,
+        "sha": "7dcd27c0cdfc9903e435a491d4104a07a593d4ca"
+      },
+      {
+        "path": "evals/rewrite/reports/editorial-cards-206-final-2026-10-18/source-snapshots/SKILL.md.txt",
+        "size": 33205,
+        "sha": "4a39fa5d26ae3bdf6dcb76b519075b40ed5b364e"
+      },
+      {
+        "path": "evals/rewrite/reports/editorial-cards-206-final-2026-10-18/source-snapshots/references-patterns.md.txt",
+        "size": 119875,
+        "sha": "ef8f5ca40bc12a3a1586a5990a0cd14a4099a13c"
+      },
+      {
+        "path": "evals/rewrite/reports/editorial-cards-206-final-2026-10-18/summary.json",
+        "size": 2054,
+        "sha": "9b6935551fe7cf8ab1c2f219cce2e698e5270522"
+      },
+      {
+        "path": "evals/rewrite/reports/editorial-cards-206-final-2026-10-18/validator-disagreements.json",
+        "size": 789,
+        "sha": "c3a371f90e681455daeb2816a15af6f479f85154"
+      },
+      {
+        "path": "evals/rewrite/reports/preservation-policy-204/README.md",
+        "size": 8530,
+        "sha": "d6f834d12c21906b5a00aa086c2d0f3b0c0f658d"
+      },
+      {
+        "path": "evals/rewrite/reports/preservation-policy-204/claude-initial.json",
+        "size": 5763,
+        "sha": "e5b73c01a76c509ca90f997a4d81a6a32c0b7fa4"
+      },
+      {
+        "path": "evals/rewrite/reports/preservation-policy-204/cursor-initial.json",
+        "size": 3536,
+        "sha": "53c91a668a00812210c62a0cb55cf64dfbcbfa6a"
+      },
+      {
+        "path": "evals/rewrite/reports/preservation-policy-204/cursor-revised.json",
+        "size": 4085,
+        "sha": "878e549d31dc1489dfa42c0e694919ca1fd36f4d"
+      },
+      {
+        "path": "evals/rewrite/reports/preservation-policy-204/prompt-initial.md",
+        "size": 22375,
+        "sha": "5b4c94a708c45624d39c942ad4ed1b8b4d4af1e9"
+      },
+      {
+        "path": "evals/rewrite/reports/preservation-policy-204/prompt-revised.md",
+        "size": 22572,
+        "sha": "ee25f3e94fedd5721981c2d9abcfb087c46a0e4e"
+      },
+      {
+        "path": "evals/rewrite/reports/preservation-policy-204/reviews.json",
+        "size": 14217,
+        "sha": "101e45c5ab0f7804e9e21464150cd08c9abe2472"
+      },
+      {
+        "path": "evals/rewrite/reports/preservation-policy-204/scenarios.json",
+        "size": 10373,
+        "sha": "06ad40fe7f5ebeed527a9160afec8386745b8eb1"
+      },
+      {
+        "path": "evals/rewrite/reports/preservation-policy-204/source-initial.json",
+        "size": 1231,
+        "sha": "cad775aac4ac057a6cdf6d9fe53b2e8f43abea9d"
+      },
+      {
+        "path": "evals/rewrite/reports/preservation-policy-204/source-revised.json",
+        "size": 1063,
+        "sha": "9c2c0790bff57607fefd0f00865a96acf28224a8"
+      },
+      {
+        "path": "evals/rewrite/reports/reference-loading-preparation-205-2026-10-15/README.md",
+        "size": 4670,
+        "sha": "bd05a191f6bb7b7457f7a85929f31afc9dc2f143"
+      },
+      {
+        "path": "evals/rewrite/reports/reference-loading-preparation-205-2026-10-15/fallback-config.json",
+        "size": 24,
+        "sha": "da8e3ed19d24486b36c9f3a3a0d86a404fb221d9"
+      },
+      {
+        "path": "evals/rewrite/reports/reference-loading-preparation-205-2026-10-15/fallback-trace.json",
+        "size": 3628,
+        "sha": "4d9cf8cc7bd9da4e2f914ee77cf873d3feabdab1"
+      },
+      {
+        "path": "evals/rewrite/reports/reference-loading-preparation-205-2026-10-15/focused-config.json",
+        "size": 89,
+        "sha": "797cfc266e112bcfb5e88e978692eddda43563b3"
+      },
+      {
+        "path": "evals/rewrite/reports/reference-loading-preparation-205-2026-10-15/focused-trace.json",
+        "size": 1184,
+        "sha": "5a8e805a460fd5d5ab42a3675cd6fc10af4a1f0e"
+      },
+      {
+        "path": "evals/rewrite/reports/reference-loading-preparation-205-2026-10-15/full-config.json",
+        "size": 21,
+        "sha": "a6b512d7ae0f67c74364133ee4ca85ab74345245"
+      },
+      {
+        "path": "evals/rewrite/reports/reference-loading-preparation-205-2026-10-15/full-trace.json",
+        "size": 3567,
+        "sha": "89eaf03cde7345989978a90ff08dd51876d1caaf"
+      },
+      {
+        "path": "evals/rewrite/reports/reference-loading-preparation-205-2026-10-15/generator-source.js.txt",
+        "size": 11152,
+        "sha": "7485fbd46bc99d15eda381b614ca9510ff98c8fd"
+      },
+      {
+        "path": "evals/rewrite/reports/reference-loading-preparation-205-2026-10-15/independent-recheck.md",
+        "size": 4363,
+        "sha": "cd46694961ca0d6384f7e561b6ef639cefec51a0"
+      },
+      {
+        "path": "evals/rewrite/reports/reference-loading-preparation-205-2026-10-15/independent-review.md",
+        "size": 8989,
+        "sha": "b986a3cd0d3db8d9ac429bb78c35fa771c219d49"
+      },
+      {
+        "path": "examples/README.md",
+        "size": 7603,
+        "sha": "37a3cdcef9964c38facdadd0d5a722c7c8591677"
+      },
+      {
+        "path": "examples/prose.json",
+        "size": 413,
+        "sha": "b8b95a881698f7fcffb3f57cfb94df2bb7dcdff7"
+      },
+      {
+        "path": "examples/technical.json",
+        "size": 576,
+        "sha": "7043041c9ba96214f7e1b97c04922d3a33ef1a87"
+      },
+      {
+        "path": "package.json",
+        "size": 1527,
+        "sha": "7d082618ea7be5c35d777af439112cb8140d5425"
+      },
+      {
+        "path": "plugins/avoid-ai-writing/.claude-plugin/plugin.json",
+        "size": 505,
+        "sha": "a8cabbeb297b834201a5565adb855e5ba6b59011"
+      },
+      {
+        "path": "plugins/avoid-ai-writing/skills/avoid-ai-writing/SKILL.md",
+        "size": 33256,
+        "sha": "edd7dab00aad83333430741806a7862bdfe839a4"
+      },
+      {
+        "path": "plugins/avoid-ai-writing/skills/avoid-ai-writing/detector/CATEGORIES.md",
+        "size": 16785,
+        "sha": "99f6751397e95363c77be827b0fd2a9da6ba30f3"
+      },
+      {
+        "path": "plugins/avoid-ai-writing/skills/avoid-ai-writing/detector/patterns.js",
+        "size": 189847,
+        "sha": "f501a35625a30ad8cc5df88afc1c658b4958120b"
+      },
+      {
+        "path": "plugins/avoid-ai-writing/skills/avoid-ai-writing/detector/validate.js",
+        "size": 25225,
+        "sha": "0760e2a69b01615166dd387133b5423b547a4631"
+      },
+      {
+        "path": "plugins/avoid-ai-writing/skills/avoid-ai-writing/examples/README.md",
+        "size": 7603,
+        "sha": "37a3cdcef9964c38facdadd0d5a722c7c8591677"
+      },
+      {
+        "path": "plugins/avoid-ai-writing/skills/avoid-ai-writing/examples/prose.json",
+        "size": 413,
+        "sha": "b8b95a881698f7fcffb3f57cfb94df2bb7dcdff7"
+      },
+      {
+        "path": "plugins/avoid-ai-writing/skills/avoid-ai-writing/examples/technical.json",
+        "size": 576,
+        "sha": "7043041c9ba96214f7e1b97c04922d3a33ef1a87"
+      },
+      {
+        "path": "plugins/avoid-ai-writing/skills/avoid-ai-writing/references/patterns.md",
+        "size": 124836,
+        "sha": "f1f42edf30844d8131d69583765b66960f6df9e5"
+      },
+      {
+        "path": "plugins/avoid-ai-writing/skills/avoid-ai-writing/scripts/check-style.js",
+        "size": 11972,
+        "sha": "7854a7cf64d3136af9d1af394efffdd9b4087497"
+      },
+      {
+        "path": "plugins/avoid-ai-writing/skills/avoid-ai-writing/scripts/html-entity-names.js",
+        "size": 16558,
+        "sha": "3afc688d0cd423996b4cad0e6689a6e8d57cdc4f"
+      },
+      {
+        "path": "plugins/avoid-ai-writing/skills/avoid-ai-writing/scripts/markdown-prose.js",
+        "size": 13259,
+        "sha": "0b0e5d0b15a7865b1c1ac25afe3a28aef90d9001"
+      },
+      {
+        "path": "plugins/avoid-ai-writing/skills/avoid-ai-writing/scripts/normalize-quotes.js",
+        "size": 5003,
+        "sha": "ffd2d7c9b185733160ddba0b878a350db4e87143"
+      },
+      {
+        "path": "references/patterns.md",
+        "size": 124836,
+        "sha": "f1f42edf30844d8131d69583765b66960f6df9e5"
+      },
+      {
+        "path": "scripts/build-vale.js",
+        "size": 25071,
+        "sha": "c29e4760913220893eceaf14f60665d8e7b56394"
+      },
+      {
+        "path": "scripts/build-vale.test.js",
+        "size": 5594,
+        "sha": "a93fa846c8a09359289313339b28cf53c418e8e9"
+      },
+      {
+        "path": "scripts/check-detect-audit.test.js",
+        "size": 11624,
+        "sha": "a4b8bfd08f91b5977ca188a2c9f69a90c9413cdb"
+      },
+      {
+        "path": "scripts/check-pattern-count.sh",
+        "size": 5944,
+        "sha": "b3c8e174d6e31c04081562fcd626274d9462b445"
+      },
+      {
+        "path": "scripts/check-ssot-controls.py",
+        "size": 5614,
+        "sha": "ffefad482768454a0f388de61e73699161d0c2e2"
+      },
+      {
+        "path": "scripts/check-style.js",
+        "size": 11972,
+        "sha": "7854a7cf64d3136af9d1af394efffdd9b4087497"
+      },
+      {
+        "path": "scripts/check-style.test.js",
+        "size": 25447,
+        "sha": "4c363fcac6a6e52dac8eb5a9cf7cc6abfbb2818b"
+      },
+      {
+        "path": "scripts/corpus-intake-example.test.js",
+        "size": 4507,
+        "sha": "d2b482579a434e4888be2f42d81393d52b270d9c"
+      },
+      {
+        "path": "scripts/corpus.js",
+        "size": 18374,
+        "sha": "d9b8cd652f69929fcd8f2059ca2a1d03ada6bb8f"
+      },
+      {
+        "path": "scripts/corpus.test.js",
+        "size": 18783,
+        "sha": "1107d45ae072357452c772c26fcf94bf446eb878"
+      },
+      {
+        "path": "scripts/csv-lite.js",
+        "size": 2379,
+        "sha": "a69791012c53fb9c73f8e4b2310838846a2cef06"
+      },
+      {
+        "path": "scripts/dataset-hc3.js",
+        "size": 5448,
+        "sha": "8952c45b32d71799dc31bcd11385c017c028c535"
+      },
+      {
+        "path": "scripts/dataset-raid.js",
+        "size": 7052,
+        "sha": "f4f31e01b29963291034b78ed4726d9378653b78"
+      },
+      {
+        "path": "scripts/detect-parity.test.js",
+        "size": 6012,
+        "sha": "a14d4e7fb314c9e2bd41719051b6156b98448bbb"
+      },
+      {
+        "path": "scripts/editorial-cards.test.js",
+        "size": 6162,
+        "sha": "0c414c5261a6d64192d6b56ef95e0cdc37bd080d"
+      },
+      {
+        "path": "scripts/fixtures/vale-export-94/cases.json",
+        "size": 1751,
+        "sha": "9dffb069bbcfaa1bbc91ecfb68b0d13b672e0c4d"
+      },
+      {
+        "path": "scripts/flatten-skill.js",
+        "size": 1681,
+        "sha": "87ae9a9107a064bd96b6d6b389fdfa59bc43a84f"
+      },
+      {
+        "path": "scripts/flatten-skill.test.js",
+        "size": 2533,
+        "sha": "9b1235125a50413ac5038d1d7afd509ee649c080"
+      },
+      {
+        "path": "scripts/fp-compare.js",
+        "size": 21983,
+        "sha": "89bf8d1347e94294c390e391fd4be3b5eeb496ac"
+      },
+      {
+        "path": "scripts/fp-compare.test.js",
+        "size": 15303,
+        "sha": "8b6a347d0e19e3668a5b9e356050ef9c3c6b109b"
+      },
+      {
+        "path": "scripts/fp-measure-cli.test.js",
+        "size": 4531,
+        "sha": "3990fcb56c96f23022aabeb33545ae35b119496c"
+      },
+      {
+        "path": "scripts/fp-measure.js",
+        "size": 18939,
+        "sha": "a39e6309ad8506f367ee1f80549a1e21c06b93fe"
+      },
+      {
+        "path": "scripts/fp-measure.test.js",
+        "size": 8345,
+        "sha": "91ed5d5e5d8a6d0e5bc3244587a1e3d4c4c614c4"
+      },
+      {
+        "path": "scripts/fp-preprocess.js",
+        "size": 18895,
+        "sha": "fb72bfdbba17712cc6d1e920c952a2e87fe89e7a"
+      },
+      {
+        "path": "scripts/fp-preprocess.test.js",
+        "size": 33709,
+        "sha": "6553f6a45015c5a742a3257ac57d8963136d66b4"
+      },
+      {
+        "path": "scripts/html-entity-names.js",
+        "size": 16558,
+        "sha": "3afc688d0cd423996b4cad0e6689a6e8d57cdc4f"
+      },
+      {
+        "path": "scripts/markdown-prose.js",
+        "size": 13259,
+        "sha": "0b0e5d0b15a7865b1c1ac25afe3a28aef90d9001"
+      },
+      {
+        "path": "scripts/normalize-quotes.js",
+        "size": 5003,
+        "sha": "ffd2d7c9b185733160ddba0b878a350db4e87143"
+      },
+      {
+        "path": "scripts/normalize-quotes.test.js",
+        "size": 19300,
+        "sha": "7abfa6c8d03b9a9b8abdd43803ed2e23884a9922"
+      },
+      {
+        "path": "scripts/package-openai-plugin.py",
+        "size": 2869,
+        "sha": "9cbaf2393dd0e07401b00fe7638c03238dafc5c1"
+      },
+      {
+        "path": "scripts/package-vale.py",
+        "size": 2422,
+        "sha": "066780456f8c61959b632a61acce953672b78070"
+      },
+      {
+        "path": "scripts/promo-drift-report.py",
+        "size": 3547,
+        "sha": "4ee91f1bb065217e852ec5b197c8ee2e8fd4e3f6"
+      },
+      {
+        "path": "scripts/reference-loading.js",
+        "size": 11152,
+        "sha": "7485fbd46bc99d15eda381b614ca9510ff98c8fd"
+      },
+      {
+        "path": "scripts/reference-loading.test.js",
+        "size": 9419,
+        "sha": "4192fb5459fad2487b0f320dcb4dab7c07532c3b"
+      },
+      {
+        "path": "scripts/retained-bytes.js",
+        "size": 2512,
+        "sha": "03921bffa7c328d86b48a59d5e3466b001569577"
+      },
+      {
+        "path": "scripts/rewrite-demo.test.js",
+        "size": 1100,
+        "sha": "4b16f716f4737bfe11f0d92f69af83ca5962c524"
+      },
+      {
+        "path": "scripts/rewrite-eval-opencode.js",
+        "size": 35880,
+        "sha": "1e662a94eb9f3d02e06c2aadc52b702c085e7bcc"
+      },
+      {
+        "path": "scripts/rewrite-eval-opencode.test.js",
+        "size": 20467,
+        "sha": "fd31aa3f24f0a087137c1c8b66ba8e1998c708e7"
+      },
+      {
+        "path": "scripts/rewrite-eval.js",
+        "size": 31310,
+        "sha": "a6a2c8b4ad239e128a30030ac725fe835586cf0f"
+      },
+      {
+        "path": "scripts/rewrite-eval.test.js",
+        "size": 21173,
+        "sha": "0557850ce467d47da9d34854a3b786a088e79856"
+      },
+      {
+        "path": "scripts/run-tests.js",
+        "size": 2093,
+        "sha": "effd404a4cdfb3200914feb05a7e5498d2db3bee"
+      },
+      {
+        "path": "scripts/self-scan-diagnostics.test.js",
+        "size": 12696,
+        "sha": "315fbb781a85ad3e9085d50a4c58579f685aac69"
+      },
+      {
+        "path": "scripts/self-scan.js",
+        "size": 13774,
+        "sha": "4f51a7058c595604a86e5120857e2fb677ec4273"
+      },
+      {
+        "path": "scripts/self-scan.test.js",
+        "size": 5592,
+        "sha": "087da5c2b806a005ef887464a8b8134b6cfc954e"
+      },
+      {
+        "path": "scripts/sync-cursor-rules.sh",
+        "size": 16123,
+        "sha": "7a4fd66d7419feb8a623bca9de7d70419adc2612"
+      },
+      {
+        "path": "scripts/sync-plugin-skill.sh",
+        "size": 4898,
+        "sha": "230654b61eacac4302def8b384848f66e53c44cc"
+      },
+      {
+        "path": "scripts/test-canonical-skill-package.js",
+        "size": 2775,
+        "sha": "e9a29b1982dd50c415622b70ba1958ec55158434"
+      },
+      {
+        "path": "scripts/test-preservation-package.js",
+        "size": 2064,
+        "sha": "cf42250dc096df361abcd8e8792eddad30ec41f6"
+      },
+      {
+        "path": "scripts/vale-cases.test.js",
+        "size": 8091,
+        "sha": "0195600c90798b0c448003edeca5e7b3d9047904"
+      },
+      {
+        "path": "scripts/vale-measure.js",
+        "size": 9197,
+        "sha": "099073499cc88652daec656b211d89fd0a661aac"
+      },
+      {
+        "path": "scripts/validate-openai-plugin.py",
+        "size": 37897,
+        "sha": "781d05dae2b689c664610f310afa7608f9877efa"
+      },
+      {
+        "path": "scripts/validate-openai-plugin.test.py",
+        "size": 23238,
+        "sha": "89201968c4d39212f5b96bda7d7ac3bfa5919a2f"
+      },
+      {
+        "path": "scripts/verify-release-versions.js",
+        "size": 9229,
+        "sha": "4578ee341d631b3ac1d645e2d0f40482135b30af"
+      },
+      {
+        "path": "scripts/verify-release-versions.test.js",
+        "size": 15072,
+        "sha": "e59ad055214d697442728a8b570e59706b48fa1e"
+      },
+      {
+        "path": "skills/ai-writing-detector/SKILL.md",
+        "size": 5066,
+        "sha": "c9e384479d63ff3bc4ef35251b2a604d77f1550f"
+      },
+      {
+        "path": "skills/ai-writing-detector/agents/openai.yaml",
+        "size": 285,
+        "sha": "f03347fa3e666057e643118090022eef8f75eaee"
+      },
+      {
+        "path": "skills/ai-writing-detector/scripts/detect.js",
+        "size": 3587,
+        "sha": "9a44cdf5301d7a21db63a3493c6a70857cad4b32"
+      },
+      {
+        "path": "skills/ai-writing-detector/scripts/patterns.js",
+        "size": 189847,
+        "sha": "f501a35625a30ad8cc5df88afc1c658b4958120b"
+      },
+      {
+        "path": "skills/avoid-ai-writing-router/SKILL.md",
+        "size": 7354,
+        "sha": "df86f18e64ea885699abdfeba9a7de5f78feb9e9"
+      },
+      {
+        "path": "skills/avoid-ai-writing-router/agents/openai.yaml",
+        "size": 309,
+        "sha": "106b612975d4a1852c8233a055a3019198260736"
+      },
+      {
+        "path": "skills/avoid-ai-writing-router/references/agency-role-lenses.md",
+        "size": 3863,
+        "sha": "be22c52f4a3d115776c040bfa3f93da8834c4179"
+      },
+      {
+        "path": "skills/avoid-ai-writing-router/references/handoff-contract.md",
+        "size": 7027,
+        "sha": "0ed42393b2fdcbb514cb46833cdeb94c8f6d3960"
+      },
+      {
+        "path": "skills/avoid-ai-writing-router/references/routing-matrix.md",
+        "size": 5047,
+        "sha": "e9584a82c0ce258e22954ef91fe3e69c28125d33"
+      },
+      {
+        "path": "skills/avoid-ai-writing-router/references/skill-graph.json",
+        "size": 4783,
+        "sha": "9349cf132a3bae23ba3b8f893ebfc5804e42cee0"
+      },
+      {
+        "path": "skills/avoid-ai-writing-router/scripts/validate_connections.py",
+        "size": 15838,
+        "sha": "e2bf004cd6e2058d7e21d8c10af60af15f635677"
+      },
+      {
+        "path": "skills/avoid-ai-writing-router/scripts/validate_connections.test.py",
+        "size": 1765,
+        "sha": "217ca89e556dff99d468745914f3c80cea0cc168"
+      },
+      {
+        "path": "skills/avoid-ai-writing/SKILL.md",
+        "size": 33061,
+        "sha": "88dd13702e931abf12644380c52134d011379482"
+      },
+      {
+        "path": "skills/avoid-ai-writing/agents/openai.yaml",
+        "size": 280,
+        "sha": "f0467a22d309ba9cdeff90766ee3de018fa4df9c"
+      },
+      {
+        "path": "skills/avoid-ai-writing/detector/CATEGORIES.md",
+        "size": 16785,
+        "sha": "99f6751397e95363c77be827b0fd2a9da6ba30f3"
+      },
+      {
+        "path": "skills/avoid-ai-writing/detector/patterns.js",
+        "size": 189847,
+        "sha": "f501a35625a30ad8cc5df88afc1c658b4958120b"
+      },
+      {
+        "path": "skills/avoid-ai-writing/detector/validate.js",
+        "size": 25225,
+        "sha": "0760e2a69b01615166dd387133b5423b547a4631"
+      },
+      {
+        "path": "skills/avoid-ai-writing/examples/README.md",
+        "size": 7603,
+        "sha": "37a3cdcef9964c38facdadd0d5a722c7c8591677"
+      },
+      {
+        "path": "skills/avoid-ai-writing/examples/prose.json",
+        "size": 413,
+        "sha": "b8b95a881698f7fcffb3f57cfb94df2bb7dcdff7"
+      },
+      {
+        "path": "skills/avoid-ai-writing/examples/technical.json",
+        "size": 576,
+        "sha": "7043041c9ba96214f7e1b97c04922d3a33ef1a87"
+      },
+      {
+        "path": "skills/avoid-ai-writing/references/patterns.md",
+        "size": 124836,
+        "sha": "f1f42edf30844d8131d69583765b66960f6df9e5"
+      },
+      {
+        "path": "skills/avoid-ai-writing/scripts/check-style.js",
+        "size": 11972,
+        "sha": "7854a7cf64d3136af9d1af394efffdd9b4087497"
+      },
+      {
+        "path": "skills/avoid-ai-writing/scripts/html-entity-names.js",
+        "size": 16558,
+        "sha": "3afc688d0cd423996b4cad0e6689a6e8d57cdc4f"
+      },
+      {
+        "path": "skills/avoid-ai-writing/scripts/markdown-prose.js",
+        "size": 13259,
+        "sha": "0b0e5d0b15a7865b1c1ac25afe3a28aef90d9001"
+      },
+      {
+        "path": "skills/avoid-ai-writing/scripts/normalize-quotes.js",
+        "size": 5003,
+        "sha": "ffd2d7c9b185733160ddba0b878a350db4e87143"
+      },
+      {
+        "path": "skills/false-positive-reviewer/SKILL.md",
+        "size": 4361,
+        "sha": "5dd6f777fbf350931a39b9c89d95b47d21bbfe7a"
+      },
+      {
+        "path": "skills/false-positive-reviewer/agents/openai.yaml",
+        "size": 271,
+        "sha": "615c7dfe6e6f5f4e3f31e255fc057601842e2a6d"
+      },
+      {
+        "path": "skills/file-edit-in-place/SKILL.md",
+        "size": 5816,
+        "sha": "42e7bb71a181ed7112e3ff5f69f365bf1f8c8d11"
+      },
+      {
+        "path": "skills/file-edit-in-place/agents/openai.yaml",
+        "size": 296,
+        "sha": "a752bb5671aee4647ce20f20dabc9e21ee64c44e"
+      },
+      {
+        "path": "skills/preservation-verifier/SKILL.md",
+        "size": 6959,
+        "sha": "58f787666624e673727c1e641f65f9e9f1bc1092"
+      },
+      {
+        "path": "skills/preservation-verifier/agents/openai.yaml",
+        "size": 300,
+        "sha": "09fa93542a8fe92682d7b2e092f80769fcf810f5"
+      },
+      {
+        "path": "skills/preservation-verifier/scripts/patterns.js",
+        "size": 189847,
+        "sha": "f501a35625a30ad8cc5df88afc1c658b4958120b"
+      },
+      {
+        "path": "skills/preservation-verifier/scripts/validate.js",
+        "size": 25225,
+        "sha": "0760e2a69b01615166dd387133b5423b547a4631"
+      },
+      {
+        "path": "skills/voice-preserving-rewriter/SKILL.md",
+        "size": 7602,
+        "sha": "1e93379b6911f3a6f0eefcfc2c198b2d314d67ef"
+      },
+      {
+        "path": "skills/voice-preserving-rewriter/agents/openai.yaml",
+        "size": 284,
+        "sha": "723746ded502c77ea660384e44c522813bf08dd7"
+      },
+      {
+        "path": "submission/discovery-evals.json",
+        "size": 4561,
+        "sha": "fcce079156a75d27c831aa78d5964e9415700375"
+      },
+      {
+        "path": "submission/listing.json",
+        "size": 2614,
+        "sha": "174b505cfaea4a27405f00d0155ff4a541b784c1"
+      },
+      {
+        "path": "submission/release-notes.md",
+        "size": 1983,
+        "sha": "a8fb03e33662fbaae7b30fc3233cc151ee5ff0d1"
+      },
+      {
+        "path": "submission/reviewer-tests.json",
+        "size": 4450,
+        "sha": "db3923d59c0e4040bd6bbdcd914efd4818144638"
+      },
+      {
+        "path": "submission/submission-pack.json",
+        "size": 2651,
+        "sha": "6b420ce7fad8430bb7e86220811e0f02048603f9"
+      },
+      {
+        "path": "vale/.vale.ini",
+        "size": 178,
+        "sha": "db7b8a8b2c2c4fbbf673575a43cf4472d7218f38"
+      },
+      {
+        "path": "vale/AvoidAIWriting/ChatbotArtifacts.yml",
+        "size": 626,
+        "sha": "d4a711d5199819622c754472862f45d72a1b45d1"
+      },
+      {
+        "path": "vale/AvoidAIWriting/CitationMarkup.yml",
+        "size": 541,
+        "sha": "90436da5143bf6e6f685b50e072161d891dc76cf"
+      },
+      {
+        "path": "vale/AvoidAIWriting/ConfidenceStacking.yml",
+        "size": 674,
+        "sha": "8b574a155493bdba15a2cd0a296e44f3ba795ca2"
+      },
+      {
+        "path": "vale/AvoidAIWriting/CrowdContrast.yml",
+        "size": 876,
+        "sha": "9a774e5c7b981134eb75f7e1d581a2630fe642b4"
+      },
+      {
+        "path": "vale/AvoidAIWriting/CutoffDisclaimers.yml",
+        "size": 964,
+        "sha": "4eb481b49f89977889c33c143c8f316abd073f21"
+      },
+      {
+        "path": "vale/AvoidAIWriting/DevBlogBoilerplate.yml",
+        "size": 521,
+        "sha": "83eb6c7cfc6c06fe0231f3566497993cf476fa92"
+      },
+      {
+        "path": "vale/AvoidAIWriting/EngagementBait.yml",
+        "size": 1338,
+        "sha": "858567e30dbd6ff2c49fd31c46fd79665ea4bbc4"
+      },
+      {
+        "path": "vale/AvoidAIWriting/FakeCasualProps.yml",
+        "size": 513,
+        "sha": "7d7270e49de22c7dd79879f357299657f7d6fc09"
+      },
+      {
+        "path": "vale/AvoidAIWriting/FalseConcession.yml",
+        "size": 812,
+        "sha": "3d6df23cdd50a0e3e9af9f8fa16aa56c0fa6adad"
+      },
+      {
+        "path": "vale/AvoidAIWriting/Fillers.yml",
+        "size": 470,
+        "sha": "84ed47b146f0eda156e47e1bb9c1d4b9b25257c3"
+      },
+      {
+        "path": "vale/AvoidAIWriting/FormulaicOpeners.yml",
+        "size": 914,
+        "sha": "96dfea49d3ad74edc43d57d025407c8530df560e"
+      },
+      {
+        "path": "vale/AvoidAIWriting/FutureNarrative.yml",
+        "size": 643,
+        "sha": "968d5d3a4c27158e5db6d8ed05d9c73843314be1"
+      },
+      {
+        "path": "vale/AvoidAIWriting/GenericConclusions.yml",
+        "size": 476,
+        "sha": "39f4a0df7ae8e578a122fe6f9aed772221bdd0f8"
+      },
+      {
+        "path": "vale/AvoidAIWriting/HedgeStack.yml",
+        "size": 542,
+        "sha": "cb72bdc7c848d89be1c29d81d9bcac305533e761"
+      },
+      {
+        "path": "vale/AvoidAIWriting/HollowIntensifiers.yml",
+        "size": 453,
+        "sha": "a640eefdf48718b4fd9baade05bf593282eb28f2"
+      },
+      {
+        "path": "vale/AvoidAIWriting/LICENSE",
+        "size": 1071,
+        "sha": "2fbcd55c452a545d8fe75efeb3bae0c6ab01d1cc"
+      },
+      {
+        "path": "vale/AvoidAIWriting/LaunchIntros.yml",
+        "size": 625,
+        "sha": "b2412a75b218c58bbaff3eb60fcc5e0f2ebd8955"
+      },
+      {
+        "path": "vale/AvoidAIWriting/LetsOpeners.yml",
+        "size": 525,
+        "sha": "c47d28ca6f3cab1bccabe6fbd2db30be07998ecb"
+      },
+      {
+        "path": "vale/AvoidAIWriting/LingeringAttention.yml",
+        "size": 733,
+        "sha": "0fb4466f567c6f6617cbd8ae6237b10a6c641297"
+      },
+      {
+        "path": "vale/AvoidAIWriting/NegationChain.yml",
+        "size": 1175,
+        "sha": "09f752459d6429f4e8abe64af3587a801c5b650b"
+      },
+      {
+        "path": "vale/AvoidAIWriting/NegativeParallelism.yml",
+        "size": 625,
+        "sha": "59228cdb5257dd79abb249257ab89297f28a117a"
+      },
+      {
+        "path": "vale/AvoidAIWriting/NoveltyInflation.yml",
+        "size": 515,
+        "sha": "ad2e934809c8c4b19035d19ac603dd97148c6cca"
+      },
+      {
+        "path": "vale/AvoidAIWriting/ParentheticalHedges.yml",
+        "size": 653,
+        "sha": "dc14e7fcd37bcfb94782692a5e777421f3664ebd"
+      },
+      {
+        "path": "vale/AvoidAIWriting/PerformedInsight.yml",
+        "size": 1617,
+        "sha": "33d20267680be443ed70454f8a41b033074fdf28"
+      },
+      {
+        "path": "vale/AvoidAIWriting/Placeholders.yml",
+        "size": 751,
+        "sha": "468527b14fbfb65fbc8232ac56a1b171cf5200cb"
+      },
+      {
+        "path": "vale/AvoidAIWriting/README.md",
+        "size": 9913,
+        "sha": "b7d5ca11544959f9c54e02c52d0f7f3e0d6ba2be"
+      },
+      {
+        "path": "vale/AvoidAIWriting/RealActualInflation.yml",
+        "size": 512,
+        "sha": "880cb2eae664149ce30d567b5ae4609d4eb3f0db"
+      },
+      {
+        "path": "vale/AvoidAIWriting/ReasoningArtifacts.yml",
+        "size": 580,
+        "sha": "622024855a1116939c0c9f40ae501db2728f6d0d"
+      },
+      {
+        "path": "vale/AvoidAIWriting/RhetoricalQuestions.yml",
+        "size": 448,
+        "sha": "e9d59a29fb5db07c2618745699278d6399e7296e"
+      },
+      {
+        "path": "vale/AvoidAIWriting/SignificanceInflation.yml",
+        "size": 626,
+        "sha": "30a8fad13b6af15b470ed7d1ae77fd97a5258b48"
+      },
+      {
+        "path": "vale/AvoidAIWriting/SpeculativeOpeners.yml",
+        "size": 449,
+        "sha": "f651582fc9b5ee421069e393622705007b2c3128"
+      },
+      {
+        "path": "vale/AvoidAIWriting/StockReactions.yml",
+        "size": 634,
+        "sha": "84b0d6db073e8d078dcaf018b782c147880b8f92"
+      },
+      {
+        "path": "vale/AvoidAIWriting/Sycophancy.yml",
+        "size": 472,
+        "sha": "66d02928fca9180912a710aeb22e947d4dfb170d"
+      },
+      {
+        "path": "vale/AvoidAIWriting/TemplatePhrases.yml",
+        "size": 651,
+        "sha": "09613e19096e7e225bfb420ca263302bac224bc3"
+      },
+      {
+        "path": "vale/AvoidAIWriting/Tier1Clarity.yml",
+        "size": 658,
+        "sha": "89f2c4afd9d4d5e9668dcce4b6aeec935e462396"
+      },
+      {
+        "path": "vale/AvoidAIWriting/Tier1Phrases.yml",
+        "size": 1599,
+        "sha": "cee530e69222835318fe5c261adb19b7ec30d11b"
+      },
+      {
+        "path": "vale/AvoidAIWriting/Tier1Vocabulary.yml",
+        "size": 1611,
+        "sha": "80e6790e34f3c7a66fdd5978db72100ec863a746"
+      },
+      {
+        "path": "vale/AvoidAIWriting/Tier2Vocabulary.yml",
+        "size": 1655,
+        "sha": "f3a415d0552b32554d47f7a93f7a0efe05e25815"
+      },
+      {
+        "path": "vale/AvoidAIWriting/Transitions.yml",
+        "size": 679,
+        "sha": "fef6474afa57792f52e692762780a726c3943e8b"
+      },
+      {
+        "path": "vale/AvoidAIWriting/UTMSource.yml",
+        "size": 510,
+        "sha": "8c9b64b1b6d55132c3d74c9c493c7168601a42b0"
+      },
+      {
+        "path": "vale/AvoidAIWriting/UnnecessaryHyphenation.yml",
+        "size": 1238,
+        "sha": "8895119096650f65f3885fbc767e598b7ebfb70a"
+      },
+      {
+        "path": "vale/AvoidAIWriting/VagueAttribution.yml",
+        "size": 520,
+        "sha": "5a7d79ea1c6d9c30bd9f54a06f1d061bc1deaebe"
+      },
+      {
+        "path": "vale/AvoidAIWriting/boilerplate/Phrase01.yml",
+        "size": 545,
+        "sha": "3e12549c95a16b3ed73e4122d19e1d1d5b25ce01"
+      },
+      {
+        "path": "vale/AvoidAIWriting/boilerplate/Phrase02.yml",
+        "size": 522,
+        "sha": "e209503ad228ecdc37d71072a597bfd8271ff79d"
+      },
+      {
+        "path": "vale/AvoidAIWriting/boilerplate/Phrase03.yml",
+        "size": 523,
+        "sha": "90f6f3ba9d5c0a7ef340d977f8c4c1c378d8fce4"
+      },
+      {
+        "path": "vale/AvoidAIWriting/boilerplate/Phrase04.yml",
+        "size": 517,
+        "sha": "f9dfd89cc05d1e41b63cd92dc8a1f36f8ad8c305"
+      },
+      {
+        "path": "vale/AvoidAIWriting/boilerplate/Phrase05.yml",
+        "size": 527,
+        "sha": "93f121522a047ed216545e69dfa21fd03c50a4fc"
+      },
+      {
+        "path": "vale/AvoidAIWriting/boilerplate/Phrase06.yml",
+        "size": 517,
+        "sha": "8abaa41d16d7f64af1a9b87b30886d808a57cf90"
+      },
+      {
+        "path": "vale/AvoidAIWriting/boilerplate/Phrase07.yml",
+        "size": 523,
+        "sha": "61717ed31acfcb21fbb0ee46280addde4590e3ac"
+      },
+      {
+        "path": "vale/AvoidAIWriting/boilerplate/Phrase08.yml",
+        "size": 538,
+        "sha": "422049830ad734051ed764e82a30561a7abf7d7d"
+      },
+      {
+        "path": "vale/AvoidAIWriting/boilerplate/Phrase09.yml",
+        "size": 535,
+        "sha": "af36bce5eb7ee131016b989383ffab0c50bb9ddf"
+      },
+      {
+        "path": "vale/AvoidAIWriting/boilerplate/Phrase10.yml",
+        "size": 527,
+        "sha": "ce7f19d8b37543a3faceba62af25a67c5715a579"
+      },
+      {
+        "path": "vale/AvoidAIWriting/manifest.json",
+        "size": 11937,
+        "sha": "eca49fc731850ae4b277cfcf241d430c0d3dc02e"
+      },
+      {
+        "path": "vale/AvoidAIWriting/meta.json",
+        "size": 150,
+        "sha": "8c317387868a6d1e99059dde37cef16f6ab58a23"
+      },
+      {
+        "path": "vale/AvoidAIWriting/overuse/BestInClass.yml",
+        "size": 629,
+        "sha": "92827f5f44d571da0b1195f711d478aea3c3e8f2"
+      },
+      {
+        "path": "vale/AvoidAIWriting/overuse/Compelling.yml",
+        "size": 614,
+        "sha": "4bf82f483845c361280fd6ae1f22863e9e93a9d4"
+      },
+      {
+        "path": "vale/AvoidAIWriting/overuse/Dynamic.yml",
+        "size": 611,
+        "sha": "96f2a715db4c746bdbee7fae4d6c4275dafa1f8d"
+      },
+      {
+        "path": "vale/AvoidAIWriting/overuse/Dynamics.yml",
+        "size": 612,
+        "sha": "c07e55b0e07ba4b890f858f39d94feb377678500"
+      },
+      {
+        "path": "vale/AvoidAIWriting/overuse/Effective.yml",
+        "size": 613,
+        "sha": "2582a34aa16de50b1980fe6b457552c4b2eae140"
+      },
+      {
+        "path": "vale/AvoidAIWriting/overuse/Effectively.yml",
+        "size": 615,
+        "sha": "47b44de87c8e0c957c94674248dde8a8fbb0f2ea"
+      },
+      {
+        "path": "vale/AvoidAIWriting/overuse/Exceptional.yml",
+        "size": 615,
+        "sha": "ec38c8259c1acd71b890cec1d5fd7051b3386020"
+      },
+      {
+        "path": "vale/AvoidAIWriting/overuse/Exceptionally.yml",
+        "size": 617,
+        "sha": "eea349a4b11c9461eeb34ab227bf11c91d34b2d1"
+      },
+      {
+        "path": "vale/AvoidAIWriting/overuse/Innovation.yml",
+        "size": 614,
+        "sha": "ec5bb96ce1399e95c17ed7fdde57226adf856e13"
+      },
+      {
+        "path": "vale/AvoidAIWriting/overuse/Innovative.yml",
+        "size": 614,
+        "sha": "599a048813d40b596ccde7e990615d321d0b0351"
+      },
+      {
+        "path": "vale/AvoidAIWriting/overuse/Instrumental.yml",
+        "size": 616,
+        "sha": "e3c44fd29d963a3d21aa78a79f66c3440de703d9"
+      },
+      {
+        "path": "vale/AvoidAIWriting/overuse/Remarkable.yml",
+        "size": 614,
+        "sha": "39c66583a3f306b0dab5012b5a5330f346d51671"
+      },
+      {
+        "path": "vale/AvoidAIWriting/overuse/Remarkably.yml",
+        "size": 614,
+        "sha": "c955b2eabb6948ad44fdb23d17e13b2889b7bb61"
+      },
+      {
+        "path": "vale/AvoidAIWriting/overuse/Scalability.yml",
+        "size": 615,
+        "sha": "4abf370e33e471e3c310701aa04b967576bd1a91"
+      },
+      {
+        "path": "vale/AvoidAIWriting/overuse/Scalable.yml",
+        "size": 612,
+        "sha": "c2c3f6c6d437ddedf0c2afae7fa887cf88351bf9"
+      },
+      {
+        "path": "vale/AvoidAIWriting/overuse/Significant.yml",
+        "size": 615,
+        "sha": "a0c368fdf892cf81dca59fe484b76c6841a4a49c"
+      },
+      {
+        "path": "vale/AvoidAIWriting/overuse/Significantly.yml",
+        "size": 617,
+        "sha": "8b909c435ac67bb3bb24fe64822879cc08a587dc"
+      },
+      {
+        "path": "vale/AvoidAIWriting/overuse/Sophisticated.yml",
+        "size": 617,
+        "sha": "50942411135f3cb704adedde491545d0804959b6"
+      },
+      {
+        "path": "vale/AvoidAIWriting/overuse/StateOfTheArt.yml",
+        "size": 634,
+        "sha": "01b2ca8a56eb943c2874733986ba5b26990ecdf2"
+      },
+      {
+        "path": "vale/AvoidAIWriting/overuse/Unprecedented.yml",
+        "size": 617,
+        "sha": "a67fb50f02257f44cdf0cb86c07a595405c3fc8e"
+      },
+      {
+        "path": "vale/AvoidAIWriting/overuse/Verbatim.yml",
+        "size": 612,
+        "sha": "39c3106e8ca6427f21ec47d0e0fc6d0389d7a292"
+      },
+      {
+        "path": "vale/AvoidAIWriting/overuse/WorldClass.yml",
+        "size": 626,
+        "sha": "774bbf844c10d8e1d6c1bdbe723bcc3f01c64b1b"
+      },
+      {
+        "path": "vale/README.md",
+        "size": 8535,
+        "sha": "c37f5cc1dacc693f0c03f416830294ab2ca8bcf6"
+      },
+      {
+        "path": "vale/fixtures/cases.json",
+        "size": 22470,
+        "sha": "fb3ed3c22ff254a4e9fd268516d903b567ccb277"
+      },
+      {
+        "path": "vale/fixtures/clean.md",
+        "size": 315,
+        "sha": "b6e34cda66f4f3344b90cc6478191f860235f47b"
+      },
+      {
+        "path": "vale/fixtures/tells.md",
+        "size": 617,
+        "sha": "2ecf897670b42d0a334879064f4bc965ea6dfb12"
+      }
+    ],
+    "truncated": false
+  }
+]

@@ -1,0 +1,26 @@
+{
+  "reviewed_on": "2026-11-09",
+  "personal_input_presence": {
+    "config/profile.yml": false,
+    "config/cv-facts.json": false,
+    "config/portals.local.yml": false,
+    "modes/_profile.md": false,
+    "cv.md": false,
+    "article-digest.md": false,
+    "voice-dna.md": false
+  },
+  "companion_pairing_files_present": {
+    "secret": false,
+    "relay": false,
+    "door": false
+  },
+  "executables_on_default_PATH": {
+    "python3": true,
+    "node": false,
+    "claude": true,
+    "tectonic": false,
+    "pdflatex": false,
+    "xcodebuild": true
+  },
+  "note": "Presence only; no personal inputs, secrets, mail or credentials read. PATH may differ for the launch agent."
+}

@@ -1,0 +1,570 @@
+[
+  {
+    "repo": "hardikpandya/stop-slop",
+    "commit": "8da1f030185bdfe8471220585162991eaeb970e9",
+    "truncated": false,
+    "files": [
+      {
+        "path": "CHANGELOG.md",
+        "size": 895,
+        "sha": "64d9f541b0bc9c5b60d164375ef5e04932aea6a5"
+      },
+      {
+        "path": "LICENSE",
+        "size": 1070,
+        "sha": "e0ede9b66618724f59a1bad9ef1681db43d0334c"
+      },
+      {
+        "path": "README.md",
+        "size": 1894,
+        "sha": "3c982562013c4df60b2a1762ea040bffb34caa95"
+      },
+      {
+        "path": "SKILL.md",
+        "size": 2629,
+        "sha": "83f2032fde406e97492ec48ee05ebe46f6403109"
+      },
+      {
+        "path": "references/examples.md",
+        "size": 1686,
+        "sha": "0376b6d66ec69a4af381fcb73100fcd0182537fc"
+      },
+      {
+        "path": "references/phrases.md",
+        "size": 2915,
+        "sha": "f9234fe284aab56d2bcd988764626c5b1bb44aec"
+      },
+      {
+        "path": "references/structures.md",
+        "size": 5255,
+        "sha": "bbcc359c92dce54dc5458ad13295c13358e14e40"
+      }
+    ]
+  },
+  {
+    "repo": "dripips/plain-prose",
+    "commit": "046e2bf65a5da3b299fe3cd51f306276af30e66d",
+    "truncated": false,
+    "files": [
+      {
+        "path": ".claude-plugin/marketplace.json",
+        "size": 538,
+        "sha": "6241a55a7e1ef5e457a8afd3e4c695a7a13ae6b2"
+      },
+      {
+        "path": ".claude-plugin/plugin.json",
+        "size": 518,
+        "sha": "33c9dd95ab9628c594762a37aa77444b8d4a146a"
+      },
+      {
+        "path": ".gitattributes",
+        "size": 19,
+        "sha": "6313b56c57848efce05faa7aa7e901ccfc2886ea"
+      },
+      {
+        "path": ".gitignore",
+        "size": 135,
+        "sha": "d7b3157dd9185b3f2c2ceb6f5d9cb4214e5cfc6c"
+      },
+      {
+        "path": "LICENSE",
+        "size": 1206,
+        "sha": "91da10bda0962b82605575b673159c78b2c14d9d"
+      },
+      {
+        "path": "README.de.md",
+        "size": 9939,
+        "sha": "7103cb33da7826fc959ad632f4b898b297f9497c"
+      },
+      {
+        "path": "README.md",
+        "size": 10301,
+        "sha": "4bc4b87c2b463a86c36f8777e9e9ef56bbbe4812"
+      },
+      {
+        "path": "README.ru.md",
+        "size": 14287,
+        "sha": "1c50e7c0fe8a5156d71d0561070e094587ea8af5"
+      },
+      {
+        "path": "SKILL.md",
+        "size": 10725,
+        "sha": "2e32b309db3d4d6fe98af44cc96344fa147a4ae4"
+      },
+      {
+        "path": "SUBMISSION.md",
+        "size": 3973,
+        "sha": "e7cf7e110d6c016b64b70b712876ea6a4d6c304f"
+      },
+      {
+        "path": "check.js",
+        "size": 26254,
+        "sha": "8b0d24cc5a8c65e4c2ff34c4cc0e9aeb2c0d5e8e"
+      },
+      {
+        "path": "check.test.js",
+        "size": 12157,
+        "sha": "04606af2009fa975ddebff791648e9d6e94561d6"
+      },
+      {
+        "path": "package.json",
+        "size": 906,
+        "sha": "02575d338abd04cdd88727fc17c6bb8c9f4b01bc"
+      },
+      {
+        "path": "references/contexts.md",
+        "size": 4201,
+        "sha": "ecaa46d0fd1fa75652b91c23566e63766d6197a9"
+      },
+      {
+        "path": "references/examples.md",
+        "size": 6397,
+        "sha": "cf484c89cf35f94a5e89729ed5c0f3b05f750666"
+      },
+      {
+        "path": "references/german.md",
+        "size": 4689,
+        "sha": "c52b56c0da3fad01cbbc10f2cd21fb684eb97f99"
+      },
+      {
+        "path": "references/not-tells.md",
+        "size": 3902,
+        "sha": "b9128d02bdce744a84b8150f1c3f02927ea92a17"
+      },
+      {
+        "path": "references/phrases.md",
+        "size": 6762,
+        "sha": "281e33fbdb34407b02b7ab0ab248b2d993d6dba3"
+      },
+      {
+        "path": "references/rewriting.md",
+        "size": 5529,
+        "sha": "c1b87c684d0a81cf19889a5e3ea8dd5ca70be650"
+      },
+      {
+        "path": "references/russian.md",
+        "size": 10157,
+        "sha": "b6af26d7a81a38ed41c88b021f3063088680e5f9"
+      },
+      {
+        "path": "references/structures.md",
+        "size": 6831,
+        "sha": "477ee2882240176bdc4a6870f76cdb8bca388d46"
+      },
+      {
+        "path": "study/DATA_NOTE.md",
+        "size": 3656,
+        "sha": "3dc557f7ae2eb2977178355e3cd385d66626f165"
+      },
+      {
+        "path": "study/README.md",
+        "size": 5366,
+        "sha": "e8622e6cba8e43583b10d27463c31ab3b7a7e401"
+      },
+      {
+        "path": "study/chart.py",
+        "size": 5499,
+        "sha": "75da1db15232b8d6b90815133a28dece32790fc1"
+      },
+      {
+        "path": "study/dash-rate.svg",
+        "size": 1978,
+        "sha": "d6e6b1b5bbfa8c442b72d6841fcf60a34b1bf4ac"
+      },
+      {
+        "path": "study/dashes.json",
+        "size": 3528,
+        "sha": "397728658c18c3b46ae6b4b35bfea741caf73cab"
+      },
+      {
+        "path": "study/data.json",
+        "size": 7565,
+        "sha": "098e4f3d54125e7f7e71514905dca683cc03f496"
+      },
+      {
+        "path": "study/english-before.json",
+        "size": 1267,
+        "sha": "b30da293cba76928aef154908f58e9b1530526d2"
+      },
+      {
+        "path": "study/false-positives.svg",
+        "size": 2503,
+        "sha": "8a99eaafda5812ded71797d6a05ba372e75b3f91"
+      },
+      {
+        "path": "study/measure.py",
+        "size": 2709,
+        "sha": "fa04ef4779fb9c6c97f2d6bae20c1f21656b2a1c"
+      },
+      {
+        "path": "video/.gitignore",
+        "size": 30,
+        "sha": "8584c6e04205dba372aa1ff1c32fdd815d4e6ddb"
+      },
+      {
+        "path": "video/README.md",
+        "size": 3343,
+        "sha": "33cceb216169f6e8c961eb3a5d599be28c21d8d9"
+      },
+      {
+        "path": "video/package-lock.json",
+        "size": 138657,
+        "sha": "d0813c158edfc06799640ea4b183abcd3a898dc2"
+      },
+      {
+        "path": "video/package.json",
+        "size": 541,
+        "sha": "d0b430d3edc4567fca2744a6545668a4dd56a014"
+      },
+      {
+        "path": "video/poster-en.png",
+        "size": 287096,
+        "sha": "be147446e91395e1e29a837a3b18a36a0ab9dd1f"
+      },
+      {
+        "path": "video/poster-ru.png",
+        "size": 297105,
+        "sha": "fec0475fd34c027aacd96821831952d6019ac930"
+      },
+      {
+        "path": "video/remotion.config.ts",
+        "size": 711,
+        "sha": "72067bf8b6103aece3e3d991c56b124a3c4dbbb9"
+      },
+      {
+        "path": "video/src/Root.tsx",
+        "size": 605,
+        "sha": "cdd70d18767ab2244d5ade24979fd998fead13eb"
+      },
+      {
+        "path": "video/src/Video.tsx",
+        "size": 1632,
+        "sha": "529cd4dfe76f308baf5d59f5b82f37508b828fad"
+      },
+      {
+        "path": "video/src/components/Backdrop.tsx",
+        "size": 1585,
+        "sha": "6a0ace954c2201096029aa937667012aa2556246"
+      },
+      {
+        "path": "video/src/copy.ts",
+        "size": 6071,
+        "sha": "7433c48e513d5b0b0d9a354a6886a3f3d2d841c6"
+      },
+      {
+        "path": "video/src/index.ts",
+        "size": 105,
+        "sha": "d831f7b0f12b8445b8a2d547eb2bd0c3559a5d36"
+      },
+      {
+        "path": "video/src/scenes/Example.tsx",
+        "size": 5534,
+        "sha": "8d3ca946cee01378de7989d76e729f2ac04e2de9"
+      },
+      {
+        "path": "video/src/scenes/Idea.tsx",
+        "size": 2042,
+        "sha": "e7441f5e4f32f0bc1bf92a855bd920a17628835f"
+      },
+      {
+        "path": "video/src/scenes/Outro.tsx",
+        "size": 1424,
+        "sha": "080516dce459432dd1004f68ac23c35ccc56b642"
+      },
+      {
+        "path": "video/src/scenes/Study.tsx",
+        "size": 3188,
+        "sha": "38e41aa260065c095d9b36baa8d2d1ad50537277"
+      },
+      {
+        "path": "video/src/scenes/Title.tsx",
+        "size": 1395,
+        "sha": "ddb7a03e5c4421cf5ff608bea6e8f2daa6b5af40"
+      },
+      {
+        "path": "video/src/scenes/Verdict.tsx",
+        "size": 1459,
+        "sha": "3ec76fd35b659a23ea8af638e6d7d8068304d4f0"
+      },
+      {
+        "path": "video/src/theme.ts",
+        "size": 1213,
+        "sha": "84c80059cf4005e227473891bf0d2bab31d1065a"
+      },
+      {
+        "path": "video/tsconfig.json",
+        "size": 379,
+        "sha": "b0458e45f213a0ae744c65e89d33a1247416b091"
+      }
+    ]
+  },
+  {
+    "repo": "yashvardhancs/opportunity-hunter",
+    "commit": "ea70faa8963b6bf6e35aa9f6b4bca103bb4b434e",
+    "truncated": false,
+    "files": [
+      {
+        "path": ".env.example",
+        "size": 834,
+        "sha": "529f8bd7e84bd2f7f1ba8fa8427b1e8eae7814ce"
+      },
+      {
+        "path": ".gitignore",
+        "size": 120,
+        "sha": "80d19ea132e4d2410a095d955e42d1b6598cedac"
+      },
+      {
+        "path": "README.md",
+        "size": 20316,
+        "sha": "3173d1837bdcb70aa9b4fe4900eeba5a4603c791"
+      },
+      {
+        "path": "data/leads_companies.json",
+        "size": 250320,
+        "sha": "ca406275dec6113e893d145d0b7a60a48049eee0"
+      },
+      {
+        "path": "package.json",
+        "size": 511,
+        "sha": "bb5e1da55ca1e6b664f628b1b4c3a8a2a4e5b435"
+      },
+      {
+        "path": "screenshots/.gitkeep",
+        "size": 0,
+        "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+      },
+      {
+        "path": "screenshots/agent-trace.png",
+        "size": 470365,
+        "sha": "d9615b3d5f846fba2f80caf6f55307c9251ae768"
+      },
+      {
+        "path": "screenshots/console.png",
+        "size": 267287,
+        "sha": "8b1a14e5e364d82385f5291683b7a9a7b10328d8"
+      },
+      {
+        "path": "screenshots/google-sheets-output.png",
+        "size": 203794,
+        "sha": "6fde6218327ceeb987cd80e8165cd0e63350527c"
+      },
+      {
+        "path": "screenshots/opportunities.png",
+        "size": 406808,
+        "sha": "ecf9aa2666efa84628083aeb0999d34543a9046b"
+      },
+      {
+        "path": "screenshots/sheet-preview.html",
+        "size": 11246,
+        "sha": "0ebbac79aade1db2ace1ed5dc7fc1d6d27a810aa"
+      },
+      {
+        "path": "screenshots/source-graph.png",
+        "size": 320887,
+        "sha": "43d920c34313d9a31b02658db355320bb836ea8f"
+      },
+      {
+        "path": "scripts/import_leads.py",
+        "size": 3471,
+        "sha": "2c726e22e9019b14f29e6a4f6a19fb827e709bcb"
+      },
+      {
+        "path": "scripts/sheet_preview.mjs",
+        "size": 4193,
+        "sha": "ca4d19e84846a20cf98944c19e78c4d931515166"
+      },
+      {
+        "path": "server/agent.mjs",
+        "size": 11701,
+        "sha": "82c9db53c985b17e04c1d9ab658fa6a4e2273ab3"
+      },
+      {
+        "path": "server/demo.mjs",
+        "size": 5583,
+        "sha": "90f231c70cb5161176a93b191df812c08eb0cd67"
+      },
+      {
+        "path": "server/env.mjs",
+        "size": 1297,
+        "sha": "007679f0c0bd7b3679b1194f40ce467876f5503e"
+      },
+      {
+        "path": "server/index.mjs",
+        "size": 6124,
+        "sha": "47a3acdeb3a89c33c486f1d9199958904323fa9f"
+      },
+      {
+        "path": "server/sheets.mjs",
+        "size": 7558,
+        "sha": "5385be096fdf9081f0bcc951ff7ef767fc8a1ed2"
+      },
+      {
+        "path": "server/sources.mjs",
+        "size": 17291,
+        "sha": "92dc5518aefc1ce59114366316fad2f310011f46"
+      },
+      {
+        "path": "tests/reliability.test.mjs",
+        "size": 3320,
+        "sha": "58eb9c4094b7ec8b8ebccfac214b506f1aa95d98"
+      },
+      {
+        "path": "web/index.html",
+        "size": 562,
+        "sha": "80b89de1f32250e46ddf568faf9ba2d0e8f8871a"
+      },
+      {
+        "path": "web/package-lock.json",
+        "size": 78645,
+        "sha": "76835380b8f4a22213f281a0ce32e5a8eb1b09ae"
+      },
+      {
+        "path": "web/package.json",
+        "size": 568,
+        "sha": "d0b0c6a65758cec6a060e806f95746e8b00f0128"
+      },
+      {
+        "path": "web/src/App.tsx",
+        "size": 31125,
+        "sha": "1dce06ca02aa46df346da23b2f2d905774074a54"
+      },
+      {
+        "path": "web/src/index.css",
+        "size": 971,
+        "sha": "20244b10ae5b6096f8d8f6f6993d8b404e00b8fb"
+      },
+      {
+        "path": "web/src/main.tsx",
+        "size": 224,
+        "sha": "e89a0ff8eb3aaa02e1152aab65e6694d231285dd"
+      },
+      {
+        "path": "web/tsconfig.json",
+        "size": 272,
+        "sha": "a08e0ad428b28459c3560667bcc1d5e86afefd5a"
+      },
+      {
+        "path": "web/vite.config.ts",
+        "size": 266,
+        "sha": "c051d5a86fb12ac2c69f742c380cdc861d9db391"
+      }
+    ]
+  },
+  {
+    "repo": "menicosia/con.cli",
+    "commit": "1e91d1b02092bad4efa75b3a62766fc334e8e84b",
+    "truncated": false,
+    "files": [
+      {
+        "path": ".gitignore",
+        "size": 70,
+        "sha": "7a8b8e3e4144f4dacf7dcea322234ebf33706fe7"
+      },
+      {
+        "path": "LICENSE",
+        "size": 11357,
+        "sha": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
+      },
+      {
+        "path": "PLAN.md",
+        "size": 16555,
+        "sha": "33602e77f6d4bca9befa7e4e0a264e4e1ac7c530"
+      },
+      {
+        "path": "README.md",
+        "size": 10579,
+        "sha": "9514e9d707e02a937ea36d46beb1dfb9ca52a76a"
+      },
+      {
+        "path": "pyproject.toml",
+        "size": 701,
+        "sha": "40072fac5bff8b1f77a4524b1c7559ebfc069380"
+      },
+      {
+        "path": "skill/SKILL.md",
+        "size": 2936,
+        "sha": "2b6619b304a79ba3938269f9fbd9e415c912e754"
+      },
+      {
+        "path": "src/con/__init__.py",
+        "size": 99,
+        "sha": "d8c2aca809a3e1094714f1807657a11be0d01279"
+      },
+      {
+        "path": "src/con/cli.py",
+        "size": 9938,
+        "sha": "0d2258d28851da889db5ead928afb4025dd9d05b"
+      },
+      {
+        "path": "src/con/config.py",
+        "size": 12317,
+        "sha": "01ffb37a30aba85df566356153b87d3d8f5fc73e"
+      },
+      {
+        "path": "src/con/directory/__init__.py",
+        "size": 324,
+        "sha": "97852d2ee14db4f504f14af620f5433222873cd7"
+      },
+      {
+        "path": "src/con/directory/graph.py",
+        "size": 17607,
+        "sha": "cbc7087e93ee0c80ec9442b1365503c62e7c6caf"
+      },
+      {
+        "path": "src/con/enrich.py",
+        "size": 9971,
+        "sha": "df7eeaaf0f0854399fc0d937e42f4bb6be35b6c2"
+      },
+      {
+        "path": "src/con/formatters/__init__.py",
+        "size": 6366,
+        "sha": "d1d716b717f73a36d531ad4f350ab2d18c55c099"
+      },
+      {
+        "path": "src/con/github/__init__.py",
+        "size": 177,
+        "sha": "a48d9691f099c354fbb03170891209e57ab79154"
+      },
+      {
+        "path": "src/con/github/client.py",
+        "size": 2586,
+        "sha": "149cd2a4e1a61834ce2c3db5b050ccb4827cc983"
+      },
+      {
+        "path": "src/con/httputil.py",
+        "size": 2181,
+        "sha": "80f5c3c1adc3d7c3dfc7efd52a4bce6295b54cd9"
+      },
+      {
+        "path": "src/con/overlap.py",
+        "size": 8915,
+        "sha": "435e5958998d68f105f66e5e6774f17db6ae1858"
+      },
+      {
+        "path": "src/con/pdl/__init__.py",
+        "size": 305,
+        "sha": "c20dfe01b8c2d2dd209d127afb8ab9c1efee7b5e"
+      },
+      {
+        "path": "src/con/pdl/client.py",
+        "size": 9492,
+        "sha": "3b9d9e60cb8a2657be2c84f26a6f2dc9317b0139"
+      },
+      {
+        "path": "src/con/pdl/credits.py",
+        "size": 6875,
+        "sha": "73310e466a49e71220bdbc2d01d70a79e5d2c8a5"
+      },
+      {
+        "path": "tests/test_con.py",
+        "size": 45535,
+        "sha": "22cfe07cdc632533e925537cbf8d274d07109477"
+      },
+      {
+        "path": "uv.lock",
+        "size": 21279,
+        "sha": "72ab4c0c96ec18c5e85a798d1ead38ceea0b0484"
+      }
+    ]
+  }
+]

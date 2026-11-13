@@ -1,0 +1,73 @@
+{
+  "date": "2026-11-12",
+  "scope": "packet-only pipeline audit",
+  "tests": {
+    "jobs": {
+      "passed": 2282,
+      "failed": 0
+    },
+    "mac": {
+      "passed": 110,
+      "failed": 0,
+      "runner": "independent audit agent full compatibility suite"
+    },
+    "exporterFocused": {
+      "passed": 19,
+      "failed": 0
+    },
+    "planningRegression": {
+      "passed": 1,
+      "failed": 0
+    },
+    "robotRegression": {
+      "passed": 21,
+      "failed": 0
+    },
+    "postingSourceRegressions": {
+      "passed": 7,
+      "failed": 0
+    }
+  },
+  "documents": {
+    "activeReviewedPdfs": 4,
+    "pagesEach": 1,
+    "validationRules": "scope-v2",
+    "mastersChanged": false
+  },
+  "publicSources": {
+    "checks": 3,
+    "states": [
+      "open",
+      "open",
+      "open"
+    ],
+    "reviewedDescriptorsUnchanged": true
+  },
+  "tracker": {
+    "ok": true,
+    "cards": 3,
+    "fullPackets": 2,
+    "held": 1,
+    "pdfLinks": 4,
+    "csvRows": 4,
+    "mobileOverflow": false,
+    "externalRequests": 0,
+    "pageErrors": []
+  },
+  "localPreflightReady": true,
+  "storeIntegrityPassed": true,
+  "employerInteractions": {
+    "publicPostingReads": true,
+    "accounts": false,
+    "formFilling": false,
+    "uploads": false,
+    "submissions": false
+  },
+  "limits": [
+    "Staged AI tailoring and review; not a continuously autonomous scheduler",
+    "Declared review/source provenance is not identity attestation",
+    "Lexical PDF proof is not semantic or personal-voice proof",
+    "Publication is per-file, not a whole-directory transaction",
+    "Browser tracking needs portable JSON backups; iPhone and relay unchanged/untested"
+  ]
+}

@@ -1,0 +1,50 @@
+.DS_Store
+**/node_modules/
+**/__pycache__/
+**/*.pyc
+**/.wrangler/
+checks/
+**/data/
+**/.apply-profile*/
+**/.playwright-mcp/
+**/companion/bin/
+**/*.xcodeproj/
+# Generated Info.plist and real personal bootstrap data stay local. Only an empty placeholder folder is
+# tracked so a fresh clone builds (the app starts empty and syncs from the Mac).
+ios/Support/*
+!ios/Support/PacketBootstrap/
+ios/Support/PacketBootstrap/*
+!ios/Support/PacketBootstrap/README.md
+**/Local.xcconfig
+jobs/config/profile.yml
+jobs/config/portals.local.yml
+jobs/config/cv-facts.json
+jobs/config/story-bank.json
+jobs/config/duet/
+jobs/modes/_profile.md
+jobs/modes/_brief.md
+jobs/cv.md
+**/CLAUDE.local.md
+**/.env
+**/.env.*
+!**/.env.example
+!**/.env.sample
+**/.dev.vars
+**/.dev.vars.*
+!**/.dev.vars.example
+**/*.p12
+**/*.p8
+**/*.pem
+**/*.key
+**/*.mobileprovision
+**/*.xcuserstate
+**/xcuserdata/
+jobs/article-digest.md
+
+# Downloaded research sources stay local; preserve the original authored notebook archive.
+research/upstreams/
+research/snapshots/*
+!research/snapshots/pipeline-2026-11-09.tar.gz
+
+# Extension profile seeds are personal exports; keep them outside Git.
+**/Your_Application_Profile*.json

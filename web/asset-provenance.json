@@ -1,0 +1,29 @@
+{
+  "source": "Unmodified original iPhone artwork and font files from this checkout; source paths in README.md",
+  "assets": {
+    "Marcellus.woff2": {
+      "sha256": "8a539799d12e3a144273288055490f57e1eee84da7a9145f085bc522e80719c3",
+      "bytes": 14552
+    },
+    "MonaSans.woff2": {
+      "sha256": "a59061e38c5e7e6a00aaa6b6645a220c7d9c530991167f058cc0f8575f5d5844",
+      "bytes": 39788
+    },
+    "brush.png": {
+      "sha256": "5e11d0bb67327fe029c2abe1d07578e77df343c8139d922ef81ddfad388cd45c",
+      "bytes": 33799
+    },
+    "grain.png": {
+      "sha256": "24412e461c63b4428f14f5507dbaaa01c11f6db0f83b6fbd818f94fd28ac817e",
+      "bytes": 43323
+    },
+    "scene.png": {
+      "sha256": "19ddf0932964701c232eb604b28d4a6572ad83a4e469fbfba04ea90861fc565a",
+      "bytes": 844815
+    },
+    "tab.png": {
+      "sha256": "88f9584d12a4dbd3c5791b5ef543578020f367dce8dc8f5b0f8ff32743068f67",
+      "bytes": 7588
+    }
+  }
+}

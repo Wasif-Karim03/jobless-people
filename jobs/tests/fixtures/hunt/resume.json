@@ -1,0 +1,49 @@
+{
+  "name": "Test Candidate",
+  "contact_line": "Denver, CO | +1 555 010 0100",
+  "email": {
+    "url": "test@example.com",
+    "display": "test@example.com"
+  },
+  "linkedin": {
+    "url": "https://linkedin.com/in/test-candidate",
+    "display": "linkedin.com/in/test-candidate"
+  },
+  "education": [
+    {
+      "institution": "Example State University",
+      "location": "Denver, CO",
+      "degree": "BS in Finance",
+      "dates": "2014 - 2018"
+    }
+  ],
+  "experience": [
+    {
+      "company": "Example Corp",
+      "role": "Senior Financial Analyst",
+      "location": "Denver, CO",
+      "dates": "2019 - Present",
+      "bullets": [
+        "Built the three-statement operating model the leadership team plans with",
+        "Ran the monthly forecast and variance review for six programs"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "Forecast Model",
+      "context": "Excel, SQL",
+      "dates": "2024",
+      "bullets": [
+        "Rebuilt the rolling forecast so a refresh takes an hour, not a day"
+      ]
+    }
+  ],
+  "awards": [],
+  "skills": [
+    {
+      "category": "Tools",
+      "items": "Excel, SQL, Tableau"
+    }
+  ]
+}

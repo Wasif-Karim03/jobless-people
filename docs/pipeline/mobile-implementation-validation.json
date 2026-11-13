@@ -1,0 +1,91 @@
+{
+  "validatedOn": "2026-11-12",
+  "scope": "Packet-native mobile control, durable Mac runner, shared tracker, protected personal relay, manual applications only",
+  "tests": {
+    "jobs": {
+      "passed": 2348,
+      "failed": 0
+    },
+    "macCompanion": {
+      "passed": 126,
+      "failed": 0,
+      "skipped": 0
+    },
+    "relay": {
+      "passed": 12,
+      "failed": 0,
+      "skipped": 0
+    },
+    "iOS": {
+      "passed": 28,
+      "failed": 0,
+      "suites": 2
+    }
+  },
+  "phone": {
+    "model": "iPhone15Pro",
+    "signedPhysicalBuild": true,
+    "strictSignatureVerification": true,
+    "installed": true,
+    "launched": true,
+    "ownerConfirmedComputerConnected": true,
+    "originalDesignInspected": true,
+    "realBootstrapJobs": 16,
+    "realBootstrapPdfs": 14,
+    "cellularTest": "Unavailable: owner reports no SIM",
+    "physicalSafariPicker": "Not exercised"
+  },
+  "relay": {
+    "personalAccountVerifiedDifferentFromPrevious": true,
+    "deployed": true,
+    "unauthenticatedStatus": 401,
+    "authenticatedStatus": 200,
+    "authenticatedWss": "connected",
+    "gateway": "Enforced Worker service headers, not Cloudflare Access policy",
+    "payloadEncryption": "existing paired E2E protocol",
+    "existingAccountLoginPreserved": true
+  },
+  "runtime": {
+    "loginServiceInstalled": true,
+    "supervisedProcessRestartVerified": true,
+    "canonicalJobsPreserved": 16,
+    "reviewedPdfAssetsPreserved": 14,
+    "sharedTracker": {
+      "ok": true,
+      "cards": 16,
+      "pdfLinks": 14,
+      "search": true,
+      "narrowWidth": true,
+      "pageErrors": [],
+      "productionTrackingMutated": false
+    },
+    "phoneStartReachedDiscovery": true,
+    "phoneCancellationPersisted": true,
+    "outputAccessProbe": "Passed in installed runner context",
+    "approvedFactsMasters": "Unchanged; installed baseline check passes"
+  },
+  "livePipelineSmoke": {
+    "isolatedWorkspace": true,
+    "officialPostingRead": true,
+    "realModelWorkers": true,
+    "distinctAuthorAndReviewer": true,
+    "finalImagesProvidedToReviewer": true,
+    "preparedReviewedPackets": 1,
+    "onePageResumeAndLetter": true,
+    "reportedModelCostUSD": 0.477768,
+    "activeSevenPacketsOverwritten": false,
+    "employerAccountFormUploadSubmission": false
+  },
+  "notClaimed": [
+    "Fully unattended pre-login recovery while FileVault awaits unlock",
+    "Real Mac cold reboot or power-cut test",
+    "Physical separate-network/cellular test",
+    "Physical Safari Files upload test",
+    "Push notifications or perpetual iOS background WebSocket",
+    "Continuous scheduled daily search",
+    "Cryptographically authenticated reviewer identity or semantic infallibility",
+    "Large-history mobile pagination and selected-existing-job regeneration controls",
+    "Automatic cross-laptop runtime/history path migration"
+  ],
+  "privacy": "Credentials, pairing QR, runtime SQLite/stores, account logs and device bootstrap remain private/ignored; no secret values in this report"
+}

@@ -1,0 +1,80 @@
+# config/profile.example.yml — every key the tools read from config/profile.yml, filled in for a
+# made-up person. Copy it to config/profile.yml (gitignored) and make it yours; modes/onboard.md
+# walks you through it. Every key is optional: a tool with no value falls back to a safe default.
+
+candidate:
+  full_name: "Alex Moreno"                     # forms, the resume, the cover letter
+  email: "alex.moreno@example.com"             # forms and site accounts
+  phone: "(555) 010-0142"                      # forms; never copied into Duet's files except profile.md
+  linkedin: "linkedin.com/in/alex-moreno-example"   # forms and the resume header
+  github: "github.com/alex-moreno-example"     # forms and the resume header
+  portfolio_url: "https://alex-moreno.example" # forms and the resume header
+  mailing_address:                             # the one address every application gets; street and zip never reach Duet
+    street: "100 Example Ave"
+    city: "Denver"
+    state: "CO"
+    zip: "80000"
+  interview_hours: "weekdays 9:00 to 17:00"    # shown to Duet with the time zone
+  school: "Elmridge University"                   # the school an alum went to (modes/people.md, modes/check.md)
+  school_short: "Elmridge"                     # how people rows, the phone and Duet show that school
+
+application_answers:
+  preferred_name: "Alex"                       # the name forms greet you by; the first name when absent
+  time_zone: "Mountain"                        # a form's time zone question; location.timezone when absent
+  eeo:                                         # voluntary self-ID answers, word for word
+    gender: "decline"
+    race: "decline"
+    veteran: "not a protected veteran"
+    disability: "decline"
+
+location:
+  country: "United States"                     # the scan's country filter and the employment-terms check
+  timezone: "MT"                               # interview hours and forms
+  authorized_in: ["United States"]             # where you may work without sponsorship (work authorization)
+  needs_sponsorship: false                     # true when a role outside authorized_in needs a visa
+  visa_status: "US citizen"                    # read only when authorized_in is absent
+  status_words: ["US citizen"]                 # words about your status that never reach Duet's files
+  home_words: ["CO", "Colorado"]               # a job whose location holds one ranks a little higher
+
+compensation:                                  # handed to the apply agent with the brief; never to Duet
+  currency: "USD"
+  minimum: 70000
+  target_range: "75,000-90,000"
+
+target_roles:
+  primary: ["Data Analyst", "Analytics Engineer"]   # the titles the scanners look for
+  archetypes:                                  # the kinds of role you fit, each a search track
+    - name: "Data Analyst"
+    - name: "Analytics Engineer"
+
+tracker:
+  min_score: 3.0                               # below it a job is forgotten at evaluation
+  deck_min_score: 3.5                          # below it a job stays off Morrow's deck (3.5 when absent)
+  max_posting_age_days: 30                     # older postings are forgotten as stale
+
+culture_screen:
+  require: ["a written remote policy", "a team of more than five"]   # what an employer should show
+  deprioritize_if_absent: true                 # culture capped at 2 when none of them is evidenced
+
+auto_pdf_score_threshold: 3.0                  # jobs at or above it get a resume without asking
+
+cv:
+  template: "standard"                         # templates/cv-template.<name>.tex; "standard" is templates/cv-template.tex
+cover_letter:
+  template: "standard"                         # templates/cover-letter-template.<name>.html; "standard" is the base one
+
+style:                                         # resume and letter looks; none of it is required
+  accent_color: "#2563eb"
+  font_family: "Inter, sans-serif"
+  font_size: "10pt"
+
+scan:
+  extractor: "mcp"                             # "cli" runs the browser helper; anything else uses the MCP browser
+  locations: ["Denver, Colorado, United States", "Remote"]   # the LinkedIn scan searches the first
+  queries: ["Data Analyst", "Analytics Engineer"]            # the LinkedIn scan's searches
+
+re_apply_windows:                              # employers that limit how often you may reapply
+  Example Corp:
+    last_apply_date: "2026-09-01"
+    same_role_days: 180
+    applied_to: ["Data Analyst"]

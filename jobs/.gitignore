@@ -1,0 +1,15 @@
+node_modules/
+data/
+.apply-profile*/
+.playwright-mcp/
+config/profile.yml
+config/portals.local.yml
+cv.md
+voice-dna.md
+modes/_profile.md
+modes/_brief.md
+.DS_Store
+config/cv-facts.json
+config/story-bank.json
+config/duet/
+notes/

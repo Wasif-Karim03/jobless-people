@@ -1,0 +1,6 @@
+{
+  "requireValidatedPdf": true,
+  "description": "Resume and cover-letter PDF filing requires an exact-artifact validation manifest. Existing roots without this policy retain legacy filing behavior.",
+  "maxResumePages": 1,
+  "maxLetterPages": 1
+}

@@ -1,0 +1,1 @@
+{"requirements":[{"id":"r1","text":"Python and SQL","required":true,"terms":["Python","SQL"]},{"id":"r2","text":"Kubernetes familiarity","required":false,"terms":["Kubernetes"]}],"facts":[{"id":"f1","text":"Built a Python reporting service using SQL.","approved":true}]}

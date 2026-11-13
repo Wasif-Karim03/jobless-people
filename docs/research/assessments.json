@@ -1,0 +1,272 @@
+{
+  "speedyapply/JobSpy": {
+    "category": "discovery",
+    "role": "Multiboard scraper adapter",
+    "assessment": "Shortlist for an isolated discovery worker; preserve raw source fields, errors and dedup. Not an application submitter."
+  },
+  "PaulMcInnis/JobFunnel": {
+    "category": "discovery",
+    "role": "Earlier scraper/filter funnel",
+    "assessment": "Archived reference; useful for older funnel design, lower priority than current adapters."
+  },
+  "DaKheera47/job-ops": {
+    "category": "pipeline",
+    "role": "Discovery/scoring/drafting orchestration",
+    "assessment": "Strong architecture reference; LICENSE adds Commons Clause to AGPL. Do not treat as permissively licensed code."
+  },
+  "feder-cr/Jobs_Applier_AI_Agent": {
+    "category": "application",
+    "role": "Current AIHawk browser application agent",
+    "assessment": "Study current staged preparation/submit/evidence code; older Selenium tutorials describe a different revision."
+  },
+  "GodsScion/Auto_job_applier_linkedIn": {
+    "category": "application",
+    "role": "LinkedIn Easy Apply automation",
+    "assessment": "Useful field/dialog and dry-run reference; platform-specific automation is not a replacement for our employer-form approval boundary."
+  },
+  "Gsync/jobsync": {
+    "category": "tracking",
+    "role": "Self-hosted application/job dashboard",
+    "assessment": "Documentation-level benchmark for tracking/discovery/MCP; hosted model selection changes the data boundary."
+  },
+  "romit-23/jobapply": {
+    "category": "pipeline",
+    "role": "JobSpy-to-fit-to-tailored-documents workflow",
+    "assessment": "Strong reference for explicit graph stages, structured generation and durable artifacts. No proven universal fact guarantee."
+  },
+  "career-ops-hq/career-ops": {
+    "category": "pipeline",
+    "role": "Agent-led job-search workspace",
+    "assessment": "Compare upstream concepts and provenance before reimplementing what our fork already has; external head is not our pinned base."
+  },
+  "reactive-resume/reactive-resume": {
+    "category": "resume",
+    "role": "Schema-driven resume/application platform",
+    "assessment": "Study typed sections and PDF parse checks; current monorepo is broader than older resume-builder tutorials. Keep our original native UI."
+  },
+  "xitanggg/open-resume": {
+    "category": "resume",
+    "role": "Browser-local PDF parsing and builder",
+    "assessment": "Useful transparent coordinate/section/feature parsing baseline. Single-column English assumptions; older last push and AGPL label matter."
+  },
+  "srbhr/Resume-Matcher": {
+    "category": "matching",
+    "role": "ATS breakdown, tailoring and writing review",
+    "assessment": "Top source reference for separate match/parse/writing signals and verified diffs. Its scores are internal heuristics, not employer ATS predictions."
+  },
+  "rendercv/rendercv": {
+    "category": "rendering",
+    "role": "Typed CV model to Typst/PDF",
+    "assessment": "Strong renderer comparison; current source uses Typst. Prototype separately rather than silently replacing our LaTeX contract."
+  },
+  "jsonresume/resume-schema": {
+    "category": "resume",
+    "role": "Portable resume JSON schema",
+    "assessment": "Useful interoperability vocabulary; repository archived at this snapshot. Schema validation does not validate facts."
+  },
+  "jsonresume/resume-cli": {
+    "category": "rendering",
+    "role": "JSON Resume command/export tooling",
+    "assessment": "Archived companion tooling; evaluate a current supported path before introducing it as infrastructure."
+  },
+  "posquit0/Awesome-CV": {
+    "category": "rendering",
+    "role": "LaTeX CV and letter templates",
+    "assessment": "Template/layout reference with LPPL label. Appearance and parsing quality require testing on the exact exported document."
+  },
+  "sb2nov/resume": {
+    "category": "rendering",
+    "role": "Minimal LaTeX resume template",
+    "assessment": "Small reference for conservative single-column output, not a tailoring or truth-checking engine."
+  },
+  "OmkarPathak/pyresparser": {
+    "category": "parsing",
+    "role": "NLP-based resume entity extraction",
+    "assessment": "Older parser baseline; dependency/model assumptions and GPL label lower reuse priority. Extraction needs confirmation."
+  },
+  "docling-project/docling": {
+    "category": "parsing",
+    "role": "Structured document/OCR conversion",
+    "assessment": "Useful future import comparison for varied layouts; heavier than current text-first path. Model/dependency/runtime audit still needed."
+  },
+  "AienTech/dossier": {
+    "category": "pipeline",
+    "role": "Profile-grounded documents and application tracking",
+    "assessment": "Strong pattern reference for per-unit fact flags, version/refinement and staged job search; AGPL label and source trust-domain mixing need review."
+  },
+  "Waaangjl/resume-tailor": {
+    "category": "cover-letter",
+    "role": "Local LaTeX tailoring with story-bank voice",
+    "assessment": "Useful experience/story selection and personal-style ideas. No license identified; prompt fact rules do not authorize blind code reuse."
+  },
+  "mcmespinaa/job-application-toolkit": {
+    "category": "cover-letter",
+    "role": "CV-grounded application package and DOCX workflow",
+    "assessment": "Strong prompt/workspace reference: experience bank, voice, application/form answers, final slop review. Do not install the whole plugin during research."
+  },
+  "Joulessss/cv-coverletter-opt-claude": {
+    "category": "cover-letter",
+    "role": "Track-aware CV and cover-letter skill",
+    "assessment": "Documentation-level prompt comparison across job/academic/freelance tracks; adapt relevant concepts only."
+  },
+  "qqqstuv/Cover-Letter-Generator": {
+    "category": "cover-letter",
+    "role": "Older template-driven letter generator",
+    "assessment": "Historical baseline for deterministic personalization; old activity, not a current quality benchmark."
+  },
+  "daveshap/CoverLetterGenerator": {
+    "category": "cover-letter",
+    "role": "Small early LLM letter example",
+    "assessment": "Historical minimal example; not a production architecture or reliable provider/API baseline."
+  },
+  "profitelai/hireforge": {
+    "category": "pipeline",
+    "role": "Self-hosted profile, documents and tracker",
+    "assessment": "Documentation-level product benchmark; never infer tenant isolation/fact safety from feature claims alone."
+  },
+  "firecrawl/fire-enrich": {
+    "category": "contacts",
+    "role": "Email-seeded research/enrichment",
+    "assessment": "Study staged source-linked enrichment and progress. Starts with an email seed; not proof of finding a relevant recruiter from a job URL."
+  },
+  "Josue87/EmailFinder": {
+    "category": "contacts",
+    "role": "Search-engine domain email extraction",
+    "assessment": "Archived OSINT reference. Email occurrence does not prove identity, current employment, relevance or deliverability."
+  },
+  "laramies/theHarvester": {
+    "category": "contacts",
+    "role": "Broad domain/OSINT discovery",
+    "assessment": "Broader security reconnaissance tool, not recruiter ranking. Only a conceptual comparison for public source collection."
+  },
+  "twentyhq/twenty": {
+    "category": "contacts",
+    "role": "CRM/contact storage and workflows",
+    "assessment": "Useful data-model benchmark, not an email-discovery engine. GitHub license label is unclassified; inspect per-component terms."
+  },
+  "vale-cli/vale": {
+    "category": "writing",
+    "role": "Configurable deterministic prose linter",
+    "assessment": "Shortlist as a rule engine for our own small style policy; test rule scope, output offsets and domain vocabulary."
+  },
+  "tbhb/vale-ai-tells": {
+    "category": "writing",
+    "role": "Vale AI-tell rule collection",
+    "assessment": "Inspect selected rules, default severities and experimental separation. Do not enable every rule or treat hits as authorship evidence."
+  },
+  "btford/write-good": {
+    "category": "writing",
+    "role": "Local phrase/passive/wordiness diagnostics",
+    "assessment": "Lightweight baseline producing located suggestions. Contextual false positives and dependency/license checks remain."
+  },
+  "get-alex/alex": {
+    "category": "writing",
+    "role": "Inclusive-language review",
+    "assessment": "Complementary review pass, not AI-authorship detection or fact verification."
+  },
+  "textlint/textlint": {
+    "category": "writing",
+    "role": "Plugin/AST-based text lint framework",
+    "assessment": "Useful alternative to Vale when staying in Node; configure language-appropriate rules instead of stacking all presets."
+  },
+  "textlint-ja/textlint-rule-preset-ai-writing": {
+    "category": "writing",
+    "role": "AI-style rules for Japanese technical writing",
+    "assessment": "Useful AST/context pattern reference; not an English cover-letter policy to copy unchanged."
+  },
+  "Automattic/harper": {
+    "category": "writing",
+    "role": "Local-first English grammar engine",
+    "assessment": "Potential grammar baseline; native/WASM integration and rules need a dedicated corpus test."
+  },
+  "languagetool-org/languagetool": {
+    "category": "writing",
+    "role": "Grammar/style and multilingual service",
+    "assessment": "Broader grammar comparison; self-hosted and public-service data paths differ. More operational weight than simple linting."
+  },
+  "amperser/proselint": {
+    "category": "writing",
+    "role": "Editorial phrase and usage checks",
+    "assessment": "Good complementary editorial reference, not a deterministic judge of truth or writing origin."
+  },
+  "blader/humanizer": {
+    "category": "writing",
+    "role": "Prompt-based contextual prose revision",
+    "assessment": "Useful draft/critique/rewrite and source-preservation instructions. Quality depends on model/context; no guaranteed authorship outcome."
+  },
+  "Anbeeld/WRITING.md": {
+    "category": "writing",
+    "role": "Genre/reader-aware writing policy",
+    "assessment": "Strong compact-policy reference; keeps factual scope and voice. Not an executable quality gate."
+  },
+  "Aboudjem/humanizer-skill": {
+    "category": "writing",
+    "role": "Prompt plus local metrics/fact-token CLI",
+    "assessment": "Useful observability pattern. Synthetic probe confirms one-way token preservation misses additions, ownership changes and negation."
+  },
+  "milock/humanizer": {
+    "category": "writing",
+    "role": "Voice-calibrated editorial workflow",
+    "assessment": "Documentation-level comparison for evidence-based voice profiles and structural revision; not a universal score."
+  },
+  "microsoft/playwright": {
+    "category": "browser",
+    "role": "Deterministic browser automation primitive",
+    "assessment": "Already foundational in our engine. Evaluate narrow action interception before replacing the browser stack."
+  },
+  "browser-use/browser-use": {
+    "category": "browser",
+    "role": "General LLM browser agent",
+    "assessment": "Alternative execution framework; requires separate task/safety/cost tests. General browser competence is not job-domain correctness."
+  },
+  "Skyvern-AI/skyvern": {
+    "category": "browser",
+    "role": "Vision/agent workflow automation",
+    "assessment": "Broader workflow reference; deployment weight and AGPL label matter. No current source-level adoption recommendation."
+  },
+  "browserbase/stagehand": {
+    "category": "browser",
+    "role": "AI-assisted browser actions/extraction",
+    "assessment": "Potential narrow fallback comparison over deterministic browser tooling; not an automatic replacement for reviewed submission."
+  },
+  "borgius/jobspy-mcp-server": {
+    "category": "discovery",
+    "role": "MCP wrapper around JobSpy",
+    "assessment": "Useful interface example; wrapper does not improve underlying source truth. No license identified in API metadata."
+  },
+  "eliasbiondo/linkedin-mcp-server": {
+    "category": "contacts",
+    "role": "Authenticated LinkedIn people/job browser adapter",
+    "assessment": "Study separated ports/parsers and structured failures. Requires authenticated session and live-layout maintenance; not exercised on any account."
+  },
+  "SimplifyJobs/New-Grad-Positions": {
+    "category": "discovery",
+    "role": "Curated new-grad role list",
+    "assessment": "Narrow-role discovery reference only. Check role fit, live links and reuse terms; no license identified by API."
+  },
+  "hardikpandya/stop-slop": {
+    "category": "writing",
+    "role": "Compact anti-template writing instructions",
+    "assessment": "Useful origin/reference for filler and structure review. Broad stylistic absolutes should become configurable suggestions."
+  },
+  "dripips/plain-prose": {
+    "category": "writing",
+    "role": "Context-aware multilingual rules and checker",
+    "assessment": "Useful exception handling/zero-dependency checker reference; small project, not independently validated detector accuracy."
+  },
+  "yashvardhancs/opportunity-hunter": {
+    "category": "contacts",
+    "role": "Company leads and contact-export importer",
+    "assessment": "Interesting reviewed-import idea; inspected importer reads XLSX and dedups primarily companies. No license identified; prototype maturity."
+  },
+  "menicosia/con.cli": {
+    "category": "contacts",
+    "role": "Directory/GitHub identity plus PDL enrichment",
+    "assessment": "Useful identity qualification, cache, bounded candidate and soft-fail patterns; ambiguous noninteractive match defaults need attention."
+  },
+  "conorbronsdon/avoid-ai-writing": {
+    "category": "writing",
+    "role": "Context-aware audit/rewrite with deterministic gate",
+    "assessment": "Strong policy/gate separation reference. Gate counts findings rather than composite score; still not semantic fact verification."
+  }
+}

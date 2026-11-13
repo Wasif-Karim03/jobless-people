@@ -1,0 +1,98 @@
+{
+  "validated_on": "2026-11-09",
+  "status": "local regression suites passed",
+  "jobs": {
+    "passed": 2154,
+    "failed": 0,
+    "log": "checks/staged-final-jobs.log"
+  },
+  "mac": {
+    "passed": 102,
+    "failed": 0,
+    "log": "checks/submission-agent-mac.log",
+    "notes": "Inherited unclosed-stream ResourceWarnings; suite passed."
+  },
+  "relay": {
+    "passed": 7,
+    "failed": 0,
+    "log": "checks/staged-relay-tests.log"
+  },
+  "ios": {
+    "passed": 9,
+    "failed": 0,
+    "log": "checks/staged-ios-cache-tests.log"
+  },
+  "integration": "Synthetic discovery -> evidence coverage -> real Chromium PDF -> local extraction -> checked filing -> recorded form review -> signed Send preflight -> post-review substitution rejection. No live submission.",
+  "independent_agent_regressions": [
+    "PDF-only invented claims",
+    "Blocked manifest with flipped top-level flag",
+    "Finite PDF coverage",
+    "Malformed personal YAML diagnostic privacy",
+    "Negation/ownership relocation",
+    "Currency/tool changes",
+    "Partial source failures",
+    "Same-path document substitution",
+    "Signed grant tampering and epoch changes",
+    "Changed phone review cache/in-flight response invalidation"
+  ],
+  "readiness": {
+    "readyForLocalPreparation": false,
+    "blockedStages": [
+      "personal-inputs",
+      "resume-compiler",
+      "companion-configuration"
+    ],
+    "log": "checks/staged-preflight.json"
+  },
+  "physical_iphone": "Currently unavailable to devicectl; this update has not been reinstalled on the physical phone.",
+  "source_inventory_changes": {
+    "changed": [
+      "jobs/bin/job.mjs",
+      "jobs/lib/apply/jobs.mjs",
+      "jobs/lib/apply/sheet.mjs",
+      "jobs/lib/jobs/acts.mjs",
+      "jobs/lib/jobs/sheet.mjs",
+      "jobs/lib/jobs/store.mjs",
+      "jobs/lib/store/job.mjs",
+      "jobs/scripts/apply/form.mjs",
+      "jobs/scripts/onboard/check.mjs",
+      "jobs/modes/resume.md",
+      "ios/JoblessPeople/Jobs/JobFiles.swift",
+      "ios/JoblessPeople/Jobs/JobsModel.swift",
+      "ios/JoblessPeopleTests/ApplicationTests.swift"
+    ],
+    "new": [
+      "jobs/lib/apply/artifacts.mjs",
+      "jobs/lib/apply/send-authorization.mjs",
+      "jobs/lib/cv/document-validation.mjs",
+      "jobs/lib/cv/story-bank.mjs",
+      "jobs/lib/cv/verified-revisions.mjs",
+      "jobs/lib/cv/writing-review.mjs",
+      "jobs/lib/hunt/fit-diagnostics.mjs",
+      "jobs/lib/hunt/jobspy-import.mjs",
+      "jobs/lib/shared/stage-record.mjs",
+      "jobs/scripts/cv/review-writing.mjs",
+      "jobs/scripts/cv/validate-document.mjs",
+      "jobs/scripts/pipeline/preflight.mjs",
+      "jobs/scripts/pipeline/run-stage.mjs",
+      "jobs/scripts/scan/diagnose-fit.mjs",
+      "jobs/scripts/scan/import-jobspy.mjs",
+      "jobs/config/document-policy.json",
+      "jobs/config/story-bank.example.json"
+    ]
+  },
+  "scope": "Local fixture/browser/simulator tests. No live search, applications, model/paid requests, account/mail access, relay deployment or unrelated frontend redesign.",
+  "limitations": [
+    "No comprehensive raw-browser action interception",
+    "No authenticated live DOM/upload-byte receipt",
+    "Lexical checks cannot prove semantic truth",
+    "PDF geometry and hyperlink destinations remain unchecked",
+    "Personal setup/compiler/pairing missing"
+  ],
+  "log_sha256": {
+    "checks/staged-final-jobs.log": "875861cf97abef0e8a960fe899279a7f107eb347577a189295e6150a416da396",
+    "checks/submission-agent-mac.log": "b3f84795830d3ce92695678a791fa30947b5ec3a9e96bc17beacf58179cee156",
+    "checks/staged-relay-tests.log": "39cb198c7c6e3169ea91d3ff7132a0cd127c13b02b1b7a73632a26d4a6300834",
+    "checks/staged-ios-cache-tests.log": "3b047a609bfd4e712d565d91260d86c7716287c81f81b6b9896489eaaa6cd05c"
+  }
+}
